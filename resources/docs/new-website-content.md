@@ -2391,7 +2391,7 @@ What you share in sessions is confidential. We share information only:
 - **to protect a child**, as required under the Protection of Children from Sexual Offences Act, 2012 and other law;
 - **when the law requires it**, such as a court order.
 
-Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), video calls `[CONFIRM: platform]`, secure cloud storage, website hosting, a form email service, a spam check service, payment `[CONFIRM]`, and, with consent, analytics. Some may store data outside India under their own security terms and in line with Indian law.
+Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), video calls `[CONFIRM: platform]`, secure cloud storage, website hosting, payment `[CONFIRM]`, and, with consent, analytics. Some may store data outside India under their own security terms and in line with Indian law.
 
 Organisations that arrange sessions for employees or students receive only anonymous, grouped information, never names or session content.
 
@@ -2419,7 +2419,7 @@ Contact our privacy contact (section 12). We may need to confirm your identity.
 - Paper records in locked storage `[CONFIRM]`
 - Digital records in password-protected accounts with two-step verification `[CONFIRM]`
 - Access limited to Dr. Desai and anyone directly involved in your care
-- Encrypted website connections (HTTPS); website forms are sent by email and not stored in a database
+- Encrypted website connections (HTTPS); appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice's WhatsApp number — the website itself does not store or email them
 If a data breach affects you, we will inform you and the Data Protection Board as the law requires.
 
 ### 12. Privacy contact and complaints

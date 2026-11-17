@@ -10,7 +10,6 @@ import { TREATMENT_DATA } from "@/lib/treatment";
 import { MORE_TREATMENT } from "@/lib/treatment-more";
 import { DoctorPage, ServicesPageV11, TeamPage } from "@/components/pages-v11";
 import { BookingForm } from "@/components/booking-form";
-import { LeadEvent } from "@/components/lead-event";
 import { TherapyPath } from "@/components/v11-live";
 import type { ImageName } from "@/lib/images";
 import { allPosts, type PageContent } from "@/lib/content";
@@ -402,7 +401,6 @@ export function PageTemplate({ page }: { page: PageContent }) {
       <section className="sec g" style={{ paddingTop: 0 }}>
         <div className="wrap">{inner}</div>
       </section>
-      {page.url === "/thank-you/" ? <LeadEvent /> : null}
     </main>
   );
 }

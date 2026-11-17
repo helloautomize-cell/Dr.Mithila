@@ -7137,3 +7137,47 @@ form .btn[disabled] {
   opacity: 0.6;
   cursor: wait;
 }
+.fsent {
+  margin-top: 26px;
+  border: 1px solid var(--line);
+  background: var(--clay-100);
+  border-radius: 18px;
+  padding: 22px 24px;
+}
+.fsent h4 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+.fsent h4:focus {
+  outline: 2px solid var(--walnut);
+  outline-offset: 2px;
+}
+.fsent p {
+  margin: 10px 0 0;
+  color: var(--ink-2);
+  font-size: 14.5px;
+}
+.fsent .fgo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+}
+.fsent .fgo a {
+  color: var(--walnut);
+  font-weight: 600;
+}
+.fsent .fgo button {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.fsent .falt a {
+  color: var(--walnut);
+}

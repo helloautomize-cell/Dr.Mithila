@@ -5,10 +5,18 @@ import {
   useEffect,
   useRef,
   useState,
+  type FormEvent,
 } from "react";
 import Link from "next/link";
 import { site, crisis } from "@/lib/site-config";
 import { Icon } from "@/lib/icons";
+import { track } from "@/lib/analytics";
+import {
+  bookingValuesFrom,
+  isSpam,
+  validateBooking,
+} from "@/lib/booking";
+import { bookingWhatsappUrl } from "@/lib/whatsapp";
 import { bookSession, type BookingState } from "@/lib/actions/booking";
 
 const WHO = [
@@ -36,42 +44,31 @@ const HELP = [
 ];
 
 const INITIAL: BookingState = { status: "idle", errors: {}, values: {} };
+const NO_ERRORS: Record<string, string> = {};
 const CHILD_OR_TEEN = new Set([WHO[1], WHO[2]]);
-const TURNSTILE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
-
-/* Turnstile widget mounts only when a site key is configured. */
-function TurnstileSlot() {
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    if (!TURNSTILE_KEY || !ref.current) return;
-    const render = () =>
-      (
-        window as unknown as {
-          turnstile?: { render: (el: HTMLElement, o: object) => void };
-        }
-      ).turnstile?.render(ref.current!, { sitekey: TURNSTILE_KEY });
-    const s = document.getElementById("cf-ts") as HTMLScriptElement | null;
-    if (s) {
-      if ((window as unknown as { turnstile?: unknown }).turnstile) render();
-      else s.addEventListener("load", render, { once: true });
-    } else {
-      const el = document.createElement("script");
-      el.id = "cf-ts";
-      el.async = true;
-      el.src =
-        "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
-      el.onload = render;
-      document.head.appendChild(el);
-    }
-  }, []);
-  if (!TURNSTILE_KEY) return null;
-  return <div ref={ref} style={{ marginTop: 22 }} />;
-}
 
 export function BookingForm() {
   const [state, action, pending] = useActionState(bookSession, INITIAL);
   const v = state.values;
-  const err = state.errors;
+
+  /* Client-side errors: with JS on, onSubmit validates and the Server
+   * Action never runs, so errors live here; state.errors only arrives via
+   * the no-JS post-back. Either way the same error UI is used. */
+  const [clientErr, setClientErr] = useState<Record<string, string> | null>(
+    null,
+  );
+  const [sent, setSent] = useState(false);
+  // A ready-in-WhatsApp state clears any errors left over from an earlier
+  // no-JS post-back or client attempt.
+  const err = sent ? NO_ERRORS : (clientErr ?? state.errors);
+  const status = sent
+    ? "idle"
+    : clientErr
+      ? "error"
+      : state.status;
+
+  /* Sent state keeps the form filled; the panel replaces the button row. */
+  const [waUrl, setWaUrl] = useState(`https://wa.me/${site.whatsapp}`);
 
   const [who, setWho] = useState(v.who || "Myself");
   const [age, setAge] = useState(v.age || "");
@@ -85,8 +82,52 @@ export function BookingForm() {
 
   const errRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (state.status === "error") errRef.current?.focus();
-  }, [state]);
+    if (status === "error") errRef.current?.focus();
+  }, [status, err]);
+
+  const sentRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (sent) sentRef.current?.focus();
+  }, [sent]);
+
+  /* Open the prefilled link inside the submit handler so the user gesture
+   * survives popup blockers: phones go to the app in place, desktops open
+   * WhatsApp Web or the desktop app in a new tab. */
+  function openWhatsApp(url: string) {
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      window.location.href = url;
+      return;
+    }
+    // "noopener" in the feature string makes open() return null, which would
+    // look like a blocked popup — so the link is severed by hand instead.
+    const w = window.open(url, "_blank");
+    if (w) w.opener = null;
+    else window.location.href = url;
+  }
+
+  function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const fd = new FormData(e.currentTarget);
+    // Spam traps (honeypot, under-3s fill) get a quiet fake success.
+    if (isSpam(fd)) {
+      setWaUrl(`https://wa.me/${site.whatsapp}`);
+      setSent(true);
+      return;
+    }
+    const values = bookingValuesFrom(fd);
+    const errors = validateBooking(values);
+    if (Object.keys(errors).length) {
+      setClientErr(errors);
+      return;
+    }
+    setClientErr(null);
+    const url = bookingWhatsappUrl(values);
+    setWaUrl(url);
+    track("whatsapp_click", { placement: "booking_form" });
+    track("generate_lead", { form_type: "booking_whatsapp" });
+    openWhatsApp(url);
+    setSent(true);
+  }
 
   const msg = (id: string) =>
     err[id] ? (
@@ -97,7 +138,13 @@ export function BookingForm() {
   const inv = (id: string) => (err[id] ? { "aria-invalid": true } : {});
 
   return (
-    <form id="book" action={action} data-u18={under18 || undefined} noValidate>
+    <form
+      id="book"
+      action={action}
+      onSubmit={onSubmit}
+      data-u18={under18 || undefined}
+      noValidate
+    >
       <h3>Book a session</h3>
       <p className="muted" style={{ margin: 0 }}>
         Fill this in and we reply during working hours. Prefer not to type?{" "}
@@ -112,7 +159,7 @@ export function BookingForm() {
         .
       </p>
 
-      {state.status === "error" ? (
+      {status === "error" ? (
         <div className="ferr" role="alert" tabIndex={-1} ref={errRef}>
           <b>Please check the form</b>
           <ul>
@@ -299,14 +346,45 @@ export function BookingForm() {
       </label>
       {msg("consent")}
 
-      <TurnstileSlot />
-
-      <button className="btn" type="submit" disabled={pending}>
-        <span className="i">
-          <Icon name="ARR" />
-        </span>
-        <span className="t">{pending ? "Sending…" : "Send request"}</span>
-      </button>
+      {sent ? (
+        <div className="fsent" role="status" aria-live="polite">
+          <h4 tabIndex={-1} ref={sentRef}>
+            Your message is ready in WhatsApp
+          </h4>
+          <p>
+            Press Send in WhatsApp to request your appointment.{" "}
+            {site.doctorShort}&rsquo;s team will confirm your time by WhatsApp
+            or phone.
+          </p>
+          <p className="fgo">
+            <a href={waUrl} target="_blank" rel="noopener noreferrer">
+              Open WhatsApp again
+            </a>
+            <button type="button" onClick={() => setSent(false)}>
+              Edit details
+            </button>
+          </p>
+          <p className="falt">
+            No WhatsApp? Call{" "}
+            <a href={`tel:${site.phoneTel}`}>+91 {site.phoneDisplay}</a>
+          </p>
+        </div>
+      ) : (
+        <>
+          <button className="btn" type="submit" disabled={pending}>
+            <span className="i">
+              <Icon name="WA" />
+            </span>
+            <span className="t">
+              {pending ? "Sending…" : "Send on WhatsApp"}
+            </span>
+          </button>
+          <p className="note" style={{ marginTop: 18 }}>
+            WhatsApp opens with your details written for you. Press Send in
+            WhatsApp to finish.
+          </p>
+        </>
+      )}
 
       <p className="note" style={{ marginTop: 18 }}>
         Please do not share details of your concerns here. You can talk about
