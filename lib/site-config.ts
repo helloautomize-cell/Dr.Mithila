@@ -1,5 +1,6 @@
 export const site = {
   name: "The Mental Health",
+  domain: "www.thementalhealth.in",
   formerName: "Power of Mind",
   doctor: "Dr. Mithila Desai, PhD",
   doctorShort: "Dr. Desai",
