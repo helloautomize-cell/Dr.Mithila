@@ -27,7 +27,7 @@ H1: Talk therapy and psychological care in *Borivali*
 
 Sub: A calm, private space to talk with an experienced clinical psychologist, in person or online.
 
-Buttons: [Book a session] [Call 87796 51309]
+Buttons: [Book a session] [Call 91677 66941]
 
 Chips: Anxiety · Low mood · OCD · Stress · Relationships · Children and teens · Assessments · Online sessions
 
@@ -122,7 +122,7 @@ Link: View all services →
 
 H2: Your first session, step by *step*
 
-1. **Get in touch.** Use the form, call 87796 51309 or WhatsApp us. We will ask who the session is for and whether you prefer to meet in person or online.
+1. **Get in touch.** Use the form, call 91677 66941 or WhatsApp us. We will ask who the session is for and whether you prefer to meet in person or online.
 2. **Choose a time.** We offer you a slot and send the address or video link.
 3. **Arrive and settle in.** Come a few minutes early. For online sessions, find a private, quiet spot and check your internet.
 4. **Talk.** Dr. Desai asks what brings you in, a little about your life and what you hope will change. You share only what you are ready to share.
@@ -185,7 +185,7 @@ Link: See all FAQs →
 
 H2: Find *us*
 - Address (3 lines) · Get directions
-- Call 87796 51309 · WhatsApp +91 98190 66941 · Email mithiladesai@yahoo.com
+- Call 91677 66941 · WhatsApp +91 91677 66941 · Email mithiladesai@yahoo.com
 - Hours: `[CONFIRM: in-person days and hours; online hours; phone hours]`
 - Crisis line: Need urgent help? Call 112 or Tele-MANAS 14416.
 - Photo card: building entrance + [Show map] (click to load)

@@ -60,7 +60,7 @@ H1: Talk therapy and psychological care in *Borivali*
 
 Sub: A calm, private space to talk with an experienced clinical psychologist, in person or online.
 
-Buttons: [Book a session] [Call 87796 51309]
+Buttons: [Book a session] [Call 91677 66941]
 
 Chips: Anxiety · Low mood · OCD · Stress · Relationships · Children and teens · Assessments · Online sessions
 
@@ -155,7 +155,7 @@ Link: View all services →
 
 H2: Your first session, step by *step*
 
-1. **Get in touch.** Use the form, call 87796 51309 or WhatsApp us. We will ask who the session is for and whether you prefer to meet in person or online.
+1. **Get in touch.** Use the form, call 91677 66941 or WhatsApp us. We will ask who the session is for and whether you prefer to meet in person or online.
 2. **Choose a time.** We offer you a slot and send the address or video link. `[CONFIRM: advance booking amount and how it is paid, if still required]`
 3. **Arrive and settle in.** Come a few minutes early. For online sessions, find a private, quiet spot and check your internet.
 4. **Talk.** Dr. Desai asks what brings you in, a little about your life and what you hope will change. You share only what you are ready to share.
@@ -220,7 +220,7 @@ Link: See all FAQs →
 
 H2: Find *us*
 - Address (3 lines) · Get directions
-- Call 87796 51309 · WhatsApp `[CONFIRM]` · Email `[CONFIRM]`
+- Call 91677 66941 · WhatsApp `[CONFIRM]` · Email `[CONFIRM]`
 - Hours: `[CONFIRM: in-person days and hours; online hours; phone hours]`
 - Crisis line: Need urgent help? Call 112 or Tele-MANAS 14416.
 - Photo card: building entrance + [Show map] (click to load)
@@ -315,7 +315,7 @@ Key facts glass card:
 - Languages: English, Hindi `[CONFIRM]`
 - Sessions: in person in Borivali West, and online
 
-Buttons: [Book with Dr. Desai] [Call 87796 51309]
+Buttons: [Book with Dr. Desai] [Call 91677 66941]
 
 ### About
 
@@ -450,7 +450,7 @@ Intro: Your first session with Dr. Mithila Desai at The Mental Health is a conve
 
 ### Booking
 
-- Online form, phone (87796 51309) or WhatsApp `[CONFIRM]`.
+- Online form, phone (91677 66941) or WhatsApp `[CONFIRM]`.
 - We reply within `[CONFIRM: reply time]` during working hours.
 - `[CONFIRM: advance payment to hold a slot, amount and how to pay; or "no advance needed"]`
 - To change or cancel, please tell us at least `[CONFIRM: hours]` before. See [Appointments, cancellation and refund](/appointments-cancellation-refund/).
@@ -518,7 +518,7 @@ See [Online therapy](/online-therapy/).
 
 ```yaml
 title: "Book a Session | The Mental Health, Borivali West"
-description: "Book therapy or an assessment with Dr. Mithila Desai, clinical psychologist, Borivali West. Call 87796 51309, WhatsApp, or use the form."
+description: "Book therapy or an assessment with Dr. Mithila Desai, clinical psychologist, Borivali West. Call 91677 66941, WhatsApp, or use the form."
 url: /contact/
 schema: [ContactPage]
 ```
@@ -549,7 +549,7 @@ Under the form: `{under the form}`
 
 ### Contact cards
 
-- **Call:** 87796 51309 · `[CONFIRM: phone hours]`
+- **Call:** 91677 66941 · `[CONFIRM: phone hours]`
 - **WhatsApp:** `[CONFIRM]`
 - **Email:** `[CONFIRM]`
 - **Address:** 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant · [Get directions]
@@ -718,7 +718,7 @@ noindex: true
 
 H1: Thank you, we have your *request*
 
-Body: We will call or WhatsApp you within `[CONFIRM: reply time]` during working hours to offer a time. If you do not hear from us, please call 87796 51309.
+Body: We will call or WhatsApp you within `[CONFIRM: reply time]` during working hours to offer a time. If you do not hear from us, please call 91677 66941.
 
 Box: If things get worse before your session, or you feel unsafe, please do not wait. Call 112 or Tele-MANAS 14416, free and open 24 hours.
 
@@ -2324,7 +2324,7 @@ Use the form with your school or college name, the audience, age group, number o
 All legal pages: left table of contents on desktop, "Last updated: [legalLastUpdated]" under the H1 (set to the launch date), print styles. Plain language. `[CONFIRM: legal review by Dr. Desai's lawyer, or "approved as written"]`
 
 Identity block (used where marked {IDENTITY}):
-> This website is run by `[CONFIRM: legal entity name, records only]` for The Mental Health ("The Mental Health", "we", "us"), the psychology practice of Dr. Mithila Desai, clinical psychologist, at 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai, Maharashtra 400092. Phone: +91 87796 51309. Email: `[CONFIRM]`.
+> This website is run by `[CONFIRM: legal entity name, records only]` for The Mental Health ("The Mental Health", "we", "us"), the psychology practice of Dr. Mithila Desai, clinical psychologist, at 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai, Maharashtra 400092. Phone: +91 91677 66941. Email: `[CONFIRM]`.
 
 ---
 
@@ -2424,7 +2424,7 @@ If a data breach affects you, we will inform you and the Data Protection Board a
 
 ### 12. Privacy contact and complaints
 Privacy contact: Dr. Mithila Desai `[CONFIRM]`
-Email: `[CONFIRM]` · Phone: +91 87796 51309
+Email: `[CONFIRM]` · Phone: +91 91677 66941
 We aim to acknowledge requests within `[CONFIRM: e.g. 2 working days]` and resolve them within `[CONFIRM: e.g. 15 days]`.
 
 ### 13. Changes
@@ -2646,7 +2646,7 @@ We want everyone to be able to use this website, including people who use screen
 We test regularly. If something does not work for you, please tell us.
 
 ### Contact
-Email `[CONFIRM]` or call +91 87796 51309. We aim to reply within `[CONFIRM]` working days.
+Email `[CONFIRM]` or call +91 91677 66941. We aim to reply within `[CONFIRM]` working days.
 
 ---
 

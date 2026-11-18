@@ -8,6 +8,7 @@ import { Icon, IconTile } from "@/lib/icons";
 import { site } from "@/lib/site-config";
 import {
   AreasOfCareBento,
+  AwardList,
   CareFlow4,
   ConcernGrid,
   EndBand,
@@ -21,7 +22,7 @@ import {
   TriCards,
   RoleCards,
 } from "@/components/v11";
-import { TherapyPath } from "@/components/v11-live";
+import { PathPhoto, TherapyPath } from "@/components/v11-live";
 
 /* ============ /dr-mithila-desai/ ============ */
 const FACTS: [string, React.ReactNode][] = [
@@ -62,12 +63,7 @@ const HOW = [
   {
     icon: "LEAF" as const,
     t: "The Present Moment",
-    p: (
-      <>
-        Mindfulness, noticing what is happening now without judging it, is part
-        of how she works. <Confirm />
-      </>
-    ),
+    p: "Mindfulness, noticing what is happening now without judging it, is at the heart of how she works.",
   },
   {
     icon: "STAR" as const,
@@ -176,8 +172,9 @@ export function DoctorPage() {
             <p className="muted">
               Alongside her clinical work, she has worked with schools for many
               years, supporting students, parents and teachers, and has
-              counselled employees through workplace programmes. She has also
-              trained psychology students. <Confirm />
+              counselled employees through workplace programmes. She began her
+              career as a psychology lecturer in 1989, and writes for
+              newspapers and magazines.
             </p>
             <div className="xpsy">
               <span className="xi">
@@ -199,8 +196,128 @@ export function DoctorPage() {
 
       <section className="sec g">
         <div className="wrap">
+          <TherapyPath
+            sticky={
+              <>
+                <span className="eyebrow">02 · Her story</span>
+                <h2 className="h2" style={{ margin: "22px 0 20px" }}>
+                  A life spent helping people <em>be heard</em>.
+                </h2>
+                <PathPhoto
+                  img="dr-mithila-desai/dr-portrait"
+                  alt="Portrait of Dr. Mithila Desai"
+                  icon="SPROUT"
+                  caption="From a family that talked about everything, to a practice built on listening."
+                />
+              </>
+            }
+            steps={[
+              {
+                icon: "FAMILY",
+                n: "Growing up",
+                title: "A home where feelings were spoken about",
+                text: "She grew up as the middle child in a Maharashtrian business family, with parents who were progressive for their time. Feelings, needs and opinions were discussed openly at home, and no topic was off limits. Her family often helped people in need, and that care for others shaped her early on.",
+              },
+              {
+                icon: "COMPASS",
+                n: "School years",
+                title: "A mentor who saw her strengths",
+                text: (
+                  <>
+                    Her mother chose a retired scientist{" "}
+                    <Confirm>institute</Confirm> to tutor her, and he encouraged
+                    her to make social and behavioural science her main focus.
+                    At school she was head girl, captain of her RSP team and was
+                    selected for an interstate cultural event.
+                  </>
+                ),
+              },
+              {
+                icon: "BOOK",
+                n: "1986",
+                title: "Choosing psychology",
+                text: "There were only about 30 psychology seats across the University of Mumbai, and books were found mainly at the American library in town. She chose the subject anyway, and still counts those years of effort among her most valuable.",
+              },
+              {
+                icon: "CAP",
+                n: "1989",
+                title: "Teaching, then the therapy room",
+                text: "Her psychology professor invited her to lecture at a reputed college. After two years of teaching she turned to what drew her most: helping people with complex emotional and relationship difficulties.",
+              },
+              {
+                icon: "SCHOOL",
+                n: "1990s",
+                title: "Taking psychology to schools",
+                text: (
+                  <>
+                    When few people knew what a psychologist did, she went to
+                    schools herself, running seminars for parents at D.A.V.
+                    schools. She then founded her own career guidance
+                    programme, starting at IES schools, her own school. With a
+                    team of trusted counsellors it reached more than 12,000
+                    students a year, with workshops for parents and teachers,
+                    and published career guidance magazines to support students
+                    who couldn&apos;t afford counselling.{" "}
+                    <Confirm>name the company?</Confirm>
+                  </>
+                ),
+              },
+              {
+                icon: "BRIEF",
+                n: "Alongside",
+                title: "Workplaces and the written word",
+                text: "As an employee assistance (EAP) consultant to leading companies, she has supported employees through clinical and personal concerns. She has written as a guest columnist for Femina, Mid-day and Psycho Logs, and answers readers' questions in The Times of India.",
+              },
+              {
+                icon: "SPROUT",
+                n: "Today",
+                title: "The Mental Health, Borivali West",
+                text: "She continues to see adults, children, couples and families, in person and online, with the same belief she started with: people grow when they feel truly heard.",
+              },
+            ]}
+          />
+          <div className="xlife">
+            <Reveal className="k">
+              <span className="xi">
+                <Icon name="LEAF" />
+              </span>
+              <h3>What life taught her</h3>
+              <p>
+                Life brought its share of hard days: losing loved ones,
+                recovering from serious injuries after accidents, moving
+                between cities, and balancing work with raising two daughters,
+                both now entrepreneurs. What carried her through was staying
+                in the present moment. It came to her naturally long before
+                she knew the word mindfulness, and today it is at the heart of
+                how she helps others.
+              </p>
+            </Reveal>
+            <Reveal className="q" delay={0.08}>
+              <small>In her words</small>
+              <blockquote>
+                &quot;Hard times often teach us what our spirit needs most.
+                Hold your head up, keep going, and let life strengthen you.
+                Your past was never a mistake if you learned from it.&quot;
+              </blockquote>
+              <small
+                style={{
+                  color: "var(--on-dark-2)",
+                  letterSpacing: 0,
+                  textTransform: "none",
+                  fontWeight: 400,
+                }}
+              >
+                Dr. Mithila Desai <Confirm>wording</Confirm>
+              </small>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec g">
+        <div className="wrap">
           <SectionHead
-            eyebrow="02 · How she works"
+            eyebrow="03 · How she works"
             title={
               <>
                 Listening comes <em>first</em>.
@@ -225,7 +342,7 @@ export function DoctorPage() {
       <section className="sec g" style={{ paddingTop: 0 }}>
         <div className="wrap">
           <SectionHead
-            eyebrow="03 · Beyond the therapy room"
+            eyebrow="04 · Beyond the therapy room"
             title={
               <>
                 Schools, workplaces and <em>stages</em>.
@@ -254,8 +371,9 @@ export function DoctorPage() {
                 <div>
                   <h3>Schools</h3>
                   <p>
-                    Supporting students, parents and teachers for many years.{" "}
-                    <Confirm />
+                    Career guidance, workshops and training for students,
+                    parents and teachers, reaching more than 12,000 students a
+                    year.
                   </p>
                 </div>
               </Reveal>
@@ -264,18 +382,19 @@ export function DoctorPage() {
                 <div>
                   <h3>Workplaces</h3>
                   <p>
-                    Counselling employees through workplace wellbeing
-                    programmes.
+                    Employee assistance (EAP) consultant to leading companies,
+                    supporting employees through clinical and personal
+                    concerns.
                   </p>
                 </div>
               </Reveal>
               <Reveal delay={0.16} as="article">
-                <IconTile name="CAP" />
+                <IconTile name="PEN" />
                 <div>
-                  <h3>Teaching</h3>
+                  <h3>Teaching and writing</h3>
                   <p>
-                    Training the next generation of psychology students.{" "}
-                    <Confirm />
+                    A psychology lecturer from 1989, and a guest columnist for
+                    Femina, Mid-day and Psycho Logs.
                   </p>
                 </div>
               </Reveal>
@@ -292,7 +411,7 @@ export function DoctorPage() {
           <TherapyPath
             sticky={
               <>
-                <span className="eyebrow">04 · Training and roles</span>
+                <span className="eyebrow">05 · Training and roles</span>
                 <h2 className="h2" style={{ margin: "22px 0 20px" }}>
                   Education, roles and <em>awards</em>.
                 </h2>
@@ -307,7 +426,7 @@ export function DoctorPage() {
               {
                 icon: "CAP",
                 n: "PhD",
-                title: "Clinical Psychology",
+                title: "Clinical psychology",
                 text: (
                   <>
                     University and year <Confirm />
@@ -317,7 +436,7 @@ export function DoctorPage() {
               {
                 icon: "CAP",
                 n: "Master's",
-                title: "Clinical Psychology",
+                title: "Clinical psychology",
                 text: (
                   <>
                     University of Mumbai <Confirm />
@@ -327,7 +446,7 @@ export function DoctorPage() {
               {
                 icon: "TOOL",
                 n: "Training",
-                title: "CBT and REBT Practitioner",
+                title: "CBT and REBT practitioner",
                 text: <Confirm />,
               },
               {
@@ -339,6 +458,53 @@ export function DoctorPage() {
                     CRR number <Confirm />
                   </>
                 ),
+              },
+              {
+                icon: "PEN",
+                n: "1989",
+                title: "Psychology lecturer",
+                text: (
+                  <>
+                    A reputed college in Mumbai, for two years{" "}
+                    <Confirm>college</Confirm>
+                  </>
+                ),
+              },
+              {
+                icon: "SCHOOL",
+                n: "Founder",
+                title: "Career guidance programme for schools",
+                text: "Programmes for more than 12,000 students a year, starting at IES schools",
+              },
+              {
+                icon: "BRIEF",
+                n: "Consultant",
+                title: "Employee assistance programmes",
+                text: "Counselling for employees of leading companies",
+              },
+              {
+                icon: "AWARD",
+                n: "2006",
+                title: "NASP Award for Excellence in School Psychological Services",
+                text: <Confirm>awarding body: Indian Education Society</Confirm>,
+              },
+              {
+                icon: "AWARD",
+                n: "2012",
+                title: "Excellence in Clinical Psychology Award",
+                text: "For relationship counselling",
+              },
+              {
+                icon: "AWARD",
+                n: "2018",
+                title: "Global Women Achievers Award",
+                text: "Psychological Transformer",
+              },
+              {
+                icon: "AWARD",
+                n: "2023",
+                title: "Dr. APJ Abdul Kalam Health Award",
+                text: "Service excellence in mental health",
               },
               {
                 icon: "SPROUT",
@@ -366,7 +532,7 @@ export function DoctorPage() {
       <section className="sec g">
         <div className="wrap">
           <SectionHead
-            eyebrow="05 · Recognition"
+            eyebrow="06 · Recognition"
             title={
               <>
                 Recognised for her <em>work</em>.
@@ -400,6 +566,7 @@ export function DoctorPage() {
               </div>
             </Reveal>
           </div>
+          <AwardList />
         </div>
       </section>
 
@@ -408,7 +575,114 @@ export function DoctorPage() {
         style={{ background: "#fff", borderTop: "1px solid var(--line)" }}
       >
         <div className="wrap">
-          <span className="eyebrow">06 · What she helps with</span>
+          <SectionHead
+            eyebrow="07 · In the media"
+            title={
+              <>
+                Sharing what she <em>knows</em>.
+              </>
+            }
+            lead="Dr. Desai writes and speaks so that more people can understand mental health, in plain words."
+          />
+          <div className="xpr">
+            <div className="top">
+              <Reveal className="ft">
+                <small>
+                  The Times of India · Talk It Out{" "}
+                  <Confirm>date and link</Confirm>
+                </small>
+                <h3>
+                  When pushing kids to excel in studies, how much is too much?
+                </h3>
+                <p>
+                  In The Times of India&apos;s Talk It Out series, expert
+                  counsellors answer readers&apos; mental health questions. Dr.
+                  Desai, as clinical psychologist and couples therapist,
+                  answered three of them:
+                </p>
+                <ul>
+                  <li>
+                    A parent worried that pressure at home was making two hard
+                    working children stressed before exams.
+                  </li>
+                  <li>
+                    A young man unsure whether to tell a close friend how he
+                    feels.
+                  </li>
+                  <li>
+                    A young woman feeling low while preparing for exams, under
+                    family pressure to marry.
+                  </li>
+                </ul>
+                <p>
+                  Her advice: turn pressure into a shared conversation,
+                  separate one worry from another, and reach out for support
+                  early, because asking for help is a sign of strength.
+                </p>
+              </Reveal>
+              <Reveal className="clip" as="figure" delay={0.08}>
+                <a
+                  href="/images/dr-mithila-desai/toi-talk-it-out-2026.jpg"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <TMHImage
+                    name="dr-mithila-desai/toi-talk-it-out-2026"
+                    sizes="(min-width: 900px) 360px, 86vw"
+                  />
+                </a>
+                <figcaption>
+                  The Times of India, City page · Talk It Out. Tap to read the
+                  full page.
+                </figcaption>
+              </Reveal>
+            </div>
+            <div className="ls">
+              <Reveal as="article">
+                <IconTile name="PEN" />
+                <div>
+                  <h3>Femina</h3>
+                  <p>Guest columnist</p>
+                </div>
+              </Reveal>
+              <Reveal delay={0.06} as="article">
+                <IconTile name="PEN" />
+                <div>
+                  <h3>Mid-day</h3>
+                  <p>Guest columnist</p>
+                </div>
+              </Reveal>
+              <Reveal delay={0.12} as="article">
+                <IconTile name="BOOK" />
+                <div>
+                  <h3>Psycho Logs</h3>
+                  <p>
+                    Guest columnist, and a contributing writer to many other
+                    publications
+                  </p>
+                </div>
+              </Reveal>
+              <Reveal delay={0.18} as="article">
+                <IconTile name="AWARD" />
+                <div>
+                  <h3>ELLE India</h3>
+                  <p>
+                    Mental Health Expert of the Year, Beauty and Wellness
+                    Awards 2026
+                  </p>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        className="sec g"
+        style={{ background: "#fff", borderTop: "1px solid var(--line)" }}
+      >
+        <div className="wrap">
+          <span className="eyebrow">08 · What she helps with</span>
           <div className="xh">
             <h2 className="h2" style={{ marginTop: 22 }}>
               Areas of <em>care</em>.
@@ -422,7 +696,7 @@ export function DoctorPage() {
       <section className="sec g">
         <div className="wrap">
           <FaqSplit
-            eyebrow="07 · Questions"
+            eyebrow="09 · Questions"
             title={
               <>
                 About Dr. <em>Desai</em>.

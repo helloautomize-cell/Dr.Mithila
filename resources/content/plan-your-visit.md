@@ -38,7 +38,7 @@ In person: Monday to Friday 9:30am to 7:00pm, Saturday 9:30am to 3:30pm.
 
 ### Booking
 
-- Online form, phone (87796 51309) or WhatsApp +91 98190 66941.
+- Online form, phone (91677 66941) or WhatsApp +91 91677 66941.
 - We reply within `[CONFIRM: reply time]` during working hours.
 - To change or cancel, please tell us at least `[CONFIRM: hours]` before. See [Appointments, cancellation and refund](/appointments-cancellation-refund/).
 

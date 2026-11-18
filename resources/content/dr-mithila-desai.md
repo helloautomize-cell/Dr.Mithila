@@ -32,7 +32,7 @@ Key facts glass card:
 - Languages: English, Hindi `[CONFIRM]`
 - Sessions: in person in Borivali West, and online
 
-Buttons: [Book with Dr. Desai] [Call 87796 51309]
+Buttons: [Book with Dr. Desai] [Call 91677 66941]
 
 ### About
 
