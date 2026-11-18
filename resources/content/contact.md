@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "Book a Session | The Mental Health, Borivali West"
-description: "Book therapy or an assessment with Dr. Mithila Desai, clinical psychologist, Borivali West. Call 87796 51309, WhatsApp, or use the form."
+description: "Book therapy or an assessment with Dr. Mithila Desai, clinical psychologist, Borivali West. Call 91677 66941, WhatsApp, or use the form."
 url: /contact/
 schema: [ContactPage]
 ```
@@ -27,8 +27,8 @@ Intro: Use the form, call or send a WhatsApp message to book a session with Dr. 
 
 ### Contact cards
 
-- **Call:** 87796 51309 · Mon to Fri 9:30am to 7:00pm, Sat 9:30am to 3:30pm
-- **WhatsApp:** +91 98190 66941
+- **Call:** 91677 66941 · Mon to Fri 9:30am to 7:00pm, Sat 9:30am to 3:30pm
+- **WhatsApp:** +91 91677 66941
 - **Email:** mithiladesai@yahoo.com
 - **Address:** 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant · [Get directions]
 - **Hours:** Monday to Friday 9:30am to 7:00pm, Saturday 9:30am to 3:30pm

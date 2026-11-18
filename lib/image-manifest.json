@@ -84,6 +84,16 @@
     "alt": "Dr. Mithila Desai speaking at the Resilient Living Conference, 2026",
     "focus": "50% 30%"
   },
+  "dr-mithila-desai/dr-portrait": {
+    "src": "resources/images/doctor/dr-portrait.jpg",
+    "alt": "Portrait of Dr. Mithila Desai",
+    "focus": "50% 30%"
+  },
+  "dr-mithila-desai/toi-talk-it-out-2026": {
+    "src": "resources/images/media/toi-talk-it-out-2026.jpg",
+    "alt": "The Times of India, Talk It Out: When pushing kids to excel in studies, how much is too much? Advice from clinical psychologist and couples therapist Mithila Desai",
+    "focus": "50% 50%"
+  },
   "scenes/svc-child-teen": {
     "src": "resources/images/scenes/svc-child-teen.jpg",
     "alt": "A child and parent talking with a psychologist",

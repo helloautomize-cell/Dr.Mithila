@@ -10,6 +10,7 @@ import { PhotoCollage35 } from "@/components/photo-collage-35";
 import { TeamSection } from "@/components/team-section";
 import { WhyBento } from "@/components/why-bento";
 import { AwardCard } from "@/components/award-card";
+import { AwardList } from "@/components/v11";
 import { MapIllustration } from "@/components/map-illustration";
 import { InstagramEditorial } from "@/components/instagram-editorial";
 import { TMHImage } from "@/components/tmh-image";
@@ -37,42 +38,28 @@ const PracticeGallery = dynamic(() =>
 
 const MILESTONES = [
   {
-    era: "1980s",
-    title: "Choosing Psychology",
-    children: (
-      <>
-        At a time when mental health was rarely spoken about at home, she
-        trained as a clinical psychologist in Mumbai. <Confirm />
-      </>
-    ),
+    era: "1986",
+    title: "Choosing psychology",
+    children:
+      "Psychology was a rare choice then, with only about 30 seats across the University of Mumbai and books found mainly at the American library in town. She chose it anyway.",
   },
   {
     era: "1989",
-    title: "Opening a Practice",
-    children: (
-      <>
-        She began seeing clients in Mumbai, with one belief that still shapes
-        every session: people heal when they feel heard.
-      </>
-    ),
+    title: "First steps as a lecturer",
+    children:
+      "Her psychology professor invited her to teach at a reputed college. Two years later she turned fully to clinical and relationship work, the work she loved most.",
+  },
+  {
+    era: "1990s",
+    title: "Taking psychology to schools",
+    children:
+      "She ran workshops for parents and teachers, then founded her own career guidance programme that reached more than 12,000 students a year.",
   },
   {
     era: "Over the years",
-    title: "Schools, Families and Workplaces",
+    title: "Workplaces, writing and recognition",
     children:
-      "Work with students, parents and teachers in schools, counselling for employees through workplace programmes, and training the next generation of psychology students.",
-  },
-  {
-    era: "2023",
-    title: "Excellence in Mental Health and Wellness",
-    children:
-      "Women Entrepreneur Awards, presented to her as clinical psychologist of Power of Mind clinics, the practice's earlier name.",
-  },
-  {
-    era: "2026",
-    title: "Mental Health Expert of the Year",
-    children:
-      'ELLE India Beauty and Wellness Awards. In her words: "Beauty has always been more than skin deep; it begins in the mind."',
+      "Employee counselling for leading companies, guest columns for Femina and Mid-day, and awards from 2006 to the ELLE India honour in 2026.",
   },
   {
     era: "Today",
@@ -371,6 +358,7 @@ export default function Home() {
               objectPosition="30% 20%"
             />
           </div>
+          <AwardList />
         </div>
       </section>
 

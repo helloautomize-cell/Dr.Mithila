@@ -4,6 +4,7 @@ import Link from "next/link";
 
 import { useEffect, useRef } from "react";
 import { Icon, type IconName } from "@/lib/icons";
+import { site } from "@/lib/site-config";
 
 export interface JourneyStep {
   icon: IconName;
@@ -16,7 +17,7 @@ const STEPS: JourneyStep[] = [
   {
     icon: "WA",
     title: "Get in Touch",
-    text: "Use the form, call 87796 51309 or WhatsApp. We ask who the session is for and whether you'd like to meet in person or online.",
+    text: `Use the form, call ${site.phoneDisplay} or WhatsApp. We ask who the session is for and whether you'd like to meet in person or online.`,
   },
   {
     icon: "CAL",
