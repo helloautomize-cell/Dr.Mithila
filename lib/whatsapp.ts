@@ -4,7 +4,7 @@ import type { BookingValues } from "@/lib/booking";
 /*
  * WhatsApp deep link. Pre-fill pattern from site-plan section 3:
  * "Hello, I would like to book a session about [page title]. My name is "
- * CONFIRM: number comes from the old site (+91 91677 66941).
+ * Number comes from site.whatsapp (+91 91677 66941, confirmed by client).
  */
 export function waHref(pageTitle?: string): string {
   const about = pageTitle ? ` about ${pageTitle}` : "";

@@ -1038,3 +1038,48 @@ export function AreasOfCareBento() {
     </div>
   );
 }
+
+/* Earlier honours shown as a text list under the two photo award cards on
+   the home and doctor pages. The 2006 presenter is still unconfirmed, so the
+   line stays dev-only; the 2018 body likewise waits on confirmation. */
+const AWARD_LIST: [string, string, ReactNode][] = [
+  [
+    "2006",
+    "NASP Award for Excellence in the Provision of School Psychological Services",
+    <Confirm key="a">awarding body: Indian Education Society</Confirm>,
+  ],
+  [
+    "2012",
+    "Excellence in Clinical Psychology Award",
+    <>
+      For her work in relationship counselling{" "}
+      <Confirm>awarding body</Confirm>
+    </>,
+  ],
+  [
+    "2018",
+    "Global Women Achievers Award, Psychological Transformer",
+    <Confirm key="a">awarding body</Confirm>,
+  ],
+  [
+    "2023",
+    "Dr. APJ Abdul Kalam Health Award",
+    <>
+      For service excellence in mental health <Confirm>awarding body</Confirm>
+    </>,
+  ],
+];
+
+export function AwardList() {
+  return (
+    <div className="xawl">
+      {AWARD_LIST.map(([year, title, text], i) => (
+        <Reveal as="article" key={title} delay={i * 0.06}>
+          <b>{year}</b>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </Reveal>
+      ))}
+    </div>
+  );
+}
