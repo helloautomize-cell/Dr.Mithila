@@ -25,14 +25,14 @@ posts: [how-online-therapy-works, online-vs-offline-therapy]
 
 ### Intro (answer-first)
 
-Online therapy is a scheduled talking session with a psychologist by video, from a private place of your choice. At The Mental Health, clinical psychologist Dr. Mithila Desai offers online sessions to adults, teenagers, couples and families across India and abroad, using the same approach as sessions in her Borivali West room.
+Online therapy is a scheduled talking session with a psychologist by video, from a private place of your choice. At The Mental Health, I offer online sessions to adults, teenagers, couples and families across India and abroad, using the same approach as sessions in her Borivali West room.
 
 ### At a glance
 
-- **How:** video call at a booked time `[CONFIRM: platform]`
+- **How:** video call at a booked time
 - **Who:** adults, teenagers with parental consent, couples, and some family sessions
 - **You need:** a private room, headphones, a charged device, steady internet
-- **Payment:** `[CONFIRM: UPI, bank transfer]` before or after the session
+- **Payment:** before or after the session
 - **Not suitable for:** emergencies, and most young children
 
 ### Who online therapy suits
@@ -48,21 +48,21 @@ Online therapy is a scheduled talking session with a psychologist by video, from
 
 1. **Book** by form, phone or WhatsApp, and choose "Online".
 2. **Receive a link** and a short note on privacy and what to do if the call drops.
-3. **First session:** Dr. Desai confirms your identity and your location during the session, and asks for an emergency contact. This is standard good practice.
+3. **First session:** I confirm your identity and your location during the session, and ask for an emergency contact. This is standard good practice.
 4. **Sessions** follow the same structure as in person.
-5. **Payment** `[CONFIRM: how]`.
+5. **Payment**, as agreed when you book.
 
 ### Privacy online
 
-- Dr. Desai joins from a private room `[CONFIRM]`.
-- We do not record sessions `[CONFIRM]`, and we ask that you do not either.
+- I join from a private room.
+- We do not record sessions, and we ask that you do not either.
 - Use headphones and a room where you cannot be overheard. Some people sit in a parked car or go for a walk.
 - Avoid shared or office devices if possible.
 - If someone walks in, you can pause or switch to chat.
 
 ### When online is not the right choice
 
-In-person or emergency care is better if you are at high risk of harming yourself, if you are in crisis, or for most young children. Dr. Desai may suggest in-person sessions or another service if she feels online care is not safe enough.
+In-person or emergency care is better if you are at high risk of harming yourself, if you are in crisis, or for most young children. I may suggest in-person sessions or another service if I feel online care is not safe enough.
 
 ### When to get urgent help
 
@@ -72,10 +72,10 @@ In-person or emergency care is better if you are at high risk of harming yoursel
 
 <div class="faq">
 <details><summary>Does online therapy really work?<i></i></summary><p>For many common concerns, including anxiety, depression and stress, studies show video therapy can work about as well as meeting in person. What matters most is the relationship with your therapist and your regular attendance. Some people find it easier to open up from home.</p></details>
-<details><summary>What happens if the internet cuts out?<i></i></summary><p>Dr. Desai will call you back on the link, or on your phone if the video fails. Agree on this at the first session. If you are cut off during a difficult moment, she will try to reach you.</p></details>
+<details><summary>What happens if the internet cuts out?<i></i></summary><p>I will call you back on the link, or on your phone if the video fails. Agree on this at the first session. If you are cut off during a difficult moment, I will try to reach you.</p></details>
 <details><summary>Can couples have online sessions?<i></i></summary><p>Yes, from the same room or, if needed, from two different places. Both partners need privacy and headphones if apart.</p></details>
 <details><summary>Is online therapy cheaper?<i></i></summary><p>We do not list fees on the website; please ask when you book.</p></details>
-<details><summary>Can I do online sessions from my office?<i></i></summary><p>Only if you have a private room where you cannot be overheard. Many people prefer an early morning or evening slot at home `[CONFIRM: such slots exist]`.</p></details>
+<details><summary>Can I do online sessions from my office?<i></i></summary><p>Only if you have a private room where you cannot be overheard. Many people prefer an early morning or evening slot at home.</p></details>
 </div>
 
 Sources:

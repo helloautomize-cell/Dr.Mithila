@@ -60,12 +60,12 @@ H2: A quiet place to be *heard*
 Intro: Starting therapy can feel like a big step. We keep it simple: one experienced psychologist, a private room, and time to talk at your pace.
 
 Cards (6):
-1. **One psychologist who knows your story.** Dr. Mithila Desai sees you herself, from the first session to the last, so you do not repeat your story to someone new each time.
-2. **Many years of practice.** Dr. Desai has worked as a clinical psychologist since 1989, with adults, children, couples, families, schools and workplaces.
+1. **One psychologist who knows your story.** I see you myself, from the first session to the last, so you do not repeat your story to someone new each time.
+2. **Many years of practice.** I have worked as a clinical psychologist since 1989, with adults, children, couples, families, schools and workplaces.
 3. **Therapy and assessment together.** If a question needs testing, such as attention, learning or career aptitude, it can be done here and explained in plain words.
 4. **Private and unhurried.** Sessions are confidential and planned around your concerns. You decide what to share and when.
 5. **In person or online.** Meet in Borivali West or join from home by video, in India or abroad.
-6. **Works with your psychiatrist.** Dr. Desai focuses on therapy and assessment. If medicine may also help, she will say so and work alongside your psychiatrist, so your care stays joined up.
+6. **Works with your psychiatrist.** I focuse on therapy and assessment. If medicine may also help, I will say so and work alongside your psychiatrist, so your care stays joined up.
 
 ### 02 / About the practice
 
@@ -73,7 +73,7 @@ H2: Psychology care in *Borivali West*
 
 Photo labels (off faces): "In Borivali West since 1989" · "In person and online"
 
-Paragraph: The Mental Health is the psychology practice of Dr. Mithila Desai, a clinical psychologist with a PhD `[CONFIRM: subject and university]`. She started her practice in Mumbai in 1989 and has since worked with individuals, couples and families, with children and teenagers and their schools, and with employees through workplace wellbeing programmes. The practice is on Gulmohar Road, Shimpoli, opposite Banana Leaf Restaurant.
+Paragraph: The Mental Health is the psychology practice of Dr. Mithila Desai, a clinical psychologist with a PhD. She started her practice in Mumbai in 1989 and has since worked with individuals, couples and families, with children and teenagers and their schools, and with employees through workplace wellbeing programmes. The practice is on Gulmohar Road, Shimpoli, opposite Banana Leaf Restaurant.
 
 Rows:
 - (individual badge) **Therapy** · For adults, teenagers, children, couples and families
@@ -125,7 +125,7 @@ H2: Your first session, step by *step*
 1. **Get in touch.** Use the form, call 91677 66941 or WhatsApp us. We will ask who the session is for and whether you prefer to meet in person or online.
 2. **Choose a time.** We offer you a slot and send the address or video link.
 3. **Arrive and settle in.** Come a few minutes early. For online sessions, find a private, quiet spot and check your internet.
-4. **Talk.** Dr. Desai asks what brings you in, a little about your life and what you hope will change. You share only what you are ready to share.
+4. **Talk.** I ask what brings you in, a little about your life and what you hope will change. You share only what you are ready to share.
 5. **Agree a plan.** Together you decide whether to meet again, how often, and what to focus on. If an assessment would help, she explains why.
 6. **Keep going.** Sessions continue at a pace that suits you. You can pause, ask questions or stop at any time.
 
@@ -133,7 +133,6 @@ H2: Your first session, step by *step*
 
 Card title: Visit us in *Borivali West*
 Address: 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092 · Opposite Banana Leaf Restaurant
-Chips: only what is true `[CONFIRM: floor, lift, parking]`
 Buttons: [Get directions] [Plan your first session]
 
 ### 05 / Meet Dr. Mithila Desai
@@ -143,15 +142,14 @@ H2: Meet *Dr. Mithila Desai*
 Card:
 - Photo
 - **Dr. Mithila Desai**
-- PhD `[CONFIRM: subject, university]` · `[CONFIRM: master's degree, university]`
-- Clinical psychologist · RCI CRR No. `[CONFIRM]`
-- Chips: 37+ years · English · Hindi `[CONFIRM: Marathi, Gujarati]`
+- PhD
+- Clinical psychologist
+- Chips: 37+ years · English · Hindi
 - Short bio: Works with adults, teenagers, children, couples and families, and has run counselling and wellbeing programmes for schools and workplaces for many years.
 - Buttons: [Book with Dr. Desai] [View profile]
 
 ### 06 / Watch Dr. Desai
 
-Hidden at launch. `[CONFIRM: any talk, interview or column links]`
 
 ### 07 / Concerns we help with
 
@@ -173,10 +171,10 @@ Link: Visit the Health Library →
 H2: Quick *answers*
 
 <div class="faq">
-<details><summary>Is Dr. Mithila Desai a psychologist or a psychiatrist?<i></i></summary><p>Dr. Desai is a clinical psychologist with a PhD. Her care is talking therapy and psychological assessment. A psychiatrist is a medical doctor who prescribes medicine. Many people see only a psychologist; some see both. If medicine may help you, she will say so and can work alongside your psychiatrist.</p></details>
+<details><summary>Is Dr. Mithila Desai a psychologist or a psychiatrist?<i></i></summary><p>I am a clinical psychologist with a PhD. My care is talking therapy and psychological assessment. A psychiatrist is a medical doctor who prescribes medicine. Many people see only a psychologist; some see both. If medicine may help you, I will say so and can work alongside your psychiatrist.</p></details>
 <details><summary>Is what I say kept private?<i></i></summary><p>Yes. What you share in a session stays between you and Dr. Desai. The only exceptions are when someone's life or safety is at serious risk, when a child may be at risk of harm, or when the law requires it. She explains these limits at your first session, so you know exactly where you stand.</p></details>
 <details><summary>Can I have sessions online?<i></i></summary><p>Yes. Online sessions happen by video at a booked time, just like a session in the room. You need a private space, headphones and a steady internet connection. Many people choose online sessions because of travel, work hours or because they live outside Mumbai. Some people mix in-person and online sessions.</p></details>
-<details><summary>How many sessions will I need?<i></i></summary><p>It depends on what you would like help with, how long it has been going on and how often you can come. Some people feel clearer after a few sessions; others meet for several months. Dr. Desai will talk about this with you early on and review progress with you along the way, so you are never unsure why you are coming.</p></details>
+<details><summary>How many sessions will I need?<i></i></summary><p>It depends on what you would like help with, how long it has been going on and how often you can come. Some people feel clearer after a few sessions; others meet for several months. I will talk about this with you early on and review progress with you along the way, so you are never unsure why you are coming.</p></details>
 </div>
 
 Link: See all FAQs →
@@ -186,7 +184,6 @@ Link: See all FAQs →
 H2: Find *us*
 - Address (3 lines) · Get directions
 - Call 91677 66941 · WhatsApp +91 91677 66941 · Email mithiladesai@yahoo.com
-- Hours: `[CONFIRM: in-person days and hours; online hours; phone hours]`
 - Crisis line: Need urgent help? Call 112 or Tele-MANAS 14416.
 - Photo card: building entrance + [Show map] (click to load)
 

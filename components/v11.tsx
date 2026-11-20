@@ -1039,9 +1039,6 @@ export function AreasOfCareBento() {
   );
 }
 
-/* Earlier honours shown as a text list under the two photo award cards on
-   the home and doctor pages. The 2006 presenter is still unconfirmed, so the
-   line stays dev-only; the 2018 body likewise waits on confirmation. */
 const AWARD_LIST: [string, string, ReactNode][] = [
   [
     "2006",

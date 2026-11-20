@@ -19,7 +19,20 @@ function practice() {
       postalCode: "400092",
       addressCountry: "IN",
     },
-    sameAs: [site.instagram],
+    url: `${BASE}/`,
+    email: site.email,
+    hasMap: site.mapsUrl,
+    priceRange: "₹₹",
+    isAcceptingNewPatients: true,
+    availableLanguage: ["English", "Hindi"],
+    openingHoursSpecification: [
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:30", closes: "19:00" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "09:30", closes: "15:30" },
+    ],
+    founder: { "@id": `${BASE}/#dr-mithila-desai` },
+    employee: { "@id": `${BASE}/#dr-mithila-desai` },
+    knowsAbout: ["anxiety", "depression", "stress and burnout", "trauma", "relationship and couples counselling", "child and teen therapy", "psychological assessment", "career guidance", "addiction and habits", "online therapy"],
+    sameAs: [site.mapsUrl, site.instagram],
     areaServed: [
       "Borivali",
       "Kandivali",
@@ -43,6 +56,10 @@ function doctor() {
     jobTitle: "Clinical Psychologist",
     worksFor: { "@id": `${BASE}/#practice` },
     knowsLanguage: ["en", "hi"],
+    url: `${BASE}/dr-mithila-desai/`,
+    description: "Clinical psychologist in Borivali West, Mumbai, in practice since 1989. Talking therapy and psychological assessment for adults, teenagers, children, couples and families, in person and online.",
+    award: "ELLE India Mental Health Expert of the Year, 2026",
+    knowsAbout: ["clinical psychology", "psychotherapy", "psychological assessment", "mindfulness", "career guidance"],
     sameAs: [site.instagram],
   };
 }

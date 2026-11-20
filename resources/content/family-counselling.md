@@ -24,7 +24,7 @@ related: [/child-and-teen-therapy/, /couples-counselling/, /grief-and-loss/]
 
 ### Intro (answer-first)
 
-Family counselling brings family members together to understand a shared difficulty and find better ways to live with each other. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai offers family sessions and parenting support for families with children, teenagers or adult members, including joint families.
+Family counselling brings family members together to understand a shared difficulty and find better ways to live with each other. At The Mental Health in Borivali West, I offer family sessions and parenting support for families with children, teenagers or adult members, including joint families.
 
 ### At a glance
 
@@ -57,7 +57,7 @@ Parents can come on their own for help with:
 ### What happens in sessions
 
 1. **Hearing everyone.** Each person gets a turn to speak and be heard.
-2. **Looking at patterns.** Dr. Desai helps the family see what keeps a problem going, rather than who is to blame.
+2. **Looking at patterns.** I help the family see what keeps a problem going, rather than who is to blame.
 3. **Small changes.** The family agrees on practical steps at home.
 4. **Different combinations.** Some sessions include everyone, some only parents or only siblings.
 
@@ -68,10 +68,10 @@ Parents can come on their own for help with:
 ### FAQs
 
 <div class="faq">
-<details><summary>Does everyone in the family have to come?<i></i></summary><p>No. It often helps to have the people most involved, but sessions can start with whoever is willing. Change in one or two people often helps the whole family. Dr. Desai will suggest who to include as things progress.</p></details>
+<details><summary>Does everyone in the family have to come?<i></i></summary><p>No. It often helps to have the people most involved, but sessions can start with whoever is willing. Change in one or two people often helps the whole family. I will suggest who to include as things progress.</p></details>
 <details><summary>Can grandparents join?<i></i></summary><p>Yes. In many Indian families grandparents play a big role in raising children, and including them can make plans easier to follow at home.</p></details>
 <details><summary>Is family counselling only for big problems?<i></i></summary><p>No. Many families come during a change, such as a new baby, a move or a child starting college, to adjust well before small problems grow.</p></details>
-<details><summary>What if a family member has a mental health condition?<i></i></summary><p>Family sessions can help everyone understand the condition, reduce blame and conflict, and support recovery. If medicine is involved, Dr. Desai can work alongside the psychiatrist with consent.</p></details>
+<details><summary>What if a family member has a mental health condition?<i></i></summary><p>Family sessions can help everyone understand the condition, reduce blame and conflict, and support recovery. If medicine is involved, I can work alongside the psychiatrist with consent.</p></details>
 </div>
 
 Sources:

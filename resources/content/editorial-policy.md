@@ -19,7 +19,7 @@ url: /editorial-policy/
 H1: Editorial and clinical review *policy*
 
 ### Who writes and reviews our content
-Every page and article is written or reviewed by Dr. Mithila Desai, PhD, clinical psychologist, RCI CRR No. `[CONFIRM]`. Some content is drafted by Automize Media Labs, our website partner, and is published only after Dr. Desai has reviewed and approved it.
+Every page and article is written by Dr. Mithila Desai, PhD, clinical psychologist.
 
 ### Our standards
 - Plain, accurate language that respects the reader

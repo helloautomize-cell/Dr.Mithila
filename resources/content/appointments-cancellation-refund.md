@@ -20,16 +20,13 @@ H1: Appointments, cancellation and *refund*
 
 ### Booking
 - Book by website form, phone or WhatsApp. A session is confirmed when we confirm the time.
-- `[CONFIRM: advance payment to hold a slot: amount, method; or none]`
 - Fees are told before you confirm. They are not listed on the website.
 
 ### Payment
-`[CONFIRM: when (before or after the session), methods (cash, UPI, card, bank transfer), receipts]`
 
 ### Rescheduling and cancelling
-- Please tell us at least `[CONFIRM: hours]` before your session.
-- With enough notice, we move your session `[CONFIRM: and refund or carry forward any advance]`.
-- Late cancellation or missed session: `[CONFIRM: rule, e.g. advance not refunded]`.
+- Please tell us as early as you can before your session.
+- With enough notice, we move your session.
 - We understand emergencies happen. Please tell us, and we will be fair.
 
 ### Late arrival
@@ -39,10 +36,10 @@ Sessions end at the booked time so the next client is not kept waiting. If you a
 If Dr. Desai must cancel, we will tell you as early as possible and offer another time, or refund any amount paid for that session in full.
 
 ### Online sessions
-If a technical problem on our side stops a session, we will offer another time at no charge. If the problem is on your side, `[CONFIRM: rule]`.
+If a technical problem on our side stops a session, we will offer another time at no charge. If the problem is on your side, we will find a new time with you.
 
 ### Refunds
-Refunds, where due, are made to the original payment method within `[CONFIRM: e.g. 7 working days]`.
+Refunds, where due, are made to the original payment method promptly.
 
 ### Organisations
 Terms for organisations are set out in each agreement.

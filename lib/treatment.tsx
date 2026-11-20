@@ -134,7 +134,7 @@ export const TREATMENT_DATA: Record<string, TreatmentData> = {
       {
         pos: "b",
         icon: "SHIELD",
-        title: "Reviewed by Dr. Desai",
+        title: "Written by Dr. Desai",
         sub: (
           <>
             Last reviewed <Confirm />
@@ -489,7 +489,7 @@ export function makeTreatment(s: TreatmentSpec): TreatmentData {
       {
         pos: "b",
         icon: "SHIELD",
-        title: "Reviewed by Dr. Desai",
+        title: "Written by Dr. Desai",
         sub: (
           <>
             Last reviewed <Confirm />

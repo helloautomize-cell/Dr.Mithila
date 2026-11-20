@@ -35,7 +35,7 @@ const FACTS: [string, React.ReactNode][] = [
   [
     "Registration",
     <>
-      RCI, CRR No. <Confirm />
+      Registered with the Rehabilitation Council of India (RCI)
     </>,
   ],
   ["In practice", "35 years"],
@@ -63,22 +63,22 @@ const HOW = [
   {
     icon: "LEAF" as const,
     t: "The Present Moment",
-    p: "Mindfulness, noticing what is happening now without judging it, is at the heart of how she works.",
+    p: "Mindfulness, noticing what is happening now without judging it, is at the heart of how I work.",
   },
   {
     icon: "STAR" as const,
     t: "Your Strengths",
-    p: "She looks at what already helps you, and builds on it.",
+    p: "I look at what already helps you, and build on it.",
   },
   {
     icon: "CHAT" as const,
     t: "Plain Words",
-    p: "She explains what she notices and why she suggests something, so therapy never feels like a mystery.",
+    p: "I explain what I notice and why I suggest something, so therapy never feels like a mystery.",
   },
   {
     icon: "LINK" as const,
     t: "Working with Others",
-    p: "With your consent, she can speak with your psychiatrist, doctor or your child's school.",
+    p: "With your consent, I can speak with your psychiatrist, doctor or your child's school.",
   },
 ];
 
@@ -153,7 +153,7 @@ export function DoctorPage() {
               </p>
               <small>
                 Dr. Desai&apos;s guiding principle{" "}
-                <Confirm>as her words</Confirm>
+                <Confirm>as my words</Confirm>
               </small>
             </div>
           </Reveal>
@@ -163,16 +163,16 @@ export function DoctorPage() {
               Thirty five years of <em>listening</em>.
             </h2>
             <p className="lead" style={{ maxWidth: "none" }}>
-              Dr. Mithila Desai is a clinical psychologist in Borivali West,
-              Mumbai. She holds a PhD and has worked in psychology for 35 years.
-              She sees adults, teenagers, children, couples and families for
+              I am a clinical psychologist in Borivali West,
+              Mumbai. I hold a PhD and have worked in psychology for 35 years.
+              I see adults, teenagers, children, couples and families for
               talking therapy and psychological assessment, in person and
               online.
             </p>
             <p className="muted">
-              Alongside her clinical work, she has worked with schools for many
+              Alongside my clinical work, I have worked with schools for many
               years, supporting students, parents and teachers, and has
-              counselled employees through workplace programmes. She began her
+              counselled employees through workplace programmes. I began my
               career as a psychology lecturer in 1989, and writes for
               newspapers and magazines.
             </p>
@@ -183,7 +183,7 @@ export function DoctorPage() {
               <div>
                 <b>Therapy first, with care joined up</b>
                 <p>
-                  As a clinical psychologist, Dr. Desai helps through talking
+                  As a clinical psychologist, I help through talking
                   therapy and assessment. When medicine may also help, she
                   suggests a psychiatrist and, with your consent, works
                   alongside them.
@@ -199,7 +199,7 @@ export function DoctorPage() {
           <TherapyPath
             sticky={
               <>
-                <span className="eyebrow">02 · Her story</span>
+                <span className="eyebrow">02 · My story</span>
                 <h2 className="h2" style={{ margin: "22px 0 20px" }}>
                   A life spent helping people <em>be heard</em>.
                 </h2>
@@ -216,18 +216,17 @@ export function DoctorPage() {
                 icon: "FAMILY",
                 n: "Growing up",
                 title: "A home where feelings were spoken about",
-                text: "She grew up as the middle child in a Maharashtrian business family, with parents who were progressive for their time. Feelings, needs and opinions were discussed openly at home, and no topic was off limits. Her family often helped people in need, and that care for others shaped her early on.",
+                text: "I grew up as the middle child in a Maharashtrian business family, with parents who were progressive for their time. Feelings, needs and opinions were discussed openly at home, and no topic was off limits. My family often helped people in need, and that care for others shaped my early on.",
               },
               {
                 icon: "COMPASS",
                 n: "School years",
-                title: "A mentor who saw her strengths",
+                title: "A mentor who saw my strengths",
                 text: (
                   <>
-                    Her mother chose a retired scientist{" "}
-                    <Confirm>institute</Confirm> to tutor her, and he encouraged
-                    her to make social and behavioural science her main focus.
-                    At school she was head girl, captain of her RSP team and was
+                    My mother chose a retired scientist to tutor me, and he encouraged
+                    me to make social and behavioural science my main focus.
+                    At school I was head girl, captain of my RSP team and was
                     selected for an interstate cultural event.
                   </>
                 ),
@@ -236,13 +235,13 @@ export function DoctorPage() {
                 icon: "BOOK",
                 n: "1986",
                 title: "Choosing psychology",
-                text: "There were only about 30 psychology seats across the University of Mumbai, and books were found mainly at the American library in town. She chose the subject anyway, and still counts those years of effort among her most valuable.",
+                text: "There were only about 30 psychology seats across the University of Mumbai, and books were found mainly at the American library in town. I chose the subject anyway, and still counts those years of effort among my most valuable.",
               },
               {
                 icon: "CAP",
                 n: "1989",
                 title: "Teaching, then the therapy room",
-                text: "Her psychology professor invited her to lecture at a reputed college. After two years of teaching she turned to what drew her most: helping people with complex emotional and relationship difficulties.",
+                text: "My psychology professor invited me to lecture at a reputed college. After two years of teaching I turned to what drew me most: helping people with complex emotional and relationship difficulties.",
               },
               {
                 icon: "SCHOOL",
@@ -250,10 +249,10 @@ export function DoctorPage() {
                 title: "Taking psychology to schools",
                 text: (
                   <>
-                    When few people knew what a psychologist did, she went to
-                    schools herself, running seminars for parents at D.A.V.
-                    schools. She then founded her own career guidance
-                    programme, starting at IES schools, her own school. With a
+                    When few people knew what a psychologist did, I went to
+                    schools myself, running seminars for parents at D.A.V.
+                    schools. I then founded my own career guidance
+                    programme, starting at IES schools, my own school. With a
                     team of trusted counsellors it reached more than 12,000
                     students a year, with workshops for parents and teachers,
                     and published career guidance magazines to support students
@@ -266,13 +265,13 @@ export function DoctorPage() {
                 icon: "BRIEF",
                 n: "Alongside",
                 title: "Workplaces and the written word",
-                text: "As an employee assistance (EAP) consultant to leading companies, she has supported employees through clinical and personal concerns. She has written as a guest columnist for Femina, Mid-day and Psycho Logs, and answers readers' questions in The Times of India.",
+                text: "As an employee assistance (EAP) consultant to leading companies, I have supported employees through clinical and personal concerns. I have written as a guest columnist for Femina, Mid-day and Psycho Logs, and answers readers' questions in The Times of India.",
               },
               {
                 icon: "SPROUT",
                 n: "Today",
                 title: "The Mental Health, Borivali West",
-                text: "She continues to see adults, children, couples and families, in person and online, with the same belief she started with: people grow when they feel truly heard.",
+                text: "I continue to see adults, children, couples and families, in person and online, with the same belief I started with: people grow when they feel truly heard.",
               },
             ]}
           />
@@ -286,14 +285,14 @@ export function DoctorPage() {
                 Life brought its share of hard days: losing loved ones,
                 recovering from serious injuries after accidents, moving
                 between cities, and balancing work with raising two daughters,
-                both now entrepreneurs. What carried her through was staying
-                in the present moment. It came to her naturally long before
-                she knew the word mindfulness, and today it is at the heart of
-                how she helps others.
+                both now entrepreneurs. What carried me through was staying
+                in the present moment. It came to me naturally long before
+                I knew the word mindfulness, and today it is at the heart of
+                how I help others.
               </p>
             </Reveal>
             <Reveal className="q" delay={0.08}>
-              <small>In her words</small>
+              <small>In my words</small>
               <blockquote>
                 &quot;Hard times often teach us what our spirit needs most.
                 Hold your head up, keep going, and let life strengthen you.
@@ -317,7 +316,7 @@ export function DoctorPage() {
       <section className="sec g">
         <div className="wrap">
           <SectionHead
-            eyebrow="03 · How she works"
+            eyebrow="03 · How I work"
             title={
               <>
                 Listening comes <em>first</em>.
@@ -348,7 +347,7 @@ export function DoctorPage() {
                 Schools, workplaces and <em>stages</em>.
               </>
             }
-            lead="Much of her work happens where people learn, work and gather."
+            lead="Much of my work happens where people learn, work and gather."
           />
           <div className="xbey">
             <Reveal className="ph">
@@ -415,11 +414,6 @@ export function DoctorPage() {
                 <h2 className="h2" style={{ margin: "22px 0 20px" }}>
                   Education, roles and <em>awards</em>.
                 </h2>
-                <p className="notebox">
-                  Directory listings disagree on her degrees and years. The
-                  final list will come from Dr. Desai.{" "}
-                  <Confirm>full list</Confirm>
-                </p>
               </>
             }
             steps={[
@@ -582,7 +576,7 @@ export function DoctorPage() {
                 Sharing what she <em>knows</em>.
               </>
             }
-            lead="Dr. Desai writes and speaks so that more people can understand mental health, in plain words."
+            lead="I write and speak so that more people can understand mental health, in plain words."
           />
           <div className="xpr">
             <div className="top">
@@ -615,7 +609,7 @@ export function DoctorPage() {
                   </li>
                 </ul>
                 <p>
-                  Her advice: turn pressure into a shared conversation,
+                  My advice: turn pressure into a shared conversation,
                   separate one worry from another, and reach out for support
                   early, because asking for help is a sign of strength.
                 </p>
@@ -682,7 +676,7 @@ export function DoctorPage() {
         style={{ background: "#fff", borderTop: "1px solid var(--line)" }}
       >
         <div className="wrap">
-          <span className="eyebrow">08 · What she helps with</span>
+          <span className="eyebrow">08 · What I help with</span>
           <div className="xh">
             <h2 className="h2" style={{ marginTop: 22 }}>
               Areas of <em>care</em>.
@@ -718,7 +712,7 @@ export function DoctorPage() {
             faqs={[
               {
                 q: 'Why is a psychologist called "Dr."?',
-                a: 'Dr. Desai holds a PhD, the highest university degree, which is why she uses the title "Dr.". Her training is in understanding thoughts, feelings and behaviour, and helping people through talking therapy and assessment. When medicine is part of the plan, she works alongside a psychiatrist.',
+                a: 'I hold a PhD, the highest university degree, which is why I use the title "Dr.". My training is in understanding thoughts, feelings and behaviour, and helping people through talking therapy and assessment. When medicine is part of the plan, I work alongside a psychiatrist.',
               },
               {
                 q: "Does Dr. Desai see children?",
@@ -742,8 +736,8 @@ export function DoctorPage() {
                 ),
               },
               {
-                q: "Can she give me a certificate or a letter?",
-                a: "After an assessment she writes a report. She can also write letters for schools, colleges or employers when appropriate and you agree. Official disability certificates are issued by government medical boards.",
+                q: "Can you give me a certificate or a letter?",
+                a: "After an assessment I write a report. I can also write letters for schools, colleges or employers when appropriate and you agree. Official disability certificates are issued by government medical boards.",
               },
             ]}
           />
@@ -916,7 +910,7 @@ export function ServicesPageV11() {
                 For one person, two, or a whole <em>family</em>.
               </>
             }
-            lead="Pick who the sessions are for. Dr. Desai adapts how she works to each."
+            lead="Pick who the sessions are for. I adapt how I work to each."
           />
           <div className="xways">
             {WAYS.map((w) => (
@@ -1047,8 +1041,8 @@ export function TeamPage() {
         }
         lead={
           <>
-            The practice is led by clinical psychologist Dr. Mithila Desai, who
-            sees clients herself. She leads a multidisciplinary team, so you are
+            I am Dr. Mithila Desai, a clinical psychologist, and I
+            see clients myself. I lead a multidisciplinary team, so you are
             supported by the right person, and medicine can be considered by a
             psychiatrist when it may help. <Confirm>team list</Confirm>
           </>
@@ -1170,7 +1164,7 @@ export function TeamPage() {
                 One plan, decided <em>with</em> you.
               </>
             }
-            lead="You are never passed around. Dr. Desai stays with you and brings others in only when it helps."
+            lead="You are never passed around. I stay with you and bring others in only when it helps."
           />
           <CareFlow4
             steps={[
@@ -1182,12 +1176,12 @@ export function TeamPage() {
               {
                 icon: "USER",
                 title: "You Meet Dr. Desai",
-                text: "Your first session is with her. You talk, and agree on a plan.",
+                text: "Your first session is with me. You talk, and agree on a plan.",
               },
               {
                 icon: "LINK",
                 title: "A Colleague Joins, if Needed",
-                text: "For example, a psychiatrist to talk about medicine. She explains why and asks first.",
+                text: "For example, a psychiatrist to talk about medicine. I explain why and ask first.",
               },
               {
                 icon: "COMPASS",
@@ -1223,7 +1217,7 @@ export function TeamPage() {
               {
                 icon: "HEART",
                 title: "Your Choice of Psychiatrist",
-                text: "Keep your own if you have one. Dr. Desai can work alongside them.",
+                text: "Keep your own if you have one. I can work alongside them.",
               },
             ]}
           />
@@ -1277,7 +1271,7 @@ export function TeamPage() {
                   <>
                     Unless you ask for someone else, your sessions are with Dr.
                     Mithila Desai. If another team member would suit you better,
-                    for example a psychiatrist to talk about medicine, she will
+                    for example a psychiatrist to talk about medicine, I will
                     explain why and ask for your consent first. <Confirm />
                   </>
                 ),
@@ -1292,7 +1286,7 @@ export function TeamPage() {
               },
               {
                 q: "Can I keep my own psychiatrist?",
-                a: "Yes. You choose. With your consent, Dr. Desai can work alongside them.",
+                a: "Yes. You choose. With your consent, I can work alongside them.",
               },
             ]}
           />

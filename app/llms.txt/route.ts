@@ -81,7 +81,30 @@ export function GET() {
 The Mental Health is a psychology practice led by Dr. Mithila Desai, a
 clinical psychologist practising since 1989. Sessions are by appointment,
 in person in Borivali West or by video. In an emergency call 112, or
-Tele-MANAS 14416 (free, 24 hours) — this site is not a crisis service.
+Tele-MANAS 14416 (free, 24 hours); this site is not a crisis service.
+
+## Key facts
+
+- Practice: The Mental Health (earlier known as Power of Mind), ${"Borivali West, Mumbai"}
+- Psychologist: Dr. Mithila Desai, PhD, clinical psychologist, in practice since 1989; ELLE India Mental Health Expert of the Year, 2026
+- Address: 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092 (inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, room C-2, opposite Banana Leaf Restaurant)
+- Phone and WhatsApp: +91 91677 66941. Email: mithiladesai@yahoo.com
+- Hours: Mon to Fri 9:30am to 7:00pm, Sat 9:30am to 3:30pm
+- Sessions: in person in Borivali West, or online by video (including for Indians living abroad)
+- Languages: English and Hindi
+- Patients come from: Borivali, Kandivali, Dahisar, Malad, Goregaon, Mira Road and the rest of Mumbai, and online from across India and abroad
+- Fees: shared at the time of booking
+
+## Psychologist or psychiatrist?
+
+A clinical psychologist like Dr. Desai helps through talking therapy and psychological assessment and does not prescribe medicine. A psychiatrist is a medical doctor who can prescribe. When medicine may help, Dr. Desai suggests a psychiatrist and, with consent, works alongside them.
+
+## Words people use (English, Hindi, Marathi)
+
+- Anxiety: ghabrahat, tension, chinta
+- Depression: udaasi, mann nahi lagna
+- Counselling: therapy, baat karke ilaaj
+- Stress at work: kaam ka tension
 
 ## Services
 
@@ -98,13 +121,20 @@ ${PRACTICE.map(link).join("\n")}
 ## Health Library
 
 - [Health Library index](${BASE}${LIB_BASE}) — plain-language guides written
-  or reviewed by Dr. Desai
+  by Dr. Desai
 ${topics.join("\n")}
 ${guides.join("\n")}
 
 ## Policies
 
 ${LEGAL.map(link).join("\n")}
+
+## Profiles
+
+- Google Business Profile: https://maps.app.goo.gl/Eem6wa6ysR3Swfs27
+- Instagram: https://www.instagram.com/dr.mithiladesai/
+
+Website powered by Automize Media Labs (https://www.automizemedialabs.com/)
 `;
 
   return new Response(md, {

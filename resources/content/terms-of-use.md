@@ -53,7 +53,7 @@ Links (for example to Tele-MANAS or Google Maps) are for convenience. We are not
 We work to keep information accurate and current but cannot promise it is complete or free of error. To the extent allowed by law, we are not liable for loss from using this website. Nothing in these terms limits rights you have under Indian consumer law.
 
 ### 11. Governing law
-These terms are governed by the laws of India. Courts in Mumbai have jurisdiction `[CONFIRM]`.
+These terms are governed by the laws of India. Courts in Mumbai have jurisdiction.
 
 ### 12. Changes
 We may update these terms. The date at the top shows the latest version.

@@ -23,7 +23,7 @@ related: [/individual-therapy/, /couples-counselling/, /family-counselling/, /on
 
 ### Intro (answer-first)
 
-Affirmative counselling means therapy in which your sexual orientation and gender identity are respected as natural parts of who you are, not as problems to be fixed. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai offers confidential, affirmative counselling for lesbian, gay, bisexual, transgender, queer, intersex, asexual and questioning people, their partners and their families, in person or online.
+Affirmative counselling means therapy in which your sexual orientation and gender identity are respected as natural parts of who you are, not as problems to be fixed. At The Mental Health in Borivali West, I offer confidential, affirmative counselling for lesbian, gay, bisexual, transgender, queer, intersex, asexual and questioning people, their partners and their families, in person or online.
 
 ### At a glance
 
@@ -49,7 +49,7 @@ The Indian Psychiatric Society stated in 2018 that homosexuality is not a mental
 ### FAQs
 
 <div class="faq">
-<details><summary>Will you tell my family?<i></i></summary><p>No. What you share stays private, apart from the safety exceptions that apply to every client. If you are under 18, a parent normally gives consent for sessions; Dr. Desai will explain how she protects your privacy within that.</p></details>
+<details><summary>Will you tell my family?<i></i></summary><p>No. What you share stays private, apart from the safety exceptions that apply to every client. If you are under 18, a parent normally gives consent for sessions; I will explain how I protect your privacy within that.</p></details>
 <details><summary>My child has come out. Can I come alone?<i></i></summary><p>Yes. Many parents come on their own first to understand their feelings and learn how to support their child.</p></details>
 </div>
 

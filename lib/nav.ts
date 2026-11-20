@@ -202,7 +202,6 @@ export const PATH_LABELS: Record<string, string> = Object.fromEntries([
   ["get-help-now", "Get help now"],
   ["health-library", "Health Library"],
   ["thank-you", "Thank you"],
-  ["styleguide", "Styleguide"],
   ...SERVICE_GROUPS.flatMap((g) =>
     g.columns.flatMap((c) =>
       c.links.map(

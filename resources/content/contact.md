@@ -19,7 +19,7 @@ schema: [ContactPage]
 
 H1: Book a session or *contact* us
 
-Intro: Use the form, call or send a WhatsApp message to book a session with Dr. Mithila Desai. We reply within `[CONFIRM: reply time]` during working hours.
+Intro: Use the form, call or send a WhatsApp message to book a session with Dr. Mithila Desai. We reply as soon as we can during working hours.
 
 > **If you are in danger or thinking of ending your life, please do not use this form.** Call 112 or Tele-MANAS 14416, free and open 24 hours.
 
