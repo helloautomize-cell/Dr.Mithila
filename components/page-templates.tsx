@@ -110,7 +110,7 @@ const SESSION_STEPS = [
     icon: "SHIELD" as const,
     n: "01",
     title: "Welcome",
-    text: "Dr. Desai explains confidentiality and its limits, and how sessions work.",
+    text: "I explain confidentiality and its limits, and how sessions work.",
   },
   {
     icon: "CHAT" as const,
@@ -155,7 +155,7 @@ function VisitPage({ page }: { page: PageContent }) {
               Plan your first <em>session</em>.
             </h1>
             <p className="lead">
-              Your first session with Dr. Desai is a conversation, not a test.
+              Your first session with me is a conversation, not a test.
               You talk about what brings you in, she asks a few questions to
               understand your situation, and together you decide on next steps.
             </p>

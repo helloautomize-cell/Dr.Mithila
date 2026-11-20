@@ -25,7 +25,7 @@ posts: [panic-attack-vs-anxiety-attack, panic-attacks]
 
 ### Intro (answer-first)
 
-Anxiety is the body's alarm system staying switched on, with worry, tension and fear that are out of proportion to what is happening or that will not go away. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai helps adults, teenagers and children understand their anxiety and learn practical ways to calm it, in person or online.
+Anxiety is the body's alarm system staying switched on, with worry, tension and fear that are out of proportion to what is happening or that will not go away. At The Mental Health in Borivali West, I help adults, teenagers and children understand their anxiety and learn practical ways to calm it, in person or online.
 
 ### At a glance
 
@@ -59,9 +59,9 @@ Important: chest pain, breathlessness and fainting can also have physical causes
 4. **Facing fears gradually.** Small, planned steps back into situations you have been avoiding, at a pace you agree to.
 5. **Preventing setbacks.** A plan for what to do if anxiety returns.
 
-Dr. Desai decides how to work with you after she has understood your concerns, your history and your goals. She draws on established talking therapies such as [CONFIRM: approaches she uses, in plain words; sources mention CBT, REBT, mindfulness and acceptance-based work], and explains each step as you go.
+I decide how to work with you after I have understood your concerns, your history and your goals. I draw on established talking therapies and explain each step as you go.
 
-Talk therapy helps many people on its own. When medicine may also help, Dr. Desai will tell you and suggest a psychiatrist, and with your consent she can work alongside them. Please do not stop or change any prescribed medicine without speaking to the doctor who prescribed it.
+Talk therapy helps many people on its own. When medicine may also help, I will tell you and suggest a psychiatrist, and with your consent I can work alongside them. Please do not stop or change any prescribed medicine without speaking to the doctor who prescribed it.
 
 ### Simple things to try today
 
@@ -80,7 +80,7 @@ Talk therapy helps many people on its own. When medicine may also help, Dr. Desa
 <div class="faq">
 <details><summary>Is anxiety a real health problem or just stress?<i></i></summary><p>Everyone feels anxious sometimes. Anxiety becomes a health problem when it is strong, frequent and lasts for weeks, and when it starts to limit your work, study, sleep or relationships. It is common, is not a weakness, and responds well to the right help.</p></details>
 <details><summary>Can a panic attack harm my heart?<i></i></summary><p>A panic attack feels frightening, but in a healthy heart it is not dangerous. Because chest pain and breathlessness can also come from heart or lung problems, please get a medical check if the symptoms are new, different or severe. Once a doctor has ruled out a physical cause, therapy can help you manage panic.</p></details>
-<details><summary>Will I always have anxiety?<i></i></summary><p>Many people find their anxiety reduces a great deal with therapy and stays manageable. Some notice it returning in stressful times, but with the skills they have learnt, it no longer takes over. Dr. Desai will help you plan for this.</p></details>
+<details><summary>Will I always have anxiety?<i></i></summary><p>Many people find their anxiety reduces a great deal with therapy and stays manageable. Some notice it returning in stressful times, but with the skills they have learnt, it no longer takes over. I will help you plan for this.</p></details>
 <details><summary>Is it better to avoid what makes me anxious?<i></i></summary><p>Avoiding brings short-term relief but usually makes anxiety stronger over time. Therapy helps you return to what you have been avoiding, slowly and with support, so your confidence grows.</p></details>
 <details><summary>Can children have anxiety?<i></i></summary><p>Yes. Children may show anxiety through stomach aches, clinginess, tears before school or trouble sleeping. See [Child and teen therapy](/child-and-teen-therapy/).</p></details>
 </div>

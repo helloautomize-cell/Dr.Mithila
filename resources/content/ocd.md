@@ -25,7 +25,7 @@ posts: [ocd-therapy-what-it-involves]
 
 ### Intro (answer-first)
 
-Obsessive compulsive disorder, or OCD, is a condition in which unwanted, distressing thoughts (obsessions) lead to repeated actions or mental rituals (compulsions) done to feel safe or reduce anxiety. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai offers therapy for OCD in adults, teenagers and children, in person or online.
+Obsessive compulsive disorder, or OCD, is a condition in which unwanted, distressing thoughts (obsessions) lead to repeated actions or mental rituals (compulsions) done to feel safe or reduce anxiety. At The Mental Health in Borivali West, I offer therapy for OCD in adults, teenagers and children, in person or online.
 
 ### At a glance
 
@@ -54,7 +54,7 @@ Having a disturbing thought does not mean you want it or will act on it. In OCD,
 
 Therapy is done at a pace you agree to. Nothing is forced.
 
-Talk therapy helps many people on its own. When medicine may also help, Dr. Desai will tell you and suggest a psychiatrist, and with your consent she can work alongside them. Please do not stop or change any prescribed medicine without speaking to the doctor who prescribed it.
+Talk therapy helps many people on its own. When medicine may also help, I will tell you and suggest a psychiatrist, and with your consent I can work alongside them. Please do not stop or change any prescribed medicine without speaking to the doctor who prescribed it.
 
 ### When to get urgent help
 
@@ -65,7 +65,7 @@ Talk therapy helps many people on its own. When medicine may also help, Dr. Desa
 <div class="faq">
 <details><summary>Is liking things clean the same as OCD?<i></i></summary><p>No. Many people like order or cleanliness. OCD involves distressing thoughts and rituals that take up a lot of time (often more than an hour a day), are hard to resist, and interfere with life. People with OCD usually know the rituals are excessive but feel unable to stop.</p></details>
 <details><summary>Can OCD go away completely?<i></i></summary><p>OCD is often a long-term condition, but it can become much milder and much less disruptive. Many people learn to manage it so that it no longer controls their days. Symptoms may rise during stress, and the skills from therapy help bring them down again.</p></details>
-<details><summary>Should my family keep reassuring me?<i></i></summary><p>Reassurance brings short relief but feeds OCD over time. Family members can learn, with guidance, to respond kindly without joining the rituals. Dr. Desai can include family in some sessions.</p></details>
+<details><summary>Should my family keep reassuring me?<i></i></summary><p>Reassurance brings short relief but feeds OCD over time. Family members can learn, with guidance, to respond kindly without joining the rituals. I can include family in some sessions.</p></details>
 <details><summary>Can children have OCD?<i></i></summary><p>Yes. OCD often starts in childhood or the teenage years. Children may hide rituals or ask parents to join in. Early help makes a real difference. See [Child and teen therapy](/child-and-teen-therapy/).</p></details>
 <details><summary>Can OCD therapy be done online?<i></i></summary><p>Yes. Many ERP steps can be practised at home, with Dr. Desai guiding you by video. In-person sessions may suit some situations better.</p></details>
 </div>

@@ -24,18 +24,18 @@ related: [/stress-and-burnout/, /depression/, /family-counselling/]
 
 ### Intro (answer-first)
 
-A habit becomes a problem when it is hard to control and starts to harm your health, relationships, work or money. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai offers counselling for people who want to cut down or stop alcohol, tobacco, cannabis, gaming, gambling, phone use and other habits, and support for their families.
+A habit becomes a problem when it is hard to control and starts to harm your health, relationships, work or money. At The Mental Health in Borivali West, I offer counselling for people who want to cut down or stop alcohol, tobacco, cannabis, gaming, gambling, phone use and other habits, and support for their families.
 
 ### At a glance
 
-- **Habits we can help with:** alcohol, tobacco and nicotine, cannabis, gaming, betting, phone and social media, pornography, shopping `[CONFIRM: list]`
+- **Habits we can help with:** alcohol, tobacco and nicotine, cannabis, gaming, betting, phone and social media, pornography, shopping
 - **Counselling:** understanding triggers, building motivation, planning change, preventing relapse
 - **Medical care:** needed for withdrawal from alcohol and some drugs (see below)
 - **Families:** support for family members, even if the person is not ready
 
 ### Important: medical safety
 
-Stopping alcohol suddenly after heavy daily drinking, or stopping some sedative medicines, can cause dangerous withdrawal, including seizures. Please speak to a doctor or psychiatrist before stopping. Psychologists do not provide medical detox. Dr. Desai can work alongside your doctor or a de-addiction centre.
+Stopping alcohol suddenly after heavy daily drinking, or stopping some sedative medicines, can cause dangerous withdrawal, including seizures. Please speak to a doctor or psychiatrist before stopping. Psychologists do not provide medical detox. I can work alongside your doctor or a de-addiction centre.
 
 ### Signs a habit has become a problem
 
@@ -66,9 +66,9 @@ Living with someone's addiction is exhausting. Sessions can help you set limits,
 ### FAQs
 
 <div class="faq">
-<details><summary>Do I have to stop completely?<i></i></summary><p>Not always at the start. Some people begin by cutting down. For some habits, especially heavy alcohol use, stopping fully with medical support is safer. Dr. Desai will discuss what fits your situation.</p></details>
+<details><summary>Do I have to stop completely?<i></i></summary><p>Not always at the start. Some people begin by cutting down. For some habits, especially heavy alcohol use, stopping fully with medical support is safer. I will discuss what fits your situation.</p></details>
 <details><summary>Can you help with tobacco and gutka?<i></i></summary><p>Yes. Counselling makes quitting more likely to last. The National Tobacco Quitline (1800-112-356) also offers free support, and a doctor can advise on nicotine replacement.</p></details>
-<details><summary>My son games all night. Is that addiction?<i></i></summary><p>It may be, if gaming takes over sleep, school, friendships and family life and he cannot cut down. Dr. Desai can assess this and work with you and him.</p></details>
+<details><summary>My son games all night. Is that addiction?<i></i></summary><p>It may be, if gaming takes over sleep, school, friendships and family life and he cannot cut down. I can assess this and work with you and him.</p></details>
 </div>
 
 Sources:

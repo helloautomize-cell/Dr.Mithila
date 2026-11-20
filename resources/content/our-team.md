@@ -26,7 +26,7 @@ Intro (answer-first): The Mental Health is led by clinical psychologist Dr. Mith
 
 ### Lead psychologist
 
-Card (links to the profile): Dr. Mithila Desai · PhD, clinical psychologist · RCI CRR No. `[CONFIRM]` · [View profile]
+Card (links to the profile): Dr. Mithila Desai · PhD, clinical psychologist · [View profile]
 
 ### Team
 
@@ -35,9 +35,9 @@ Card layout: photo (4:5, same crop as Dr. Desai), name, role, qualifications on 
 | Name (as on the old site) | Role on the card | Line under the name | To confirm |
 |---|---|---|---|
 | Dr. Sujay Prabhugaonkar | Consultant psychiatrist | MBBS, DPM (Mumbai) | — |
-| Dr. Neha Pansare | `[CONFIRM: role at the practice]` | MBBS, MPH | — |
+| Dr. Neha Pansare | | MBBS, MPH | — |
 | Ms. Ashmi R. Shah | Psychologist | Master's in Clinical Psychology | — |
-| Ms. Ashika Shah | Clinical psychologist | `[CONFIRM: qualification]` | — |
+| Ms. Ashika Shah | Clinical psychologist | | — |
 | Ms. Vishwa Shah | Coordinator | Appointments and client queries | — |
 
 Wording rules for the cards:
@@ -47,13 +47,12 @@ Wording rules for the cards:
 
 ### Working together
 
-When a client agrees, the team shares only what is needed for their care. If you are seeing Dr. Desai and medicine may help, you can see the team psychiatrist `[CONFIRM]` or your own psychiatrist. You choose.
+When a client agrees, the team shares only what is needed for their care. If you are seeing Dr. Desai and medicine may help, you can see the team psychiatrist or your own psychiatrist. You choose.
 
 ### FAQs
 
 <div class="faq">
-<details><summary>Who will I see if I book a session?<i></i></summary><p>Unless you ask for someone else, your sessions are with Dr. Mithila Desai. If another team member would suit your needs better, for example a psychiatrist to talk about medicine, Dr. Desai will explain why and ask for your consent first. `[CONFIRM: do other psychologists see clients directly]`</p></details>
-<details><summary>Can I see the psychiatrist directly?<i></i></summary><p>`[CONFIRM: yes or no, and how to book]`</p></details>
+<details><summary>Who will I see if I book a session?<i></i></summary><p>Unless you ask for someone else, your sessions are with Dr. Mithila Desai. If another team member would suit your needs better, for example a psychiatrist to talk about medicine, Dr. Desai will explain why and ask for your consent first.</p></details>
 </div>
 
 {CTA}

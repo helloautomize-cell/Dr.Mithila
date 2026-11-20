@@ -32,7 +32,7 @@ const STEPS: JourneyStep[] = [
   {
     icon: "MIND",
     title: "Talk",
-    text: "Dr. Desai asks what brings you in and what you hope will change. You share only what you're ready to.",
+    text: "I ask what brings you in and what you hope will change. You share only what you're ready to.",
   },
   {
     icon: "COMPASS",

@@ -41,19 +41,19 @@ const MILESTONES = [
     era: "1986",
     title: "Choosing psychology",
     children:
-      "Psychology was a rare choice then, with only about 30 seats across the University of Mumbai and books found mainly at the American library in town. She chose it anyway.",
+      "Psychology was a rare choice then, with only about 30 seats across the University of Mumbai and books found mainly at the American library in town. I chose it anyway.",
   },
   {
     era: "1989",
     title: "First steps as a lecturer",
     children:
-      "Her psychology professor invited her to teach at a reputed college. Two years later she turned fully to clinical and relationship work, the work she loved most.",
+      "My psychology professor invited me to teach at a reputed college. Two years later I turned fully to clinical and relationship work, the work I loved most.",
   },
   {
     era: "1990s",
     title: "Taking psychology to schools",
     children:
-      "She ran workshops for parents and teachers, then founded her own career guidance programme that reached more than 12,000 students a year.",
+      "I ran workshops for parents and teachers, then founded my own career guidance programme that reached more than 12,000 students a year.",
   },
   {
     era: "Over the years",
@@ -235,7 +235,7 @@ export default function Home() {
               Six things people bring to <em>the room</em>.
             </h2>
             <p className="lead">
-              Tap any one to see how Dr. Desai works with it.
+              Tap any one to see how I work with it.
             </p>
           </div>
           <OrbitExplorer />
@@ -297,7 +297,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 02 her story */}
+      {/* 02 my story */}
       <section
         className="sec g"
         style={{
@@ -307,7 +307,7 @@ export default function Home() {
         }}
       >
         <div className="wrap">
-          <Eyebrow>02 · Her story</Eyebrow>
+          <Eyebrow>02 · My story</Eyebrow>
           <h2 className="h2" style={{ marginTop: 22, maxWidth: "18ch" }}>
             <CharReveal>
               Three and a half decades of <em>listening</em>.
@@ -339,7 +339,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="lead">
-              These awards reflect the care she has
+              These awards reflect the care I have
               brought to mental health in Mumbai for over three decades.
             </p>
           </div>
@@ -373,7 +373,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="lead">
-              Dr. Desai leads a multidisciplinary team of psychologists, a
+              I lead a multidisciplinary team of psychologists, a
               consultant psychiatrist and a care coordinator, so every client
               gets the right support at the right time.{" "}
               <Link className="link" href="/our-team/">
@@ -547,12 +547,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 08 in her words */}
+      {/* 08 in my words */}
       <section className="sec g leadmark" style={{ paddingTop: 0 }}>
         <div className="wrap">
           <div className="two" style={{ alignItems: "end" }}>
             <div>
-              <Eyebrow>08 · In her words</Eyebrow>
+              <Eyebrow>08 · In my words</Eyebrow>
               <h2 className="h2" style={{ marginTop: 22 }}>
                 From Dr. Desai&apos;s <em>Instagram</em>.
               </h2>
@@ -590,11 +590,11 @@ export default function Home() {
                 Is Dr. Mithila Desai a psychologist or a psychiatrist?<i></i>
               </summary>
               <p>
-                No. Dr. Desai is a clinical psychologist with a PhD. She helps
+                No. I am a clinical psychologist with a PhD. I help
                 through talking therapy and psychological assessment and does
                 not prescribe medicine. A psychiatrist is a medical doctor who
                 can prescribe. Many people see only a psychologist; some see
-                both. If medicine may help you, she will say so and can work
+                both. If medicine may help you, I will say so and can work
                 alongside your psychiatrist.
               </p>
             </details>
@@ -606,7 +606,7 @@ export default function Home() {
                 Yes. What you share stays between you and Dr. Desai. The only
                 exceptions are when someone&apos;s life or safety is at serious
                 risk, when a child may be at risk of harm, or when the law
-                requires it. She explains these limits at your first session.
+                requires it. I explain these limits at your first session.
               </p>
             </details>
             <details>
@@ -628,7 +628,7 @@ export default function Home() {
                 It depends on what you&apos;d like help with, how long it has
                 been going on and how often you can come. Some people feel
                 clearer after a few sessions; others meet for several months.
-                Dr. Desai reviews progress with you along the way.
+                I review progress with you along the way.
               </p>
             </details>
           </div>

@@ -310,11 +310,11 @@ export function GuidePage({ guide }: { guide: Guide }) {
               />
               <div>
                 <b>
-                  Clinically reviewed by Dr. Mithila Desai, PhD, clinical
+                  Written and clinically reviewed by Dr. Mithila Desai, PhD, clinical
                   psychologist
                 </b>
                 <p>
-                  Rehabilitation Council of India CRR No. <Confirm /> · Last
+                  Registered with the Rehabilitation Council of India · Last
                   reviewed{" "}
                   {guide.lastReviewed.includes("CONFIRM") ? (
                     <Confirm>{guide.lastReviewed.replace(/^\[?CONFIRM:?\s?|\]?$/g, "") || "date at sign-off"}</Confirm>

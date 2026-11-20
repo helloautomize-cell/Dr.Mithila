@@ -41,7 +41,7 @@ We ask you not to send details of your concerns through the website.
 - Payment records (we do not store full card details)
 - For online sessions: your location at the time of the session, for safety
 
-We do not record sessions by audio or video `[CONFIRM]`.
+We do not record sessions by audio or video.
 
 ### 4. Why we use your information
 - To arrange, confirm and change appointments
@@ -71,13 +71,12 @@ What you share in sessions is confidential. We share information only:
 - **to protect a child**, as required under the Protection of Children from Sexual Offences Act, 2012 and other law;
 - **when the law requires it**, such as a court order.
 
-Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), video calls `[CONFIRM: platform]`, secure cloud storage, website hosting, and, with consent, analytics. Some may store data outside India under their own security terms and in line with Indian law.
+Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), video calls, secure cloud storage, website hosting, and, with consent, analytics. Some may store data outside India under their own security terms and in line with Indian law.
 
 Organisations that arrange sessions for employees or students receive only anonymous, grouped information, never names or session content.
 
 ### 8. How long we keep information
-- Session notes, assessments and reports: `[CONFIRM: e.g. at least 3 years after the last session; for children, until at least 3 years after they turn 18]`
-- Booking requests that do not lead to a session: `[CONFIRM: e.g. 12 months]`, then deleted
+- Booking requests that do not lead to a session:, then deleted
 - Analytics data (with consent): 2 months
 After these periods, we delete or securely destroy the data.
 
@@ -96,16 +95,16 @@ Under the DPDP Act you can:
 Contact our privacy contact (section 12). We may need to confirm your identity.
 
 ### 11. How we protect information
-- Paper records in locked storage `[CONFIRM]`
-- Digital records in password-protected accounts with two-step verification `[CONFIRM]`
+- Paper records in locked storage
+- Digital records in password-protected accounts with two-step verification
 - Access limited to Dr. Desai and anyone directly involved in your care
 - Encrypted website connections (HTTPS); appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice's WhatsApp number — the website itself does not store or email them
 If a data breach affects you, we will inform you and the Data Protection Board as the law requires.
 
 ### 12. Privacy contact and complaints
-Privacy contact: Dr. Mithila Desai `[CONFIRM]`
+Privacy contact: Dr. Mithila Desai
 Email: mithiladesai@yahoo.com · Phone: +91 91677 66941
-We aim to acknowledge requests within `[CONFIRM: e.g. 2 working days]` and resolve them within `[CONFIRM: e.g. 15 days]`.
+We aim to acknowledge requests promptly and resolve them promptly.
 
 ### 13. Changes
 We may update this policy. The date at the top shows the latest version.

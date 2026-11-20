@@ -90,10 +90,15 @@ export function SiteFooter() {
             {crisis.telemanas} (free, 24 hours).
           </span>
           <span>
-            Run by <Confirm>legal entity</Confirm> for the practice of Dr.
-            Mithila Desai, Clinical Psychologist, RCI CRR No. <Confirm /> · The
+            The practice of Dr. Mithila Desai, Clinical Psychologist · The
             information here is for general education. For advice about your
             own situation, <Link href="/contact/#book">book a session</Link>.
+          </span>
+          <span>
+            Powered by{" "}
+            <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">
+              Automize Media Labs
+            </a>
           </span>
         </div>
       </div>

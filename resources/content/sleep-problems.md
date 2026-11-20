@@ -24,7 +24,7 @@ related: [/anxiety/, /depression/, /stress-and-burnout/]
 
 ### Intro (answer-first)
 
-Insomnia means trouble falling asleep, staying asleep or waking too early, at least three nights a week for months, leaving you tired in the day. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai helps adults improve sleep with talking therapy, including cognitive behavioural therapy for insomnia (CBT-I), in person or online.
+Insomnia means trouble falling asleep, staying asleep or waking too early, at least three nights a week for months, leaving you tired in the day. At The Mental Health in Borivali West, I help adults improve sleep with talking therapy, including cognitive behavioural therapy for insomnia (CBT-I), in person or online.
 
 ### At a glance
 

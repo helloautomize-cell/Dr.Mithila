@@ -45,7 +45,7 @@ export function WhyBento() {
             One psychologist who knows your <em>story</em>.
           </h3>
           <p>
-            Dr. Desai sees you herself, from the first session to the last, so
+            I see you myself, from the first session to the last, so
             you never repeat your story to someone new.
           </p>
           <div className="journey">
@@ -238,7 +238,7 @@ export function WhyBento() {
               </li>
               <li className="y">
                 <Icon name="TICK" />
-                <span>She works alongside</span>
+                <span>Works alongside me</span>
               </li>
             </ul>
           </div>
