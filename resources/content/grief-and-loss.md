@@ -23,7 +23,7 @@ related: [/depression/, /family-counselling/, /individual-therapy/]
 
 ### Intro (answer-first)
 
-Grief is the natural response to losing someone or something important. It can bring sadness, anger, guilt, numbness and physical tiredness, often in waves. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai offers a space to talk about loss and find a way to carry it, in person or online.
+Grief is the natural response to losing someone or something important. It can bring sadness, anger, guilt, numbness and physical tiredness, often in waves. At The Mental Health in Borivali West, I offer a space to talk about loss and find a way to carry it, in person or online.
 
 ### At a glance
 
@@ -53,7 +53,7 @@ Grief is the natural response to losing someone or something important. It can b
 
 <div class="faq">
 <details><summary>Is it normal to feel angry after someone dies?<i></i></summary><p>Yes. Anger, guilt and even relief are common parts of grief, especially after a long illness or a complicated relationship. Talking about these feelings helps them soften.</p></details>
-<details><summary>How do I talk to my child about a death?<i></i></summary><p>Use simple, honest words like "died", answer questions truthfully, and let them join rituals if they wish. Children may grieve in bursts and through play. Dr. Desai can guide you.</p></details>
+<details><summary>How do I talk to my child about a death?<i></i></summary><p>Use simple, honest words like "died", answer questions truthfully, and let them join rituals if they wish. Children may grieve in bursts and through play. I can guide you.</p></details>
 <details><summary>When does grief become depression?<i></i></summary><p>Grief comes in waves and usually still allows moments of comfort. If low mood is constant, with hopelessness, loss of self-worth, or thoughts of suicide, please seek help. See [Depression](/depression/).</p></details>
 </div>
 

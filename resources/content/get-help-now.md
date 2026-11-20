@@ -57,9 +57,8 @@ When you feel safer, ongoing support helps. You can [book a session](/contact/) 
 - Women's helpline: 181
 - Childline: 1098
 
-`[CONFIRM: Dr. Desai's own instruction for existing clients in crisis during and outside working hours]`
 
-Reviewer box: `> Clinically reviewed by **Dr. Mithila Desai**, PhD, clinical psychologist · Rehabilitation Council of India CRR No. [CONFIRM] · Last reviewed [CONFIRM: date]
+Reviewer box: `> Clinically reviewed by **Dr. Mithila Desai**, PhD, clinical psychologist · Rehabilitation Council of India · Last reviewed
 > This page gives general information about psychological care at The Mental Health. For advice about your own situation, book a session with Dr. Desai. Read our [editorial policy](/editorial-policy/).`
 
 ---

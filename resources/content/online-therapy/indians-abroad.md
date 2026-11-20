@@ -29,9 +29,8 @@ Many Indians living abroad prefer a therapist who understands their language, fa
 ### At a glance
 
 - **Who:** adults and couples living outside India
-- **How:** video sessions at an agreed time `[CONFIRM: platform]`
-- **Time zones:** `[CONFIRM: early morning or late evening India time slots]`
-- **Registration:** Dr. Desai is registered in India; see the note below
+- **How:** video sessions at an agreed time
+- **Registration:** I am registered in India; see the note below
 - **Emergencies:** please use local emergency services where you live
 
 ### Why people choose a therapist from India
@@ -46,22 +45,21 @@ Many Indians living abroad prefer a therapist who understands their language, fa
 ### How sessions work across time zones
 
 1. Tell us your city and time zone when you book.
-2. We offer slots that fall in your morning or evening `[CONFIRM]`.
+2. We offer slots that fall in your morning or evening.
 3. The confirmation shows the time in both India time and your local time.
 4. Daylight saving changes are checked twice a year.
 
 ### What online care from India can and cannot do
 
-- Dr. Desai is registered as a clinical psychologist in India. Some countries and states have rules about receiving care from professionals registered elsewhere. You are responsible for checking whether this applies to you.
+- I am registered as a clinical psychologist in India. Some countries and states have rules about receiving care from professionals registered elsewhere. You are responsible for checking whether this applies to you.
 - She cannot arrange emergency care in your country. At the first session, she will ask you for a local emergency contact and the emergency number where you live.
 - For medicine, you will need a doctor or psychiatrist licensed where you live.
 
 ### FAQs
 
 <div class="faq">
-<details><summary>Is it legal for me to have therapy with someone in India?<i></i></summary><p>In many countries, adults can choose to speak with a professional abroad, but rules differ, especially for health insurance or for people in certain jobs. Please check what applies to you. Dr. Desai practises under Indian registration and law, and the Terms of Use explain this.</p></details>
-<details><summary>Will my sessions be private if I live with family abroad?<i></i></summary><p>Choose a time and place where you cannot be overheard, and use headphones. Some people use their car or a booked room at work. Dr. Desai will help you plan this at the first session.</p></details>
-<details><summary>How do I pay from abroad?<i></i></summary><p>`[CONFIRM: method, currency]`.</p></details>
+<details><summary>Is it legal for me to have therapy with someone in India?<i></i></summary><p>In many countries, adults can choose to speak with a professional abroad, but rules differ, especially for health insurance or for people in certain jobs. Please check what applies to you. I practise under Indian registration and law, and the Terms of Use explain this.</p></details>
+<details><summary>Will my sessions be private if I live with family abroad?<i></i></summary><p>Choose a time and place where you cannot be overheard, and use headphones. Some people use their car or a booked room at work. I will help you plan this at the first session.</p></details>
 <details><summary>What if I am in a crisis?<i></i></summary><p>Call your local emergency number straight away, or go to the nearest hospital. Local emergency services can reach you fastest.</p></details>
 </div>
 

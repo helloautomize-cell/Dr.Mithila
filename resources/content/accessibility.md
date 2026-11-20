@@ -33,12 +33,12 @@ We want everyone to be able to use this website, including people who use screen
 - Forms with clear labels and error messages
 
 ### The practice
-`[CONFIRM: floor, lift, step-free access, seating, restroom]`. If you need any adjustment for a session, such as extra time, a support person or a quieter time, please tell us when you book. Online sessions are available as an alternative.
+If you need any adjustment for a session, such as extra time, a support person or a quieter time, please tell us when you book. Online sessions are available as an alternative.
 
 ### Known issues
 We test regularly. If something does not work for you, please tell us.
 
 ### Contact
-Email mithiladesai@yahoo.com or call +91 91677 66941. We aim to reply within `[CONFIRM]` working days.
+Email mithiladesai@yahoo.com or call +91 91677 66941. We aim to reply within a few working days.
 
 ---

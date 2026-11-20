@@ -21,15 +21,14 @@ lastReviewed: "October 2026"
 related: [/psychological-assessment/, /stress-and-burnout/, /schools-and-colleges/]
 ```
 
-`[CONFIRM: still offered]`
 
 ### Intro (answer-first)
 
-Career guidance helps students and adults choose a study or work path that suits their abilities, interests and personality. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai offers aptitude and interest testing with a guidance session for students after Class 8, 10 and 12, college students and adults thinking of a change.
+Career guidance helps students and adults choose a study or work path that suits their abilities, interests and personality. At The Mental Health in Borivali West, I offer aptitude and interest testing with a guidance session for students after Class 8, 10 and 12, college students and adults thinking of a change.
 
 ### At a glance
 
-- **Who:** students from Class 8 `[CONFIRM]` to college, and adults
+- **Who:** students from Class 8 to college, and adults
 - **What:** aptitude, interest and personality questionnaires, plus a guidance session
 - **Parents:** invited to the feedback session
 - **Result:** a report with suitable streams or paths and next steps

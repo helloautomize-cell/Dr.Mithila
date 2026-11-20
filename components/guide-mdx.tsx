@@ -136,10 +136,9 @@ export function Approach() {
     <div className="aline">
       <Icon name="COMPASS" />
       <span>
-        Dr. Desai decides how to work with you after she has understood your
-        concerns, your history and your goals. She draws on established
-        talking therapies such as <Confirm>approaches she uses</Confirm>, and
-        explains each step as you go.
+        I decide how to work with you after I have understood your
+        concerns, your history and your goals. I draw on established
+        talking therapies and explain each step as you go.
       </span>
     </div>
   );
@@ -151,7 +150,7 @@ export function Medicine() {
       <Icon name="PILL" />
       <span>
         Talk therapy helps many
-        people on its own. When medicine may also help, Dr. Desai will tell
+        people on its own. When medicine may also help, I will tell
         you and suggest a psychiatrist, and with your consent she can work
         alongside them. Please do not stop or change any prescribed medicine
         without speaking to the doctor who prescribed it.
@@ -169,7 +168,7 @@ export function Confidentiality() {
         limits: if someone is at risk of harming themselves or others, or if a
         child or vulnerable adult may be unsafe, the law and professional
         ethics may require sharing information to keep people safe. Wherever
-        possible, Dr. Desai would discuss this with you first. She can explain
+        possible, I would discuss this with you first. I can explain
         confidentiality in more detail in your first session.
       </span>
     </div>
@@ -181,7 +180,7 @@ export function AssessmentLine() {
     <div className="aline">
       <Icon name="CLIP" />
       <span>
-        Before therapy begins, Dr. Desai takes time to understand your
+        Before therapy begins, I take time to understand your
         concerns, history and goals, so the plan that follows fits you rather
         than a template. Where useful, she may also suggest a{" "}
         <Link className="in" href="/psychological-assessment/">

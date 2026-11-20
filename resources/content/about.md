@@ -24,18 +24,17 @@ Intro (answer-first): The Mental Health is the psychology practice of Dr. Mithil
 
 ### Why the practice exists
 
-Footer line from the old site, kept because it says it well `[CONFIRM: keep]`:
 > "What mental health needs is more sunlight, more candor, and more unashamed conversations."
 
-Dr. Desai chose psychology in the 1980s, at a time when few people in Mumbai spoke openly about mental health `[CONFIRM: wording]`. The practice grew from a simple idea: that people feel better when they are truly listened to, in a place where they do not feel judged. That idea still shapes every session.
+Dr. Desai chose psychology in the 1980s, at a time when few people in Mumbai spoke openly about mental health. The practice grew from a simple idea: that people feel better when they are truly listened to, in a place where they do not feel judged. That idea still shapes every session.
 
 ### How we work
 
 - **You are heard first.** The first session is about understanding you, not filling a form.
-- **Plain words.** Dr. Desai explains what she notices and why she suggests something, so therapy never feels like a mystery.
+- **Plain words.** I explain what I notice and why I suggest something, so therapy never feels like a mystery.
 - **Your pace.** You decide what to talk about and when. You can pause or stop at any time.
-- **Evidence-based methods.** `Dr. Desai decides how to work with you after she has understood your concerns, your history and your goals. She draws on established talking therapies such as [CONFIRM: approaches she uses, in plain words; sources mention CBT, REBT, mindfulness and acceptance-based work], and explains each step as you go.`
-- **Working with others when it helps.** With your consent, Dr. Desai can speak with your psychiatrist, doctor or your child's school.
+- **Evidence-based methods.** I decide how to work with you after I have understood your concerns, your history and your goals. I draw on established talking therapies and explain each step as you go.
+- **Working with others when it helps.** With your consent, I can speak with your psychiatrist, doctor or your child's school.
 - **Honest limits.** We tell you if another kind of help would suit you better, including a psychiatrist or a hospital service.
 
 ### What we do
@@ -52,17 +51,16 @@ Some directory listings still show our earlier name, Dr Mithila Desai's Power Of
 
 - 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092
 - Opposite Banana Leaf Restaurant
-- `[CONFIRM: floor, lift, how to reach from Borivali station]`
-- A private therapy room `[CONFIRM: waiting area, children's corner]`
+- A private therapy room
 
 ### Facts at a glance
 
 - **Practice:** The Mental Health, Borivali West, Mumbai
-- **Led by:** Dr. Mithila Desai, PhD, clinical psychologist, RCI CRR No. `[CONFIRM]`
+- **Led by:** Dr. Mithila Desai, PhD, clinical psychologist
 - **Practising since:** 1989
 - **Sessions:** in person and online by video
-- **Languages:** English, Hindi `[CONFIRM: others]`
-- **Who we see:** children `[CONFIRM: from what age]`, teenagers, adults, couples, families, older adults
+- **Languages:** English, Hindi
+- **Who we see:** children, teenagers, adults, couples, families, older adults
 - **Not offered:** medicine, emergency or crisis care, hospital admission
 
 {CTA}

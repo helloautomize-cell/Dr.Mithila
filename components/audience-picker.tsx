@@ -48,7 +48,7 @@ const AUDIENCES: Audience[] = [
     icon: "SPROUT",
     tag: "12 to 17",
     heading: "For Your Teen",
-    text: "A space of their own. Dr. Desai explains to both of you what stays private and when parents must be told.",
+    text: "A space of their own. I explain to both of you what stays private and when parents must be told.",
     concerns: ["Exam stress", "Friendships", "Screen time", "Self-esteem"],
     cta: "Book for my teen",
   },

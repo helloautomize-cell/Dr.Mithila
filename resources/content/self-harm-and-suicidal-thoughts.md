@@ -27,7 +27,7 @@ Page rule: the crisis box comes FIRST, above the intro. No images. Mobile action
 
 ### Intro
 
-Thoughts of suicide and urges to self-harm are signs of deep distress, not attention-seeking or weakness. They can be talked about safely, and they can ease with support. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai offers ongoing therapy for teenagers and adults who self-harm or have suicidal thoughts, alongside emergency and psychiatric care when needed.
+Thoughts of suicide and urges to self-harm are signs of deep distress, not attention-seeking or weakness. They can be talked about safely, and they can ease with support. At The Mental Health in Borivali West, I offer ongoing therapy for teenagers and adults who self-harm or have suicidal thoughts, alongside emergency and psychiatric care when needed.
 
 ### At a glance
 
@@ -61,7 +61,7 @@ Thoughts of suicide and urges to self-harm are signs of deep distress, not atten
 ### FAQs
 
 <div class="faq">
-<details><summary>If I tell Dr. Desai I have suicidal thoughts, will she call the police?<i></i></summary><p>No. Talking about suicidal thoughts is a normal and important part of therapy. Dr. Desai will listen and help you make a safety plan. Only if she believes your life is in immediate danger would she act to get urgent help, and she will try to involve you in that decision.</p></details>
+<details><summary>If I tell Dr. Desai I have suicidal thoughts, will I call the police?<i></i></summary><p>No. Talking about suicidal thoughts is a normal and important part of therapy. I will listen and help you make a safety plan. Only if I believe your life is in immediate danger would I act to get urgent help, and I will try to involve you in that decision.</p></details>
 <details><summary>Is attempting suicide a crime in India?<i></i></summary><p>Under the Mental Healthcare Act 2017, a person who attempts suicide is presumed to be under severe stress and should receive care, not punishment. Please do not let fear stop you from getting help.</p></details>
 <details><summary>My teenager self-harms. What should I do first?<i></i></summary><p>Stay calm, check any injury needs medical care, and tell them you are glad they told you. Then book support. See [Child and teen therapy](/child-and-teen-therapy/). If they talk of suicide, call Tele-MANAS 14416 for guidance.</p></details>
 </div>

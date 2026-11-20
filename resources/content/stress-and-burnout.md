@@ -25,7 +25,7 @@ posts: [workplace-burnout-signs]
 
 ### Intro (answer-first)
 
-Stress is the body and mind's response to pressure. When pressure is heavy and lasts too long, it can lead to burnout, short temper and health problems. At The Mental Health in Borivali West, clinical psychologist Dr. Mithila Desai helps working adults, students and parents understand their stress, manage anger and recover from burnout, in person or online.
+Stress is the body and mind's response to pressure. When pressure is heavy and lasts too long, it can lead to burnout, short temper and health problems. At The Mental Health in Borivali West, I help working adults, students and parents understand their stress, manage anger and recover from burnout, in person or online.
 
 ### At a glance
 
@@ -58,7 +58,7 @@ Board exams, entrance exams and college pressure affect students and the whole f
 5. **Boundaries:** saying no, protecting rest time, and asking for help.
 6. **Returning to work** after burnout, step by step.
 
-Dr. Desai decides how to work with you after she has understood your concerns, your history and your goals. She draws on established talking therapies such as [CONFIRM: approaches she uses, in plain words; sources mention CBT, REBT, mindfulness and acceptance-based work], and explains each step as you go.
+I decide how to work with you after I have understood your concerns, your history and your goals. I draw on established talking therapies and explain each step as you go.
 
 ### When to get urgent help
 

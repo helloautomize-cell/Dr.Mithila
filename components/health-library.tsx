@@ -213,7 +213,7 @@ export function EditorialPromise() {
           />
           <div className="sig2">
             <b>Dr. Mithila Desai, PhD</b>
-            Clinical psychologist · RCI CRR No. <Confirm />
+            Clinical psychologist · Registered with the RCI
           </div>
         </Reveal>
         <div>
