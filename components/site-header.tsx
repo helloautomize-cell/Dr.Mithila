@@ -22,7 +22,6 @@ function UtilityBar() {
         <span className="tb-l">
           <Link href="/plan-your-visit/">Plan your first session</Link>
           <Link href="/health-library/">Health Library</Link>
-          <Link href="/patient-guides/">Patient Guides</Link>
         </span>
         <span className="tb-r">
           <span className="tb-i">
