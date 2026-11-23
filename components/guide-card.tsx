@@ -5,18 +5,55 @@ import type { Guide } from "@/lib/health-library";
 import { TMHImage } from "@/components/tmh-image";
 import type { ImageName } from "@/lib/images";
 
+/* Photo from a plain public path (e.g. /patient-guides/images/x.webp)
+   rather than a processed TMHImage name. Same picture > img markup. */
+export function PublicPhoto({
+  src,
+  alt,
+  priority,
+}: {
+  src: string;
+  alt: string;
+  priority?: boolean;
+}) {
+  return (
+    <picture>
+      <img
+        src={src}
+        alt={alt}
+        width={1280}
+        height={720}
+        style={{ objectPosition: "50% 40%" }}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
+        decoding={priority ? "sync" : "async"}
+      />
+    </picture>
+  );
+}
+
 /* Guide card: designed cover (topic tone + tree + icon) or photo cover. */
-export function GuideCard({ guide }: { guide: Guide }) {
+export function GuideCard({
+  guide,
+  base = LIB_BASE,
+}: {
+  guide: Guide;
+  base?: string;
+}) {
   const t = topic(guide.topic);
   return (
-    <Link className="gc" href={`${LIB_BASE}${guide.slug}/`} data-c={guide.topic}>
+    <Link className="gc" href={`${base}${guide.slug}/`} data-c={guide.topic}>
       {guide.cover.kind === "photo" ? (
         <span className="cov ph">
-          <TMHImage
-            name={guide.cover.src as ImageName}
-            alt={guide.cover.alt}
-            sizes="(min-width: 1000px) 380px, (min-width: 641px) 46vw, 92vw"
-          />
+          {guide.cover.src.startsWith("/") ? (
+            <PublicPhoto src={guide.cover.src} alt={guide.cover.alt} />
+          ) : (
+            <TMHImage
+              name={guide.cover.src as ImageName}
+              alt={guide.cover.alt}
+              sizes="(min-width: 1000px) 380px, (min-width: 641px) 46vw, 92vw"
+            />
+          )}
           <span className="lb">{t.label}</span>
           <span className="rt">
             <Icon name="CLOCK" />
