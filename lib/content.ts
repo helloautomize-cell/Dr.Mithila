@@ -27,11 +27,15 @@ export type PageContent = z.infer<typeof frontmatterSchema> & {
 
 const DIR = path.join(process.cwd(), "resources/content");
 
+/* Folders with their own loader and frontmatter schema. */
+const SKIP_DIRS = new Set(["patient-guides"]);
+
 function* walk(dir: string): Generator<string> {
   for (const f of readdirSync(dir)) {
     const p = path.join(dir, f);
-    if (statSync(p).isDirectory()) yield* walk(p);
-    else if (f.endsWith(".md")) yield p;
+    if (statSync(p).isDirectory()) {
+      if (!SKIP_DIRS.has(f)) yield* walk(p);
+    } else if (f.endsWith(".md")) yield p;
   }
 }
 
