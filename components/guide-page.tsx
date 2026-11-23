@@ -3,7 +3,7 @@ import { Icon, type IconName } from "@/lib/icons";
 import { TMHImage } from "@/components/tmh-image";
 import { Confirm } from "@/components/confirm";
 import { GuideActions, GuideScrollFx } from "@/components/guide-client";
-import { GuideCard } from "@/components/guide-card";
+import { GuideCard, PublicPhoto } from "@/components/guide-card";
 import { EndBand } from "@/components/health-library";
 import {
   FeelGrid,
@@ -32,6 +32,17 @@ import { SERVICES } from "@/lib/services";
 import type { ImageName } from "@/lib/images";
 
 const BASE = "https://www.thementalhealth.in";
+
+/* Lets another section (e.g. Patient guides) reuse this exact template
+   with its own base path, breadcrumb and related/prev/next guides. */
+export interface GuideSection {
+  base: string;
+  label: string;
+  crumb?: { href: string; label: string };
+  related?: Guide[];
+  prev?: Guide;
+  next?: Guide;
+}
 
 function accentH1(h1: string) {
   // one accent word in *stars* per schema
@@ -100,12 +111,16 @@ function GuideCover({ guide }: { guide: Guide }) {
   if (guide.cover.kind === "photo") {
     return (
       <div className="acov ph">
-        <TMHImage
-          name={guide.cover.src as ImageName}
-          alt={guide.cover.alt}
-          sizes="(min-width: 960px) 520px, 100vw"
-          priority
-        />
+        {guide.cover.src.startsWith("/") ? (
+          <PublicPhoto src={guide.cover.src} alt={guide.cover.alt} priority />
+        ) : (
+          <TMHImage
+            name={guide.cover.src as ImageName}
+            alt={guide.cover.alt}
+            sizes="(min-width: 960px) 520px, 100vw"
+            priority
+          />
+        )}
       </div>
     );
   }
@@ -156,11 +171,25 @@ function renderSegment(seg: BodySegment, guide: Guide, i: number) {
   }
 }
 
-export function GuidePage({ guide }: { guide: Guide }) {
+export function GuidePage({
+  guide,
+  section,
+}: {
+  guide: Guide;
+  section?: GuideSection;
+}) {
   const t = topic(guide.topic);
-  const url = `${BASE}${LIB_BASE}${guide.slug}/`;
-  const rel = relatedGuides(guide);
-  const { prev, next } = prevNext(guide);
+  const base = section?.base ?? LIB_BASE;
+  const sectionLabel = section?.label ?? "Health library";
+  const crumb = section?.crumb ?? {
+    href: `${LIB_BASE}topic/${guide.topic}/`,
+    label: t.label,
+  };
+  const url = `${BASE}${base}${guide.slug}/`;
+  const rel = section?.related ?? relatedGuides(guide);
+  const { prev, next } = section
+    ? { prev: section.prev, next: section.next }
+    : prevNext(guide);
   const services = guide.relatedServices
     .map((href) => SERVICES.find((s) => s.href === href))
     .filter((s): s is (typeof SERVICES)[number] => !!s);
@@ -174,8 +203,8 @@ export function GuidePage({ guide }: { guide: Guide }) {
           <div>
             <p className="crumb">
               <Link href="/">Home</Link> /{" "}
-              <Link href={LIB_BASE}>Health library</Link> /{" "}
-              <Link href={`${LIB_BASE}topic/${guide.topic}/`}>{t.label}</Link>
+              <Link href={base}>{sectionLabel}</Link> /{" "}
+              <Link href={crumb.href}>{crumb.label}</Link>
             </p>
             <span className="xtag">
               <span>
@@ -332,7 +361,7 @@ export function GuidePage({ guide }: { guide: Guide }) {
 
             <div className="apn">
               {prev ? (
-                <Link className="rev" href={`${LIB_BASE}${prev.slug}/`}>
+                <Link className="rev" href={`${base}${prev.slug}/`}>
                   <small>
                     <Icon name="ARR" /> Previous guide
                   </small>
@@ -342,7 +371,7 @@ export function GuidePage({ guide }: { guide: Guide }) {
                 <span />
               )}
               {next ? (
-                <Link href={`${LIB_BASE}${next.slug}/`}>
+                <Link href={`${base}${next.slug}/`}>
                   <small>
                     Next guide <Icon name="ARR" />
                   </small>
@@ -426,14 +455,14 @@ export function GuidePage({ guide }: { guide: Guide }) {
                 </h2>
               </div>
               <p className="lead">
-                <Link className="link" href={LIB_BASE}>
+                <Link className="link" href={base}>
                   All guides <Icon name="ARR" />
                 </Link>
               </p>
             </div>
             <div className="lgrid">
               {rel.map((g) => (
-                <GuideCard key={g.slug} guide={g} />
+                <GuideCard key={g.slug} guide={g} base={base} />
               ))}
             </div>
           </div>
