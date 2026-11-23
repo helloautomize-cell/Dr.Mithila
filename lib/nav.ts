@@ -153,6 +153,7 @@ export const MOBILE_FLAT_LINKS: NavLink[] = [
   { label: "About", href: "/about/" },
   { label: "Plan Your First Session", href: "/plan-your-visit/" },
   { label: "Health Library", href: "/health-library/" },
+  { label: "Patient Guides", href: "/patient-guides/" },
   { label: "FAQs", href: "/faqs/" },
   { label: "Contact", href: "/contact/" },
 ];
@@ -171,6 +172,7 @@ export const FOOTER_NAV: NavColumn[] = [
       { label: "Plan Your First Session", href: "/plan-your-visit/" },
       { label: "FAQs", href: "/faqs/" },
       { label: "Health Library", href: "/health-library/" },
+      { label: "Patient Guides", href: "/patient-guides/" },
       { label: "Contact", href: "/contact/" },
       { label: "Get Help Now", href: "/get-help-now/" },
     ],
@@ -201,6 +203,7 @@ export const PATH_LABELS: Record<string, string> = Object.fromEntries([
   ["faqs", "FAQs"],
   ["get-help-now", "Get help now"],
   ["health-library", "Health Library"],
+  ["patient-guides", "Patient Guides"],
   ["thank-you", "Thank you"],
   ...SERVICE_GROUPS.flatMap((g) =>
     g.columns.flatMap((c) =>
