@@ -147,7 +147,9 @@ function emLast(text: string): string {
   return text.replace(/(\S+[.?]*)$/, "<em>$1</em>");
 }
 
-function parseBody(raw: string): {
+/* Exported so other guide collections (lib/patient-guides.ts) render
+   bodies exactly the same way. */
+export function parseBody(raw: string): {
   segments: BodySegment[];
   toc: TocEntry[];
   bodyText: string;
