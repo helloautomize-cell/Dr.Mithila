@@ -23,7 +23,7 @@ export function PublicPhoto({
         alt={alt}
         width={1280}
         height={720}
-        style={{ objectPosition: "50% 40%" }}
+        style={{ objectPosition: "50% 50%" }}
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : "auto"}
         decoding={priority ? "sync" : "async"}
@@ -44,7 +44,14 @@ export function GuideCard({
   return (
     <Link className="gc" href={`${base}${guide.slug}/`} data-c={guide.topic}>
       {guide.cover.kind === "photo" ? (
-        <span className="cov ph">
+        <span
+          className="cov ph"
+          style={
+            guide.cover.src.startsWith("/")
+              ? { aspectRatio: "16 / 9" }
+              : undefined
+          }
+        >
           {guide.cover.src.startsWith("/") ? (
             <PublicPhoto src={guide.cover.src} alt={guide.cover.alt} />
           ) : (
