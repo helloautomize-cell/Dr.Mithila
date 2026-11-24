@@ -40,6 +40,42 @@ export type PatientGuide = Guide & {
 
 const DIR = path.join(process.cwd(), "resources/content/patient-guides");
 
+/* Publication schedule: spread across 1-24 Nov 2026 in reading order
+   (pillar, then its five supports). Overrides the dates in each file's
+   frontmatter. */
+const PUBLISH_DATES: Record<string, string> = {
+  "anxiety-and-panic-attacks": "2026-11-01",
+  "anxiety-vs-stress-difference": "2026-11-02",
+  "what-does-anxiety-attack-feel-like": "2026-11-03",
+  "panic-attack-vs-anxiety-attack": "2026-11-03",
+  "social-anxiety-signs-causes-therapy": "2026-11-04",
+  "health-anxiety-googling-symptoms-reassurance": "2026-11-05",
+  "depression-and-low-mood-guide": "2026-11-06",
+  "depression-vs-sadness-when-low-mood-needs-help": "2026-11-07",
+  "high-functioning-depression-signs": "2026-11-07",
+  "depression-effects-sleep-energy-concentration": "2026-11-08",
+  "when-to-see-psychologist-for-depression": "2026-11-09",
+  "suicidal-thoughts-depression-when-to-seek-help": "2026-11-10",
+  "ocd-intrusive-thoughts-symptoms-treatment": "2026-11-11",
+  "intrusive-thoughts-vs-ocd": "2026-11-11",
+  "ocd-compulsions-checking-reassurance-rituals": "2026-11-12",
+  "ocd-vs-overthinking": "2026-11-13",
+  "can-ocd-be-treated-without-medication": "2026-11-14",
+  "ocd-in-children-teenagers-signs": "2026-11-14",
+  "overthinking-rumination-mental-loops": "2026-11-15",
+  "why-do-i-overthink-everything": "2026-11-16",
+  "stop-replaying-conversations-in-your-head": "2026-11-17",
+  "overthinking-at-night-before-sleep": "2026-11-18",
+  "overthinking-vs-anxiety-difference": "2026-11-18",
+  "decision-paralysis-overthinking": "2026-11-19",
+  "relationship-marriage-counselling": "2026-11-20",
+  "when-should-couples-go-to-marriage-counselling": "2026-11-21",
+  "communication-problems-repeating-arguments": "2026-11-22",
+  "healthy-boundaries-in-relationships": "2026-11-22",
+  "rebuild-trust-after-conflict-betrayal": "2026-11-23",
+  "couples-therapy-vs-individual-therapy": "2026-11-24",
+};
+
 let cache: PatientGuide[] | null = null;
 
 export function loadPatientGuides(): PatientGuide[] {
@@ -53,6 +89,12 @@ export function loadPatientGuides(): PatientGuide[] {
         readFileSync(path.join(DIR, file), "utf8"),
       );
       const fm = pgFrontmatter.parse(data);
+      const date = PUBLISH_DATES[fm.slug];
+      if (date) {
+        fm.datePublished = date;
+        fm.dateModified = date;
+        fm.lastReviewed = date;
+      }
       if (fm.slug !== file.replace(/\.(mdx|md)$/, ""))
         throw new Error(
           `patient-guides/${file}: slug "${fm.slug}" does not match file name`,
