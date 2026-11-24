@@ -4,7 +4,7 @@ import { Eyebrow } from "@/components/eyebrow";
 import { EndBand } from "@/components/health-library";
 import { GuideCard, PublicPhoto } from "@/components/guide-card";
 import { CharReveal } from "@/components/char-reveal";
-import { Icon, type IconName } from "@/lib/icons";
+import { Icon } from "@/lib/icons";
 import { topic } from "@/lib/health-library";
 import {
   PG_BASE,
@@ -90,36 +90,27 @@ export default function PatientGuidesPage() {
             </p>
           </div>
           {featured ? (
-            <div className="lph">
-              <Link className="lfeat" href={`${PG_BASE}${featured.slug}/`}>
-                {featured.cover.kind === "photo" ? (
-                  <PublicPhoto
-                    src={featured.cover.src}
-                    alt={featured.cover.alt}
-                    priority
-                  />
-                ) : null}
-                <span className="rib">Start here</span>
-                <div className="in">
-                  <span className="k">
-                    <Icon name={topic(featured.topic).icon as IconName} />
-                    {topic(featured.topic).label}
-                  </span>
-                  <h2>{featured.title}</h2>
-                  <p>{featured.dek}</p>
-                  <div className="mt">
-                    <span>
-                      <Icon name="PEN" /> Dr. Mithila Desai
-                    </span>
-                    <span>
-                      <Icon name="CLOCK" /> {featured.readingTime} min read
-                    </span>
-                    <span>
-                      <Icon name="SHIELD" /> Reviewed
-                    </span>
-                  </div>
+            <div className="lph" style={{ alignSelf: "center" }}>
+              <Link
+                href={`${PG_BASE}${featured.slug}/`}
+                aria-label={`Start here: ${featured.title}`}
+                style={{ display: "block" }}
+              >
+                <div className="acov ph" style={{ aspectRatio: "16 / 9" }}>
+                  {featured.cover.kind === "photo" ? (
+                    <PublicPhoto
+                      src={featured.cover.src}
+                      alt={featured.cover.alt}
+                      priority
+                    />
+                  ) : null}
                 </div>
               </Link>
+              <p style={{ marginTop: 18 }}>
+                <Link className="link" href={`${PG_BASE}${featured.slug}/`}>
+                  Start here: {featured.title} <Icon name="ARR" />
+                </Link>
+              </p>
             </div>
           ) : null}
         </div>
