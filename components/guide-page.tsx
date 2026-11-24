@@ -110,7 +110,14 @@ function GuideCover({ guide }: { guide: Guide }) {
   const t = topic(guide.topic);
   if (guide.cover.kind === "photo") {
     return (
-      <div className="acov ph">
+      <div
+        className="acov ph"
+        style={
+          guide.cover.src.startsWith("/")
+            ? { aspectRatio: "16 / 9", alignSelf: "center" }
+            : undefined
+        }
+      >
         {guide.cover.src.startsWith("/") ? (
           <PublicPhoto src={guide.cover.src} alt={guide.cover.alt} priority />
         ) : (
