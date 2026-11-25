@@ -45,3 +45,7 @@ test-results/
 *.log
 nul
 AGENTS.md
+
+# one-off local dev scripts (keep process-images.mjs, referenced by npm run images)
+scripts/*
+!scripts/process-images.mjs

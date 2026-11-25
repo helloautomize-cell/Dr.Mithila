@@ -2,7 +2,7 @@ import { site } from "@/lib/site-config";
 import type { BookingValues } from "@/lib/booking";
 
 /*
- * WhatsApp deep link. Pre-fill pattern from site-plan section 3:
+ * WhatsApp deep link. Pre-fill text:
  * "Hello, I would like to book a session about [page title]. My name is "
  * Number comes from site.whatsapp (+91 91677 66941, confirmed by client).
  */

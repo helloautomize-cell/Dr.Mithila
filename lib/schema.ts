@@ -26,8 +26,8 @@ function practice() {
     isAcceptingNewPatients: true,
     availableLanguage: ["English", "Hindi"],
     openingHoursSpecification: [
-      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:30", closes: "19:00" },
-      { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "09:30", closes: "15:30" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "09:30", closes: "14:30" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Tuesday", "Thursday", "Friday", "Saturday"], opens: "15:30", closes: "19:30" },
     ],
     founder: { "@id": `${BASE}/#dr-mithila-desai` },
     employee: { "@id": `${BASE}/#dr-mithila-desai` },
@@ -64,7 +64,7 @@ function doctor() {
   };
 }
 
-/* One @graph per page (site-plan section 7). */
+/* One @graph per page. */
 export function pageGraph(page: PageContent, breadcrumbs?: unknown) {
   const url = `${BASE}${page.url}`;
   const graph: Record<string, unknown>[] = [

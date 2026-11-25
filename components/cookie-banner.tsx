@@ -5,7 +5,7 @@ import { getConsent, setConsent, CONSENT_EVENT } from "@/lib/consent";
 
 /*
  * Essential vs analytics consent. Hidden once a choice exists; reopened by
- * the footer's Cookie settings link. Phase 6 reads the stored state.
+ * the footer's Cookie settings link. The stored choice gates analytics.
  */
 export function CookieBanner() {
   const [visible, setVisible] = useState(false);

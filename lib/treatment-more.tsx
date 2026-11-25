@@ -3,7 +3,7 @@ import { makeTreatment, type TreatmentData } from "@/lib/treatment";
 
 /* Concern-page treatment data, copy from new-website-content.md.
    Signs lists are split into mind, body and behaviour without adding
-   new signs, per the v11 prompt. */
+   new signs. */
 export const MORE_TREATMENT: Record<string, TreatmentData> = {
   "/depression/": makeTreatment({
     url: "/depression/",

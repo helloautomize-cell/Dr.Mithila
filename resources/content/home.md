@@ -183,7 +183,7 @@ Link: See all FAQs →
 
 H2: Find *us*
 - Address (3 lines) · Get directions
-- Call 91677 66941 · WhatsApp +91 91677 66941 · Email mithiladesai@yahoo.com
+- Call 91677 66941 · WhatsApp +91 91677 66941 · Email thementalhealth.in@gmail.com
 - Crisis line: Need urgent help? Call 112 or Tele-MANAS 14416.
 - Photo card: building entrance + [Show map] (click to load)
 

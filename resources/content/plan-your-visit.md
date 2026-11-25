@@ -24,7 +24,7 @@ Intro: Your first session with Dr. Mithila Desai at The Mental Health is a conve
 
 ### Timings
 
-In person: Monday to Friday 9:30am to 7:00pm, Saturday 9:30am to 3:30pm.
+Daily 9:30am to 2:30pm, all days including Sunday. On Tuesday, Thursday, Friday and Saturday there is also an evening slot, 3:30pm to 7:30pm — in person at the clinic.
 
 
 ### Address and directions

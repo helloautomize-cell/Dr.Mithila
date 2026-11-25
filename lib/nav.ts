@@ -16,7 +16,7 @@ export interface NavGroup {
   columns: NavColumn[];
 }
 
-/* Services mega-panel content (site-plan section 3). */
+/* Services mega-panel content. */
 export const SERVICE_GROUPS: NavGroup[] = [
   {
     key: "therapy",
@@ -134,7 +134,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
   },
 ];
 
-/* Header top-level items (phase-2 prompt order; dropdown merges the service
+/* Header top-level items (dropdown merges the service
    groups above into one compact "How we help" panel). */
 export const MAIN_NAV: NavLink[] = [
   { label: "Dr. Desai", href: "/dr-mithila-desai/" },
@@ -146,7 +146,7 @@ export const MAIN_NAV: NavLink[] = [
 ];
 
 /* Mobile menu: accordion groups (all closed) + flat links, Get help now
-   always visible (site-plan section 3). */
+   always visible. */
 export const MOBILE_FLAT_LINKS: NavLink[] = [
   { label: "Dr. Mithila Desai", href: "/dr-mithila-desai/" },
   { label: "Our Team", href: "/our-team/" },

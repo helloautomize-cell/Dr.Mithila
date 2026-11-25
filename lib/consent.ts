@@ -1,5 +1,5 @@
 /*
- * Consent store: essential vs analytics. Phase 6 reads `analytics` to gate
+ * Consent store: essential vs analytics. `analytics` gates
  * GA4 and the live map. Persisted in localStorage; changes emit a
  * window event so the banner, footer link and loaders stay in sync.
  */

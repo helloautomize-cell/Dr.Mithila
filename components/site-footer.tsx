@@ -33,6 +33,7 @@ export function SiteFooter() {
               </a>
             </li>
             <li>{site.hours}</li>
+            <li>{site.hoursEvening}</li>
           </ul>
         </div>
         <div>
@@ -96,7 +97,7 @@ export function SiteFooter() {
           </span>
           <span>
             Powered by{" "}
-            <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">
+            <a className="link" href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">
               Automize Media Labs
             </a>
           </span>

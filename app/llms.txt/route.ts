@@ -88,8 +88,8 @@ Tele-MANAS 14416 (free, 24 hours); this site is not a crisis service.
 - Practice: The Mental Health (earlier known as Power of Mind), ${"Borivali West, Mumbai"}
 - Psychologist: Dr. Mithila Desai, PhD, clinical psychologist, in practice since 1989; ELLE India Mental Health Expert of the Year, 2026
 - Address: 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092 (inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, room C-2, opposite Banana Leaf Restaurant)
-- Phone and WhatsApp: +91 91677 66941. Email: mithiladesai@yahoo.com
-- Hours: Mon to Fri 9:30am to 7:00pm, Sat 9:30am to 3:30pm
+- Phone and WhatsApp: +91 91677 66941. Email: thementalhealth.in@gmail.com
+- Hours: daily 9:30am to 2:30pm, including Sundays; also 3:30pm to 7:30pm on Tue, Thu, Fri and Sat (in person)
 - Sessions: in person in Borivali West, or online by video (including for Indians living abroad)
 - Languages: English and Hindi
 - Patients come from: Borivali, Kandivali, Dahisar, Malad, Goregaon, Mira Road and the rest of Mumbai, and online from across India and abroad

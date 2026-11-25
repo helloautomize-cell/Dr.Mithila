@@ -130,7 +130,7 @@ export function Steps({
   );
 }
 
-/* Global copy blocks (site-plan section 4) — never retyped in a guide. */
+/* Global copy blocks — never retyped in a guide. */
 export function Approach() {
   return (
     <div className="aline">

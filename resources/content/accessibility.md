@@ -39,6 +39,6 @@ If you need any adjustment for a session, such as extra time, a support person o
 We test regularly. If something does not work for you, please tell us.
 
 ### Contact
-Email mithiladesai@yahoo.com or call +91 91677 66941. We aim to reply within a few working days.
+Email thementalhealth.in@gmail.com or call +91 91677 66941. We aim to reply within a few working days.
 
 ---
