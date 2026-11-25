@@ -141,7 +141,7 @@ const SESSION_STEPS = [
 function VisitPage({ page }: { page: PageContent }) {
   const tail = bodyFrom(page.html, "What to bring");
   /* splice the online figure between the "What to bring" list and the
-     "Online sessions" heading, matching the preview order */
+     "Online sessions" heading, matching the page order */
   const onl = tail.indexOf("<h");
   const rest = onl >= 0 ? tail.slice(onl) : tail;
   const onlineIdx = rest.search(/<h2[^>]*>\s*(?:Online)/i);

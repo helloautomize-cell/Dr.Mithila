@@ -81,7 +81,7 @@ export function MobileMenu({
               <Icon name="WA" /> WhatsApp
             </a>
             <p>
-              <Icon name="CLOCK" /> {site.hours}
+              <Icon name="CLOCK" /> {site.hours} · {site.hoursEvening}
             </p>
           </div>
         </Dialog.Content>

@@ -41,7 +41,7 @@ export function generateMetadata({
   }));
 }
 
-/* Concern rows in the preview's order; service pages get the other label. */
+/* Concern rows in display order; service pages get the other label. */
 const CONCERN_ORDER: { path: string; isService: boolean }[] = [
   { path: "/anxiety/", isService: false },
   { path: "/depression/", isService: false },

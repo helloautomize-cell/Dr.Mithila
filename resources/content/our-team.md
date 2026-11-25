@@ -18,8 +18,6 @@ reviewer: dr-mithila-desai
 schema: [AboutPage]
 ```
 
-Decision D2 (29 Oct 2026): the team page is in. Each person's card is shown only after they confirm their details and give written consent for their photo and name. Anyone not confirmed by launch is left off, and the page still works with Dr. Desai alone.
-
 H1: The people behind The Mental *Health*
 
 Intro (answer-first): The Mental Health is led by clinical psychologist Dr. Mithila Desai, who sees clients herself. She works with a small team of psychologists, a consultant psychiatrist and a coordinator, so that clients can be supported by the right person, and medicine can be considered by a psychiatrist when it may help.

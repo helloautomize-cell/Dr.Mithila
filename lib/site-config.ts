@@ -14,9 +14,11 @@ export const site = {
     "Inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, room C-2. Opposite Banana Leaf Restaurant.",
   instagram: "https://www.instagram.com/dr.mithiladesai/",
   instagramHandle: "@dr.mithiladesai",
-  email: "mithiladesai@yahoo.com",
+  email: "thementalhealth.in@gmail.com",
   whatsapp: "919167766941", // +91 91677 66941, confirmed by client
-  hours: "Mon to Fri 9:30am to 7:00pm · Sat 9:30am to 3:30pm",
+  hours: "Daily 9:30am–2:30pm",
+  hoursEvening: "Tue, Thu, Fri & Sat also 3:30–7:30pm (in person)",
+  hoursShort: "9:30–2:30 daily · Tue/Thu/Fri/Sat also 3:30–7:30",
   mapsUrl: "https://maps.app.goo.gl/Eem6wa6ysR3Swfs27",
 } as const;
 

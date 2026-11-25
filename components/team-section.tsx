@@ -7,7 +7,7 @@ import { Icon, type IconName } from "@/lib/icons";
 import { TEAM, type TeamMember } from "@/lib/team";
 import { site } from "@/lib/site-config";
 
-/* TeamSection (approved team-section.html): lead card for Dr. Desai +
+/* TeamSection: lead card for Dr. Desai +
    divider + five member cards whose details expand on hover or focus.
    Used on Home and /our-team/. */
 const FLOW: [IconName, string, string][] = [

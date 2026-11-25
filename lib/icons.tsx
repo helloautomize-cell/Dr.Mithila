@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
 
 /*
- * Line icons copied from the approved preview (24x24, stroke currentColor,
- * stroke-width 1.6, round caps). Keys match the reference's I{...} map.
+ * Line icons (24x24, stroke currentColor, stroke-width 1.6, round caps).
  */
 const P = {
   USER: (

@@ -8,7 +8,7 @@ export interface ServiceDef {
   href: string;
 }
 
-/* Reference #services list — ways we work + concerns, in order. */
+/* The #services list — ways we work + concerns, in order. */
 export const SERVICES: ServiceDef[] = [
   {
     icon: "PERSON",

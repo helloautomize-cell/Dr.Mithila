@@ -15,7 +15,7 @@ import { OnThisPage, PathPhoto, TherapyPath } from "@/components/v11-live";
 import { BookButton } from "@/components/book-button";
 import type { TreatmentData } from "@/lib/treatment";
 
-/* Treatment template (preview v11, anxiety as model):
+/* Treatment template (anxiety as model):
    InnerHero, GlancePanel, OnThisPage, Signs, key explainer (PanicWave),
    TherapyPath, TryToday, FaqSplit, Related, EndBand. */
 export function TreatmentPage({ d }: { d: TreatmentData }) {

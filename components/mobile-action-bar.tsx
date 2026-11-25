@@ -15,13 +15,12 @@ const CRISIS_PAGES = ["/get-help-now/", "/self-harm-and-suicidal-thoughts/"];
  * Floating espresso pill below 1024px: Book, Call (opens a sheet),
  * WhatsApp (message built from the page title). Crisis pages show a red
  * Call 14416 in place of Book. Hides while a form field has focus.
- * forceCrisis exists only for the styleguide phone-frame demo.
  */
-export function MobileActionBar({ forceCrisis = false }) {
+export function MobileActionBar() {
   const pathname = usePathname();
   const [hidden, setHidden] = useState(false);
   const waRef = useRef<HTMLAnchorElement>(null);
-  const crisisMode = forceCrisis || CRISIS_PAGES.includes(pathname);
+  const crisisMode = CRISIS_PAGES.includes(pathname);
 
   useEffect(() => {
     waRef.current?.setAttribute(

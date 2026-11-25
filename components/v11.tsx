@@ -9,7 +9,7 @@ import { Icon, type IconName } from "@/lib/icons";
 import type { ImageName } from "@/lib/images";
 import { crisis } from "@/lib/site-config";
 
-/* ===== v11 shared inner-page components (preview v11 markup) ===== */
+/* ===== shared inner-page components ===== */
 
 export interface TrustItem {
   icon: IconName;
@@ -878,7 +878,7 @@ export function ChipGroups({
   );
 }
 
-/* Areas of care bento (preview v12, Dr. Desai page section 06) */
+/* Areas of care bento (Dr. Desai page section 06) */
 const CARE_CHIPS: Record<string, [string, string][]> = {
   feel: [
     ["Anxiety", "/anxiety/"],

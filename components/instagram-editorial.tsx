@@ -9,7 +9,7 @@ import type { ImageName } from "@/lib/images";
 
 /*
  * Section 08 "In her words": espresso quote card + Instagram-style post
- * cards, all linking out to @dr.mithiladesai. Ported from preview v13.
+ * cards, all linking out to @dr.mithiladesai.
  * When the client supplies more posts, add PostCard entries and show 3-5.
  */
 

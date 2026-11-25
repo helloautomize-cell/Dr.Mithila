@@ -26,7 +26,7 @@ function UtilityBar() {
         <span className="tb-r">
           <span className="tb-i">
             <Icon name="CLOCK" />
-            {site.hours}
+            {site.hoursShort}
           </span>
           <a className="tb-i" href={`tel:${site.phoneTel}`}>
             <Icon name="TEL" /> +91 {site.phoneDisplay}

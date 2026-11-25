@@ -515,7 +515,8 @@ export default function Home() {
                   <Icon name="CLOCK" />
                 </span>
                 <p>
-                  <b>Hours</b>By appointment · {site.hours}
+                  <b>Hours</b>By appointment · {site.hours} ·{" "}
+                  {site.hoursEvening}
                 </p>
               </div>
               <div>

@@ -27,12 +27,12 @@ Intro: Use the form, call or send a WhatsApp message to book a session with Dr. 
 
 ### Contact cards
 
-- **Call:** 91677 66941 · Mon to Fri 9:30am to 7:00pm, Sat 9:30am to 3:30pm
+- **Call:** 91677 66941 · Daily 9:30am to 2:30pm; Tue, Thu, Fri & Sat also 3:30pm to 7:30pm
 - **WhatsApp:** +91 91677 66941
-- **Email:** mithiladesai@yahoo.com
+- **Email:** thementalhealth.in@gmail.com
 - **Address:** 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant · [Get directions]
-- **Hours:** Monday to Friday 9:30am to 7:00pm, Saturday 9:30am to 3:30pm
-- **For schools and organisations:** use the same form and choose "Something else", or email mithiladesai@yahoo.com.
+- **Hours:** Daily 9:30am to 2:30pm, including Sundays · Tue, Thu, Fri & Sat also 3:30pm to 7:30pm (in person)
+- **For schools and organisations:** use the same form and choose "Something else", or email thementalhealth.in@gmail.com.
 
 > **If you are in danger right now.** If you have hurt yourself, are thinking of ending your life, or feel you may act on thoughts of harming yourself or someone else, please do not wait for an appointment. Call **112**, go to the nearest hospital emergency department, or call **Tele-MANAS on 14416** or 1-800-891-4416. Tele-MANAS is the Government of India's free mental health helpline, open 24 hours, in many Indian languages. Messages to The Mental Health are answered during clinic hours.
 

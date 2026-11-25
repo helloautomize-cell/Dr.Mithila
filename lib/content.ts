@@ -51,8 +51,8 @@ function confirmToChip(html: string): string {
   );
 }
 
-/* Strip spec-sheet directives left by the content doc ("H1:", "Intro:",
-   "Glass cards:", fenced blocks) while keeping the copy itself. */
+/* Strip structural labels ("H1:", "Intro:", "Glass cards:", fenced
+   blocks) while keeping the copy itself. */
 const DROP_LABELS = new Set([
   "Intro",
   "Intro (answer-first)",
@@ -108,7 +108,7 @@ function cleanSpec(md: string): string {
 }
 
 const SPEC_LINE =
-  /^(Decision|Note|For the agent|Meta|URL|Badge|Reviewer|The cloud workspace|Local crawl|Applies to|Old |Full map|\()/i;
+  /^(Decision|Note|Meta|URL|Badge|Reviewer|Applies to|Old |Full map|\()/i;
 function firstParagraph(md: string): string {
   const p = md
     .split(/\n{2,}/)
@@ -134,7 +134,7 @@ function firstParagraph(md: string): string {
   return `${cut.slice(0, cut.lastIndexOf(" "))}…`;
 }
 
-/* The spec docs carry a fenced ```yaml block with the real title/description. */
+/* Docs carry a fenced ```yaml block with the real title/description. */
 function yamlBlockField(md: string, key: string): string {
   const block = md.match(/```ya?ml\s+([\s\S]*?)```/);
   const line = block?.[1].match(
@@ -143,7 +143,7 @@ function yamlBlockField(md: string, key: string): string {
   return line?.[1].trim() ?? "";
 }
 
-/* The generator-derived description sometimes caught a spec block
+/* The derived description sometimes caught a yaml block
    (yaml/title lines) — prefer the fenced yaml description, else re-derive
    from cleaned content. */
 function fixDescription(desc: string, cleaned: string, raw: string): string {

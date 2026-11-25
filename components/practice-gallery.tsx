@@ -5,7 +5,7 @@ import { TMHImage } from "@/components/tmh-image";
 import { Icon, type IconName } from "@/lib/icons";
 import type { ImageName } from "@/lib/images";
 
-/* "Inside the practice" photo row (preview v8). Each figure drifts slightly
+/* "Inside the practice" photo row. Each figure drifts slightly
    on scroll via --py = centerOffset * data-s; listener skipped under
    prefers-reduced-motion. Below 900px it becomes a scroll-snap row (CSS). */
 const ITEMS: { img: ImageName; icon: IconName; caption: string; s: number }[] =

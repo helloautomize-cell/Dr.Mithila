@@ -5,8 +5,8 @@ import { Icon, IconTile } from "@/lib/icons";
 import { TMHImage } from "@/components/tmh-image";
 
 /*
- * Home section 01 "Why The Mental Health" as a bento grid, ported from the
- * approved reference (bento.html). Tiles get .in with a 90ms stagger as they
+ * Home section 01 "Why The Mental Health" as a bento grid.
+ * Tiles get .in with a 90ms stagger as they
  * enter the viewport, which also grows tile B's year bars. All motion is
  * disabled under prefers-reduced-motion in globals.css.
  */

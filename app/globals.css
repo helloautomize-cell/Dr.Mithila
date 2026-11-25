@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* Tailwind v4 theme: utilities map onto the token variables below.
-   Tokens themselves live in :root (design-development-plan section 2). */
+   Tokens themselves live in :root. */
 @theme inline {
   --color-walnut: var(--walnut);
   --color-walnut-500: var(--walnut-500);
@@ -23,7 +23,7 @@
   --font-devanagari: var(--font-devanagari), var(--sans);
 }
 
-/* Ported from the approved preview v7 (visual truth). Colours from the TMH logo. */
+/* Colours from the TMH logo. */
 :root {
   --walnut: #723e22;
   --espresso: #2a1d17;
@@ -240,6 +240,14 @@ a {
   background: transparent;
   border-color: var(--dark-line);
   color: var(--on-dark);
+}
+.d .btn,
+.dark .btn {
+  box-shadow: var(--shadow), inset 0 0 0 1px var(--dark-line);
+}
+.d .btn .t,
+.dark .btn .t {
+  background: var(--espresso-2);
 }
 .link {
   font-weight: 600;
@@ -1528,6 +1536,10 @@ footer .base {
   color: var(--alert);
 }
 .help a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
   background: var(--alert);
   color: #fff;
   border-radius: 999px;
@@ -1747,7 +1759,7 @@ textarea:focus {
   }
 }
 
-/* ===== v4 additions: personal layer ===== */
+/* ===== personal layer ===== */
 .hand {
   font-family: var(--serif);
   font-style: italic;
@@ -1919,7 +1931,7 @@ textarea:focus {
   }
 }
 
-/* ===== why bento (approved why-bento.html; replaces .why on Home) ===== */
+/* ===== why bento (replaces .why on Home) ===== */
 .bento {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -3416,7 +3428,7 @@ select {
   color: var(--alert);
 }
 
-/* ===== v5 ===== */
+/* ===== scroll progress ===== */
 .prog {
   position: fixed;
   left: 0;
@@ -3893,7 +3905,7 @@ select {
   transition: transform 0.3s var(--ease);
 }
 
-/* ===== v6 ===== */
+/* ===== hero visuals ===== */
 .brain {
   position: absolute;
   inset: 7%;
@@ -4287,7 +4299,7 @@ select {
   }
 }
 
-/* ===== v7 ===== */
+/* ===== credentials strip ===== */
 .cred2 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -4777,8 +4789,8 @@ select {
   }
 }
 
-/* ===== Phase 1 additions ===== */
-/* Unified icon tile (plan section 3, IconTile): 46-72px, clay gradient,
+/* ===== components ===== */
+/* Unified icon tile (IconTile): 46-72px, clay gradient,
    walnut line icon, optional honey dot, hover rotates -8deg and fills. */
 .tile {
   position: relative;
@@ -4838,151 +4850,6 @@ select {
   color: #fff;
 }
 
-/* Phone frame for the MobileActionBar demo on /styleguide */
-.frame {
-  position: relative;
-  width: 390px;
-  max-width: 100%;
-  height: 700px;
-  border: 12px solid var(--espresso);
-  border-radius: 48px;
-  overflow: hidden;
-  background: var(--clay-50);
-  box-shadow: var(--shadow);
-}
-.frame .fsc {
-  position: absolute;
-  inset: 0;
-  padding: 22px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-.frame .mbar {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr;
-  gap: 6px;
-  position: absolute;
-  left: 10px;
-  right: 10px;
-  bottom: 10px;
-  z-index: 5;
-  background: rgba(42, 29, 23, 0.92);
-  
-  
-  padding: 6px;
-  border-radius: 999px;
-  box-shadow: 0 18px 40px -10px rgba(0, 0, 0, 0.5);
-}
-.frame .mbar a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-height: 48px;
-  border-radius: 999px;
-  color: #fff;
-  font-weight: 600;
-  font-size: 14.5px;
-}
-.frame .mbar a:first-child {
-  background: var(--grad);
-}
-
-/* Styleguide chrome */
-.sg-sec {
-  padding-top: clamp(56px, 7vw, 90px);
-  border-top: 1px solid var(--line);
-  margin-top: clamp(56px, 7vw, 90px);
-}
-.sg-sec:first-of-type {
-  border-top: 0;
-  margin-top: 0;
-}
-.sg-lab {
-  font: 600 12px/16px var(--sans);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--ink-2);
-  display: block;
-  margin-bottom: 20px;
-}
-.sg-lab b {
-  color: var(--walnut);
-}
-.sgsw {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 12px;
-}
-.sgsw div {
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  overflow: hidden;
-  background: #fff;
-}
-.sgsw i {
-  display: block;
-  height: 64px;
-}
-.sgsw p {
-  padding: 10px 12px;
-  font-size: 12.5px;
-}
-.sgsw p b {
-  display: block;
-  font-size: 13px;
-}
-.sgsw p code {
-  color: var(--ink-2);
-  font-size: 11.5px;
-}
-.contrast {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 14px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  overflow: hidden;
-}
-.contrast th,
-.contrast td {
-  padding: 12px 16px;
-  text-align: left;
-  border-top: 1px solid var(--line);
-}
-.contrast th {
-  font-size: 11.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-2);
-  border-top: 0;
-}
-.contrast .pass {
-  color: var(--sage);
-  font-weight: 600;
-}
-.deva {
-  font-family: var(--font-devanagari);
-  font-weight: 600;
-}
-.demo-band {
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 28px;
-  padding: clamp(22px, 3vw, 44px);
-}
-.dark-band {
-  background: var(--espresso);
-  color: var(--on-dark);
-  border-radius: 28px;
-  padding: clamp(22px, 3vw, 44px);
-}
-.dark-band .lead,
-.dark-band p {
-  color: var(--on-dark-2);
-}
 @media (prefers-reduced-motion: reduce) {
   .tile:hover,
   .thover:hover .tile {
@@ -4990,7 +4857,7 @@ select {
   }
 }
 
-/* ===== wiring: unified IconTile inside reference patterns ===== */
+/* ===== wiring: unified IconTile inside existing patterns ===== */
 .oib {
   display: block;
   width: 100%;
@@ -5049,7 +4916,7 @@ select {
   margin: -6px -4px;
 }
 
-/* ===== v8 additions: inside-the-practice gallery + finding-us steps ===== */
+/* ===== inside-the-practice gallery + finding-us steps ===== */
 .sec.insp {
   padding-bottom: clamp(24px, 4vw, 56px);
 }
@@ -5205,7 +5072,7 @@ select {
   }
 }
 
-/* ===== v11 team section (approved team-section.html) ===== */
+/* ===== team section ===== */
 .teamv2 {
   margin-top: 56px;
 }
@@ -5592,7 +5459,7 @@ select {
   }
 }
 
-/* ===== Phase 2 · site shell ===== */
+/* ===== site shell ===== */
 /* utility bar (desktop only) */
 .topbar {
   display: none;
@@ -5629,6 +5496,7 @@ select {
   display: inline-flex;
   align-items: center;
   gap: 7px;
+  white-space: nowrap;
 }
 .tb-i .ic {
   width: 15px;
@@ -6207,7 +6075,7 @@ select {
   }
 }
 
-/* ===== Phase 3 · content body ===== */
+/* ===== content body ===== */
 .cbody{max-width:70ch}
 .cbody h2{font-size:clamp(28px,3vw,40px);line-height:1.1;margin:56px 0 10px;letter-spacing:-.03em}
 .cbody h2:first-child{margin-top:0}
@@ -6236,7 +6104,7 @@ footer .link{color:var(--honey)}
 footer .fh{display:block;margin-bottom:14px;font-weight:600}
 
 
-/* ===== v10/v11 inner pages (ported from preview v11) ===== */
+/* ===== inner pages ===== */
 /* visit hero + online figure */
 .vhero {
   display: grid;
@@ -6318,7 +6186,7 @@ footer .fh{display:block;margin-bottom:14px;font-weight:600}
   }
 }
 
-/* ===== v10 inner pages ===== */
+/* ===== treatment pages ===== */
 .xhero{position:relative;overflow:hidden;padding-top:clamp(36px,5vw,70px);padding-bottom:clamp(60px,8vw,110px)}
 .xhero .tree{color:rgba(114,62,34,.055);width:620px;height:620px;left:-180px;top:-80px}
 .xhero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,90px);align-items:center;position:relative}
@@ -6471,7 +6339,7 @@ footer .fh{display:block;margin-bottom:14px;font-weight:600}
 .xend .cr{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:14px;color:var(--on-dark-2)}
 .xend .cr b{color:#FF9C92}
 
-/* art placeholder for AI images */
+/* art placeholder for guide images */
 .xart{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 20% 10%,#FFF8EF,transparent 55%),radial-gradient(90% 90% at 90% 100%,rgba(217,174,132,.55),transparent 60%),linear-gradient(160deg,#F6EDE3,#E9D8C6);display:grid;place-items:center;color:var(--walnut)}
 .xart::before{content:"";position:absolute;width:85%;aspect-ratio:1;right:-25%;bottom:-30%;background:rgba(114,62,34,.07);-webkit-mask:var(--tree) center/contain no-repeat;mask:var(--tree) center/contain no-repeat}
 .xart>svg{width:34%;height:auto;stroke-width:.9;opacity:.85;position:relative}
@@ -6548,7 +6416,7 @@ footer .fh{display:block;margin-bottom:14px;font-weight:600}
 .xaw{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .xaw .awc{min-height:460px}
 
-/* v16: awards list, her-story life band, press */
+/* awards list, her-story life band, press */
 .xawl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
 .xawl article{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:24px;background:#fff;border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s}
 .xawl article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
@@ -6626,7 +6494,7 @@ footer .fh{display:block;margin-bottom:14px;font-weight:600}
 .xduo figcaption span{width:30px;height:30px;border-radius:50%;background:var(--walnut);color:#fff;display:grid;place-items:center}
 .xduo figcaption svg{width:16px;height:16px}
 
-/* areas of care bento (preview v12) */
+/* areas of care bento */
 .xcare{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .xcare article{position:relative;background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}
 .xcare article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
@@ -7061,7 +6929,7 @@ footer .fh{display:block;margin-bottom:14px;font-weight:600}
 /*z*/
 /*w*/
 
-/* ---------- booking form (phase 6) ---------- */
+/* ---------- booking form ---------- */
 .flab {
   display: block;
   font-size: 14px;

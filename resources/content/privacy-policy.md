@@ -103,7 +103,7 @@ If a data breach affects you, we will inform you and the Data Protection Board a
 
 ### 12. Privacy contact and complaints
 Privacy contact: Dr. Mithila Desai
-Email: mithiladesai@yahoo.com · Phone: +91 91677 66941
+Email: thementalhealth.in@gmail.com · Phone: +91 91677 66941
 We aim to acknowledge requests promptly and resolve them promptly.
 
 ### 13. Changes
