@@ -1,5 +1,5 @@
 /* Client-safe library constants — no fs, no zod. Keep in sync with
-   resources/docs/health-library-schema.md section 2. */
+   the health-library schema, section 2. */
 
 export const LIB_BASE = "/health-library/";
 
