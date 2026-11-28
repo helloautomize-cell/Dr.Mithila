@@ -15,18 +15,19 @@ function loadGtag() {
   if (!GA_ID || document.getElementById("ga4js")) return;
   window.dataLayer = window.dataLayer || [];
   // gtag.js only processes Arguments objects from dataLayer, not arrays.
-  window.gtag = function gtag() {
+  const gtag = function gtag() {
     // eslint-disable-next-line prefer-rest-params
     window.dataLayer!.push(arguments);
-  } as typeof window.gtag;
-  window.gtag("js", new Date());
-  window.gtag("consent", "default", {
+  } as (...args: unknown[]) => void;
+  window.gtag = gtag;
+  gtag("js", new Date());
+  gtag("consent", "default", {
     analytics_storage: "granted",
     ad_storage: "denied",
     ad_user_data: "denied",
     ad_personalization: "denied",
   });
-  window.gtag("config", GA_ID);
+  gtag("config", GA_ID);
   const s = document.createElement("script");
   s.id = "ga4js";
   s.async = true;
