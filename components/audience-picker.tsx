@@ -109,7 +109,7 @@ export function AudiencePicker({ items = AUDIENCES }: { items?: Audience[] }) {
           <h3>{accentLast(a.heading)}</h3>
           <p className="lead">{a.text}</p>
           <div className="cta" style={{ marginTop: 28 }}>
-            <BookButton href="/book/" label={a.cta} />
+            <BookButton href="/contact/#book" label={a.cta} />
           </div>
         </div>
         <ul>

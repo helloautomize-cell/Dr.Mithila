@@ -1,13 +1,12 @@
 "use client";
 
 import { useEffect } from "react";
-import { CONSENT_EVENT, getConsent } from "@/lib/consent";
 import { GA_ID } from "@/lib/analytics";
 
 /*
- * GA4 + Consent Mode v2. The gtag script is injected only after the visitor
- * allows analytics (cookie banner or cookie settings), so a first visit makes
- * zero third-party requests. Click events are delegated once on document and
+ * GA4 with Consent Mode defaults: analytics storage granted, all ad storage,
+ * ad user data and personalization denied. No cookie banner (agency
+ * default). Click events are delegated once on document and
  * mapped from link hrefs: book_click, call_click, whatsapp_click,
  * directions_click. map_load and generate_lead fire from their components.
  */
@@ -47,11 +46,7 @@ function eventForHref(href: string): string | null {
 
 export function Analytics() {
   useEffect(() => {
-    if (getConsent()?.analytics) loadGtag();
-    const onConsent = (e: Event) => {
-      if ((e as CustomEvent).detail?.analytics) loadGtag();
-    };
-    window.addEventListener(CONSENT_EVENT, onConsent);
+    loadGtag();
 
     const onClick = (e: MouseEvent) => {
       const a = (e.target as Element | null)?.closest?.("a[href]");
@@ -62,7 +57,6 @@ export function Analytics() {
     document.addEventListener("click", onClick, true);
 
     return () => {
-      window.removeEventListener(CONSENT_EVENT, onConsent);
       document.removeEventListener("click", onClick, true);
     };
   }, []);

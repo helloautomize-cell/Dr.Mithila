@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Confirm } from "@/components/confirm";
 import { site, crisis } from "@/lib/site-config";
 import { LEGAL_LINKS } from "@/lib/nav";
-import { CookieSettings } from "@/components/cookie-settings";
 
 export function SiteFooter() {
   return (
@@ -79,9 +78,6 @@ export function SiteFooter() {
                 <a href={l.href}>{l.label}</a>
               </li>
             ))}
-            <li>
-              <CookieSettings />
-            </li>
           </ul>
         </div>
         <div className="base">
