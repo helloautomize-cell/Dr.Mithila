@@ -30,7 +30,7 @@ How we handle personal data you share with us through this website, by phone, Wh
 **Through this website**
 - Booking form: your name, mobile number, email (optional), who the session is for, age, preferred way of meeting and times, city or country (optional), and for under-18s the parent or guardian's name and consent
 - Organisation form: organisation name, contact person, email, mobile, and details of the request
-- Technical data needed to run and secure the website. With your consent only, anonymous usage data through Google Analytics (section 9)
+- Technical data needed to run and secure the website. Anonymous usage data through Google Analytics (section 9)
 
 We ask you not to send details of your concerns through the website.
 
@@ -51,7 +51,7 @@ We do not record sessions by audio or video.
 - To act in an emergency to protect life or safety
 - To answer questions and complaints
 - To keep the website working and secure
-- To understand, anonymously, how the website is used (only with consent)
+- To understand, anonymously, how the website is used
 
 We do not sell your data. We do not use it for advertising. We do not send you promotional messages unless you ask.
 
@@ -71,17 +71,17 @@ What you share in sessions is confidential. We share information only:
 - **to protect a child**, as required under the Protection of Children from Sexual Offences Act, 2012 and other law;
 - **when the law requires it**, such as a court order.
 
-Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), video calls, secure cloud storage, website hosting, and, with consent, analytics. Some may store data outside India under their own security terms and in line with Indian law.
+Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), video calls, secure cloud storage, website hosting, and analytics. Some may store data outside India under their own security terms and in line with Indian law.
 
 Organisations that arrange sessions for employees or students receive only anonymous, grouped information, never names or session content.
 
 ### 8. How long we keep information
 - Booking requests that do not lead to a session:, then deleted
-- Analytics data (with consent): 2 months
+- Analytics data: 2 months
 After these periods, we delete or securely destroy the data.
 
 ### 9. Cookies and analytics
-Essential cookies keep the website working, such as remembering your cookie choice. With your consent only, we use Google Analytics to see which pages are useful. No form content or health information is sent to analytics. Change your choice anytime with "Cookie settings" in the footer.
+Essential cookies keep the website working. We use Google Analytics to see, anonymously, which pages are useful. Advertising and personalisation features are switched off, and no form content or health information is sent to analytics. You can block analytics with your browser settings or an ad blocker.
 
 ### 10. Your rights
 Under the DPDP Act you can:
