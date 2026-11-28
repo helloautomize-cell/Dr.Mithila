@@ -14,9 +14,11 @@ import { GA_ID } from "@/lib/analytics";
 function loadGtag() {
   if (!GA_ID || document.getElementById("ga4js")) return;
   window.dataLayer = window.dataLayer || [];
-  window.gtag = (...args: unknown[]) => {
-    window.dataLayer!.push(args);
-  };
+  // gtag.js only processes Arguments objects from dataLayer, not arrays.
+  window.gtag = function gtag() {
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer!.push(arguments);
+  } as typeof window.gtag;
   window.gtag("js", new Date());
   window.gtag("consent", "default", {
     analytics_storage: "granted",
