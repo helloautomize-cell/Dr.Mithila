@@ -147,8 +147,6 @@ function emLast(text: string): string {
   return text.replace(/(\S+[.?]*)$/, "<em>$1</em>");
 }
 
-/* Exported so other guide collections (lib/patient-guides.ts) render
-   bodies exactly the same way. */
 export function parseBody(raw: string): {
   segments: BodySegment[];
   toc: TocEntry[];
@@ -210,18 +208,175 @@ export function parseBody(raw: string): {
 }
 
 let cache: Guide[] | null = null;
+let pillarSlugs: Set<string> = new Set();
+
+/* --- Patient guides --------------------------------------------------------
+   Dr. Desai's pillar guides and their support articles live in
+   resources/content/patient-guides and are served as part of the Health
+   Library. They carry no sources list and a few extra ordering fields. */
+const PG_DIR = path.join(process.cwd(), "resources/content/patient-guides");
+
+/* One patient guide shares a slug with an older library guide. */
+const PG_SLUG_RENAMES: Record<string, string> = {
+  "panic-attack-vs-anxiety-attack": "panic-vs-anxiety-attack-symptoms",
+};
+const pgSlug = (s: string) => PG_SLUG_RENAMES[s] ?? s;
+
+/* Publication schedule for the patient guides (1-24 Nov 2026, reading
+   order). Overrides the dates in each file's frontmatter. */
+const PG_DATES: Record<string, string> = {
+  "anxiety-and-panic-attacks": "2026-11-01",
+  "anxiety-vs-stress-difference": "2026-11-02",
+  "what-does-anxiety-attack-feel-like": "2026-11-03",
+  "panic-attack-vs-anxiety-attack": "2026-11-03",
+  "social-anxiety-signs-causes-therapy": "2026-11-04",
+  "health-anxiety-googling-symptoms-reassurance": "2026-11-05",
+  "depression-and-low-mood-guide": "2026-11-06",
+  "depression-vs-sadness-when-low-mood-needs-help": "2026-11-07",
+  "high-functioning-depression-signs": "2026-11-07",
+  "depression-effects-sleep-energy-concentration": "2026-11-08",
+  "when-to-see-psychologist-for-depression": "2026-11-09",
+  "suicidal-thoughts-depression-when-to-seek-help": "2026-11-10",
+  "ocd-intrusive-thoughts-symptoms-treatment": "2026-11-11",
+  "intrusive-thoughts-vs-ocd": "2026-11-11",
+  "ocd-compulsions-checking-reassurance-rituals": "2026-11-12",
+  "ocd-vs-overthinking": "2026-11-13",
+  "can-ocd-be-treated-without-medication": "2026-11-14",
+  "ocd-in-children-teenagers-signs": "2026-11-14",
+  "overthinking-rumination-mental-loops": "2026-11-15",
+  "why-do-i-overthink-everything": "2026-11-16",
+  "stop-replaying-conversations-in-your-head": "2026-11-17",
+  "overthinking-at-night-before-sleep": "2026-11-18",
+  "overthinking-vs-anxiety-difference": "2026-11-18",
+  "decision-paralysis-overthinking": "2026-11-19",
+  "relationship-marriage-counselling": "2026-11-20",
+  "when-should-couples-go-to-marriage-counselling": "2026-11-21",
+  "communication-problems-repeating-arguments": "2026-11-22",
+  "healthy-boundaries-in-relationships": "2026-11-22",
+  "rebuild-trust-after-conflict-betrayal": "2026-11-23",
+  "couples-therapy-vs-individual-therapy": "2026-11-24",
+};
+
+/* Cross-links between the older library guides and the complete guides
+   that cover the same concern. */
+const COMPLETE_GUIDE_FOR: Record<string, string> = {
+  "panic-attacks": "anxiety-and-panic-attacks",
+  "panic-attack-vs-anxiety-attack": "anxiety-and-panic-attacks",
+  "cbt-and-rebt-explained": "anxiety-and-panic-attacks",
+  "when-someone-you-love-is-depressed": "depression-and-low-mood-guide",
+  "signs-you-need-a-psychologist": "depression-and-low-mood-guide",
+  "ocd-therapy-what-it-involves": "ocd-intrusive-thoughts-symptoms-treatment",
+  "marriage-counselling-first-session": "relationship-marriage-counselling",
+  "individual-therapy-vs-couples-counselling":
+    "relationship-marriage-counselling",
+};
+
+const pgFrontmatter = guideFrontmatter.extend({
+  sources: z.array(guideSource).default([]),
+  kind: z.enum(["pillar", "support"]),
+  pillar: z.string(),
+  order: z.number(),
+});
+
+interface RawGuide {
+  fm: GuideFrontmatter;
+  body: string;
+}
+
+/* Put a section in front of the closing "Common questions" block. */
+function insertBeforeFaq(md: string, section: string): string {
+  const i = md.search(/^## +Common questions/m);
+  return i === -1
+    ? `${md.trimEnd()}\n\n${section}\n`
+    : `${md.slice(0, i)}${section}\n\n${md.slice(i)}`;
+}
+
+function readLibraryGuides(): RawGuide[] {
+  return readdirSync(DIR)
+    .filter((f) => f.endsWith(".mdx") || f.endsWith(".md"))
+    .map((file) => {
+      const { data, content } = matter(
+        readFileSync(path.join(DIR, file), "utf8"),
+      );
+      const fm = guideFrontmatter.parse(data);
+      if (fm.slug !== file.replace(/\.(mdx|md)$/, ""))
+        throw new Error(`${file}: slug "${fm.slug}" does not match file name`);
+      return { fm, body: content };
+    });
+}
+
+function readPatientGuides(): RawGuide[] {
+  const out: (RawGuide & { order: number; kind: string })[] = [];
+  for (const file of readdirSync(PG_DIR)) {
+    if (!file.endsWith(".md") && !file.endsWith(".mdx")) continue;
+    const { data, content } = matter(
+      readFileSync(path.join(PG_DIR, file), "utf8"),
+    );
+    const parsed = pgFrontmatter.parse(data);
+    const { kind, order } = parsed;
+    const fm: GuideFrontmatter = { ...parsed };
+    delete (fm as Record<string, unknown>).kind;
+    delete (fm as Record<string, unknown>).pillar;
+    delete (fm as Record<string, unknown>).order;
+    if (fm.slug !== file.replace(/\.(mdx|md)$/, ""))
+      throw new Error(
+        `patient-guides/${file}: slug "${fm.slug}" does not match file name`,
+      );
+    const date = PG_DATES[fm.slug];
+    if (date) {
+      fm.datePublished = date;
+      fm.dateModified = date;
+      fm.lastReviewed = date;
+    }
+    fm.slug = pgSlug(fm.slug);
+    fm.relatedGuides = fm.relatedGuides.map(pgSlug);
+    // old section links -> library links
+    const body = content.replace(
+      /\/patient-guides\/([a-z0-9-]+)\//g,
+      (_, s: string) => `${LIB_BASE}${pgSlug(s)}/`,
+    );
+    out.push({ fm, body, order, kind });
+  }
+  out.sort((a, b) => a.order - b.order);
+  pillarSlugs = new Set(
+    out.filter((g) => g.kind === "pillar").map((g) => g.fm.slug),
+  );
+  return out;
+}
+
+function addCrossLinks(lib: RawGuide[], pg: RawGuide[]): void {
+  const bySlug = new Map([...lib, ...pg].map((g) => [g.fm.slug, g]));
+  const morePerPillar = new Map<string, RawGuide[]>();
+  for (const g of lib) {
+    const pillar = bySlug.get(COMPLETE_GUIDE_FOR[g.fm.slug] ?? "");
+    if (!pillar) continue;
+    g.body = insertBeforeFaq(
+      g.body,
+      `## Read the complete guide\n\nFor symptoms, causes, assessment and treatment in one place, read [${pillar.fm.title}](${LIB_BASE}${pillar.fm.slug}/).`,
+    );
+    morePerPillar.set(pillar.fm.slug, [
+      ...(morePerPillar.get(pillar.fm.slug) ?? []),
+      g,
+    ]);
+  }
+  for (const [slug, gs] of morePerPillar) {
+    const pillar = bySlug.get(slug)!;
+    pillar.body = insertBeforeFaq(
+      pillar.body,
+      `## More from the Health Library\n\n${gs
+        .map((g) => `- [${g.fm.title}](${LIB_BASE}${g.fm.slug}/)`)
+        .join("\n")}`,
+    );
+  }
+}
 
 export function loadGuides(): Guide[] {
   if (cache) return cache;
-  const files = readdirSync(DIR).filter(
-    (f) => f.endsWith(".mdx") || f.endsWith(".md"),
-  );
-  const guides = files.map((file) => {
-    const { data, content } = matter(readFileSync(path.join(DIR, file), "utf8"));
-    const fm = guideFrontmatter.parse(data);
-    if (fm.slug !== file.replace(/\.(mdx|md)$/, ""))
-      throw new Error(`${file}: slug "${fm.slug}" does not match file name`);
-    const { segments, toc, bodyText } = parseBody(content);
+  const lib = readLibraryGuides();
+  const pg = readPatientGuides();
+  addCrossLinks(lib, pg);
+  const guides = [...lib, ...pg].map(({ fm, body }) => {
+    const { segments, toc, bodyText } = parseBody(body);
     const words = bodyText.trim().split(/\s+/).filter(Boolean).length;
     return {
       ...fm,
@@ -231,6 +386,12 @@ export function loadGuides(): Guide[] {
       bodyText,
     } satisfies Guide;
   });
+  const seen = new Set<string>();
+  for (const g of guides) {
+    if (seen.has(g.slug))
+      throw new Error(`health-library: duplicate slug "${g.slug}"`);
+    seen.add(g.slug);
+  }
   if (guides.filter((g) => g.featured).length > 1)
     throw new Error("health-library: only one guide may be featured");
   const inUse = guides.filter((g) => g.startHere !== undefined);
@@ -243,14 +404,18 @@ export function loadGuides(): Guide[] {
 
 const PROD = process.env.NODE_ENV === "production";
 
-/* Guides the site lists and builds: everything in dev, published in prod.
-   While no guide is published yet the library shows all of them, so the
-   section is not empty before clinical sign-off flips the statuses. */
+/* Guides the site lists and builds: everything in dev, and everything
+   except drafts in prod. */
 export function visibleGuides(): Guide[] {
   const g = loadGuides();
   if (!PROD) return g;
-  const pub = g.filter((x) => x.status === "published");
-  return pub.length ? pub : g;
+  return g.filter((x) => x.status !== "draft");
+}
+
+/* The complete (pillar) guides, in reading order. */
+export function completeGuides(): Guide[] {
+  loadGuides();
+  return visibleGuides().filter((g) => pillarSlugs.has(g.slug));
 }
 
 export function getGuide(slug: string): Guide | undefined {

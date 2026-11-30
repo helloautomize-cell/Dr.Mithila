@@ -30,6 +30,10 @@ const nextConfig: NextConfig = {
       { source: '/book', destination: '/contact/#book', permanent: false },
       { source: '/privacy-policy.html', destination: '/privacy-policy/', permanent: true },
       { source: '/terms-conditions.html', destination: '/terms-of-use/', permanent: true },
+      // patient guides now live in the health library
+      { source: '/patient-guides', destination: '/health-library/#complete-guides', permanent: true },
+      { source: '/patient-guides/panic-attack-vs-anxiety-attack', destination: '/health-library/panic-vs-anxiety-attack-symptoms/', permanent: true },
+      { source: '/patient-guides/:slug((?!images$)[a-z0-9-]+)', destination: '/health-library/:slug/', permanent: true },
       // old blog ?p=N posts -> health library guides (must precede catch-alls)
       ...([
         ['1', 'when-someone-you-love-is-depressed'],
