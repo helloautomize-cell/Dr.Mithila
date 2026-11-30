@@ -13,12 +13,14 @@ import {
 } from "@/components/health-library";
 import { GuideToolbar, TopicBento } from "@/components/library-browser";
 import { CharReveal } from "@/components/char-reveal";
+import { GuideCard } from "@/components/guide-card";
 import {
   TOPICS,
   LIB_BASE,
   visibleGuides,
   featuredGuide,
   startHereGuides,
+  completeGuides,
   topicCounts,
 } from "@/lib/health-library";
 import { SERVICES } from "@/lib/services";
@@ -60,6 +62,7 @@ export default function HealthLibraryPage() {
   }));
   const featured = featuredGuide();
   const startHere = startHereGuides();
+  const complete = completeGuides();
   const firstTopicGuides = guides
     .filter((g) => g.topic === TOPICS[0].slug)
     .sort((a, b) => a.datePublished.localeCompare(b.datePublished))
@@ -157,6 +160,37 @@ export default function HealthLibraryPage() {
           <StartHereRow guides={startHere} />
         </div>
       </section>
+
+      {complete.length > 0 && (
+        <section
+          className="sec g"
+          id="complete-guides"
+          style={{ paddingTop: 0, scrollMarginTop: 60 }}
+        >
+          <div className="wrap">
+            <div className="xh">
+              <div>
+                <Eyebrow>In depth · Complete guides</Eyebrow>
+                <h2 className="h2">
+                  <CharReveal>
+                    The whole picture, in one <em>place</em>.
+                  </CharReveal>
+                </h2>
+              </div>
+              <p className="lead">
+                In-depth guides by Dr. Desai on anxiety, depression, OCD,
+                overthinking and relationships. Each links to shorter articles
+                on the questions people ask most.
+              </p>
+            </div>
+            <div className="lgrid">
+              {complete.map((g) => (
+                <GuideCard key={g.slug} guide={g} />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section
         className="g"
