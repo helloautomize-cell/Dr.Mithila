@@ -2,11 +2,8 @@
  * Book and pay: fees, slot timings and Razorpay Payment Page links.
  *
  * This is the ONE place to change when the Razorpay pages are created.
- * Each link can be set in two ways:
- *   1. Vercel environment variable (recommended): set the NEXT_PUBLIC_RZP_*
- *      variables below. Use the Test Mode page links for "Preview" and the
- *      Live Mode page links for "Production", then redeploy.
- *   2. Or paste the link into the `fallback` value here.
+ * The links live in LINKS below. A Vercel NEXT_PUBLIC_RZP_* variable, if
+ * set, overrides the matching link (not needed for normal use).
  *
  * Every Payment Page must have a FIXED amount in Razorpay, so a patient can
  * never pay a different figure. The site only links to Razorpay; no payment
@@ -32,15 +29,23 @@ export interface Plan {
   url: string;
 }
 
-const PLACEHOLDER = "";
+/* Razorpay Payment Page links (public, safe to commit). Swap these for the
+ * Live Mode links before going live. [CONFIRM: test or live links] */
+const LINKS: Record<PlanKey, string> = {
+  "online-individual": "https://rzp.io/rzp/ztLVh0t8", // ₹3,250, 45 min
+  "online-couple": "https://rzp.io/rzp/ZxRrTJv", // ₹4,250, 75 min
+  reserve: "https://rzp.io/rzp/otyCYleQ", // ₹500 in-clinic slot
+};
 
-/* NEXT_PUBLIC_ values are inlined at build time, so each must be read by
- * its full literal name. */
+/* Optional override per environment. NEXT_PUBLIC_ values are inlined at
+ * build time, so each must be read by its full literal name. */
 const URLS: Record<PlanKey, string> = {
-  reserve: process.env.NEXT_PUBLIC_RZP_RESERVE_URL || PLACEHOLDER,
+  reserve: process.env.NEXT_PUBLIC_RZP_RESERVE_URL || LINKS.reserve,
   "online-individual":
-    process.env.NEXT_PUBLIC_RZP_ONLINE_INDIVIDUAL_URL || PLACEHOLDER,
-  "online-couple": process.env.NEXT_PUBLIC_RZP_ONLINE_COUPLE_URL || PLACEHOLDER,
+    process.env.NEXT_PUBLIC_RZP_ONLINE_INDIVIDUAL_URL ||
+    LINKS["online-individual"],
+  "online-couple":
+    process.env.NEXT_PUBLIC_RZP_ONLINE_COUPLE_URL || LINKS["online-couple"],
 };
 
 /** True once a real Razorpay link is in place for this plan. */
