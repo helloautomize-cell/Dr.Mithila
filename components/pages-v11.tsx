@@ -125,7 +125,7 @@ export function DoctorPage() {
               ))}
             </div>
             <div className="cta">
-              <BookButton href="/contact/#book" label="Book with Dr. Desai" />
+              <BookButton href="/contact/#pay" label="Book with Dr. Desai" />
               <a className="ghost" href={`tel:${site.phoneTel}`}>
                 <Icon name="TEL" /> {site.phoneDisplay}
               </a>
@@ -751,7 +751,7 @@ export function DoctorPage() {
             text="In person on Gulmohar Road, Borivali West, or online for Indians living abroad."
             img="clinic/clinic-room"
             imgAlt="Dr. Desai's consultation room"
-            primary={{ href: "/contact/#book", label: "Book a Session" }}
+            primary={{ href: "/contact/#pay", label: "Book a Session" }}
             ghost={{
               href: `tel:${site.phoneTel}`,
               label: (
@@ -1019,7 +1019,7 @@ export function ServicesPageV11() {
             img="dr-mithila-desai/dr-door"
             imgAlt="Dr. Desai at the door of her consultation room"
             imgPos="50% 20%"
-            primary={{ href: "/contact/#book", label: "Book a Session" }}
+            primary={{ href: "/contact/#pay", label: "Book a Session" }}
             ghost={{ href: "/plan-your-visit/", label: "Plan Your First Session" }}
           />
         </div>
@@ -1301,7 +1301,7 @@ export function TeamPage() {
             img="dr-mithila-desai/dr-door"
             imgAlt="Dr. Desai welcoming you at her door"
             imgPos="50% 20%"
-            primary={{ href: "/contact/#book", label: "Book a Session" }}
+            primary={{ href: "/contact/#pay", label: "Book a Session" }}
             ghost={{ href: "/plan-your-visit/", label: "Plan Your First Session" }}
           />
         </div>

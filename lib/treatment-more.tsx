@@ -1943,12 +1943,7 @@ export const MORE_TREATMENT: Record<string, TreatmentData> = {
       },
       {
         q: "Is online therapy cheaper?",
-        a: (
-          <>
-            <Confirm>same fee or different</Confirm>. We do not list fees on the
-            website; please ask when you book.
-          </>
-        ),
+        a: "Online sessions cost the same as in-clinic sessions: ₹3,250 for an individual session (45 minutes) and ₹4,250 for a couple or joint session (75 minutes). Online sessions are paid in full in advance when you book.",
       },
       {
         q: "Can I do online sessions from my office?",

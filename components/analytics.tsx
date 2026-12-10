@@ -39,7 +39,7 @@ function eventForHref(href: string): string | null {
   if (/(wa\.me|api\.whatsapp|whatsapp:)/i.test(href)) return "whatsapp_click";
   if (/(maps\.app\.goo\.gl|google\.[^/]+\/maps|maps\?)/i.test(href))
     return "directions_click";
-  if (href.includes("/contact/#book") || href.endsWith("#book"))
+  if (/#(pay|book)$/.test(href))
     return "book_click";
   return null;
 }
