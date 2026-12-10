@@ -21,7 +21,7 @@ export default function NotFound() {
           session and ask us directly.
         </p>
         <div className="cta">
-          <BookButton href="/contact/#book" />
+          <BookButton href="/contact/#pay" />
           <GhostButton href="/">Back to home</GhostButton>
         </div>
         <div className="pills" style={{ marginTop: 40 }}>

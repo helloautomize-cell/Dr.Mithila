@@ -50,7 +50,7 @@ export function MobileActionBar() {
           <Icon name="TEL" /> Call {crisis.telemanas}
         </a>
       ) : (
-        <Link href="/contact/#book">
+        <Link href="/contact/#pay">
           <Icon name="CAL" /> Book
         </Link>
       )}

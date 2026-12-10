@@ -66,7 +66,7 @@ export function MobileMenu({
             </Link>
           </nav>
           <div className="msheet-foot">
-            <Link className="mb-book" href="/contact/#book" onClick={close}>
+            <Link className="mb-book" href="/contact/#pay" onClick={close}>
               <Icon name="CAL" /> Book a session
             </Link>
             <a className="mb-call" href={`tel:${site.phoneTel}`}>

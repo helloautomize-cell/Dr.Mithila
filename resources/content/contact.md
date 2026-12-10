@@ -12,14 +12,14 @@ related: []
 ---
 ```yaml
 title: "Book a Session | The Mental Health, Borivali West"
-description: "Book therapy or an assessment with Dr. Mithila Desai, clinical psychologist, Borivali West. Call 91677 66941, WhatsApp, or use the form."
+description: "Book and pay online for a session with Dr. Mithila Desai, clinical psychologist, Borivali West. Online and in-clinic sessions. Call or WhatsApp 91677 66941."
 url: /contact/
 schema: [ContactPage]
 ```
 
 H1: Book a session or *contact* us
 
-Intro: Use the form, call or send a WhatsApp message to book a session with Dr. Mithila Desai. We reply as soon as we can during working hours.
+Intro: Book and pay securely online for a session with Dr. Mithila Desai, or send a request, call or WhatsApp us. We reply as soon as we can during working hours.
 
 > **If you are in danger or thinking of ending your life, please do not use this form.** Call 112 or Tele-MANAS 14416, free and open 24 hours.
 

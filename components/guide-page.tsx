@@ -398,7 +398,7 @@ export function GuidePage({
               <div>
                 <b>Talk to Dr. Desai about {t.label.toLowerCase()}</b>
                 <p>In person in Borivali West, or online.</p>
-                <Link className="btn" href="/contact/#book">
+                <Link className="btn" href="/contact/#pay">
                   <span className="i">
                     <Icon name="CAL" />
                   </span>

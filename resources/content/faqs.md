@@ -38,7 +38,7 @@ Intro: Short answers to the questions we hear most. If yours is not here, call o
 
 <div class="faq">
 <details><summary>How long is a session, and how often should I come?<i></i></summary><p>Session length is shared when you book. Many people start weekly and space sessions out as things improve. The right frequency depends on your concerns, your time and your budget, and I will discuss it with you.</p></details>
-<details><summary>What are your fees?<i></i></summary><p>We do not list fees on the website. Please ask when you call or message to book, and we will tell you the fee for the type of session you need before you confirm.</p></details>
+<details><summary>What are your fees?<i></i></summary><p>An individual session (45 minutes) is ₹3,250, and a couple or joint session (75 minutes) is ₹4,250. Online sessions are paid in full in advance. For in-clinic sessions, a ₹500 part payment holds your slot and counts toward your fee. You can <a href="/contact/#pay">book and pay online</a> by UPI, card or net banking. Assessments are quoted before you confirm.</p></details>
 <details><summary>How do I cancel or move a session?<i></i></summary><p>Please call or WhatsApp us as early as you can before your session. See our [appointments, cancellation and refund](/appointments-cancellation-refund/) page.</p></details>
 </div>
 

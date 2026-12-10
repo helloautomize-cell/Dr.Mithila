@@ -170,7 +170,7 @@ export function TreatmentPage({ d }: { d: TreatmentData }) {
             text={d.end.text}
             img={d.end.img}
             imgAlt={d.end.imgAlt}
-            primary={{ href: "/contact/#book", label: "Book a Session" }}
+            primary={{ href: "/contact/#pay", label: "Book a Session" }}
             ghost={{ href: "/plan-your-visit/", label: "Plan Your First Session" }}
             showCrisis
           />

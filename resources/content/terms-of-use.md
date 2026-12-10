@@ -7,12 +7,12 @@ url: "/terms-of-use/"
 template: "default"
 icon: "CLIP"
 reviewer: "Dr. Mithila Desai, PhD"
-lastReviewed: "October 2026"
+lastReviewed: "December 2026"
 related: []
 ---
 ```yaml
 title: "Terms of Use | The Mental Health"
-description: "The terms for using The Mental Health website, including health information, bookings, online sessions, links and liability."
+description: "The terms for using The Mental Health website, including health information, bookings, payments, online sessions, links and liability."
 url: /terms-of-use/
 ```
 
@@ -31,8 +31,12 @@ The Mental Health does not provide emergency or crisis care, and messages may no
 ### 4. Psychologist, not a medical practitioner
 Dr. Mithila Desai is a clinical psychologist. She does not prescribe medicine or provide medical treatment.
 
-### 5. Bookings
-A request through the website, phone or WhatsApp is not confirmed until we confirm a time with you. See [Appointments, cancellation and refund](/appointments-cancellation-refund/).
+### 5. Bookings and payments
+- A request through the website, phone or WhatsApp is not confirmed until we confirm a time with you.
+- Online sessions are paid in full in advance. In-clinic slots are held with a ₹500 part payment that counts toward the fee. Current fees are listed on [Appointments, cancellation and refund](/appointments-cancellation-refund/).
+- Payments are processed by Razorpay, a payment gateway regulated in India, on its own secure pages. We never see or store your full card or bank details.
+- Payments are received by Young Achievers, the business account of The Mental Health.
+- Rescheduling, cancellation and refund rules are set out on [Appointments, cancellation and refund](/appointments-cancellation-refund/).
 
 ### 6. Online sessions
 - You are responsible for a private place, a suitable device and connection.

@@ -182,7 +182,7 @@ export function SiteHeader() {
               ),
             )}
           </nav>
-          <BookButton href="/contact/#book" />
+          <BookButton href="/contact/#pay" />
           <button
             className="menu"
             aria-label="Menu"

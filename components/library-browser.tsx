@@ -269,7 +269,7 @@ export function TopicBento({
           </button>
         ),
       )}
-      <Link className="ask rv" href="/contact/#book" suppressHydrationWarning>
+      <Link className="ask rv" href="/contact/#pay" suppressHydrationWarning>
         <span className="xi">
           <Icon name="CHAT" />
         </span>

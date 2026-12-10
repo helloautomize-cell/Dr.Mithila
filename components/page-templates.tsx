@@ -10,6 +10,7 @@ import { TREATMENT_DATA } from "@/lib/treatment";
 import { MORE_TREATMENT } from "@/lib/treatment-more";
 import { DoctorPage, ServicesPageV11, TeamPage } from "@/components/pages-v11";
 import { BookingForm } from "@/components/booking-form";
+import { BookAndPay } from "@/components/book-and-pay";
 import { TherapyPath } from "@/components/v11-live";
 import type { ImageName } from "@/lib/images";
 import { allPosts, type PageContent } from "@/lib/content";
@@ -59,7 +60,7 @@ function Aside() {
         <p style={{ margin: "12px 0 18px" }}>
           In person in Borivali West, or online.
         </p>
-        <BookButton href="/contact/#book" />
+        <BookButton href="/contact/#pay" />
       </div>
       <div className="alertline" style={{ margin: 0 }}>
         <b>Thinking of harming yourself?</b> Please don&apos;t wait for an
@@ -346,6 +347,8 @@ function ContactPage({ page }: { page: PageContent }) {
         <div className="wrap side">
           <div>
             <Body html={before} />
+            <BookAndPay />
+            <h2 id="request">Prefer to talk first? Send a request</h2>
             <BookingForm />
             <Body html={after} />
             <HelpCallout />

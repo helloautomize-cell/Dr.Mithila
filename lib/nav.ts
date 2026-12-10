@@ -169,6 +169,7 @@ export const FOOTER_NAV: NavColumn[] = [
     links: [
       { label: "Our Team", href: "/our-team/" },
       { label: "Plan Your First Session", href: "/plan-your-visit/" },
+      { label: "Fees and Booking", href: "/contact/#pay" },
       { label: "FAQs", href: "/faqs/" },
       { label: "Health Library", href: "/health-library/" },
       { label: "Contact", href: "/contact/" },
@@ -202,6 +203,7 @@ export const PATH_LABELS: Record<string, string> = Object.fromEntries([
   ["get-help-now", "Get help now"],
   ["health-library", "Health Library"],
   ["thank-you", "Thank you"],
+  ["booking-confirmed", "Booking confirmed"],
   ...SERVICE_GROUPS.flatMap((g) =>
     g.columns.flatMap((c) =>
       c.links.map(

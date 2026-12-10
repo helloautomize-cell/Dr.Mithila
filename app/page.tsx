@@ -182,7 +182,7 @@ export default function Home() {
               person on Gulmohar Road, or online from anywhere.
             </p>
             <div className="cta">
-              <BookButton href="/contact/#book" />
+              <BookButton href="/contact/#pay" />
               <GhostButton href={`tel:${site.phoneTel}`} icon="TEL">
                 {site.phoneDisplay}
               </GhostButton>
@@ -650,7 +650,7 @@ export default function Home() {
             </cite>
           </div>
           <div className="cta" style={{ marginTop: 44 }}>
-            <BookButton href="/contact/#book" />
+            <BookButton href="/contact/#pay" />
             <GhostButton href="#whatsapp" icon="WA">
               WhatsApp
             </GhostButton>

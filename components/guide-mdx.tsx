@@ -203,7 +203,7 @@ export function MidCta() {
       <div>
         <b>Panic is something you can work on.</b>
         <p>Meet Dr. Desai in Borivali West, or online from home.</p>
-        <Link className="btn" href="/contact/#book">
+        <Link className="btn" href="/contact/#pay">
           <span className="i">
             <Icon name="CAL" />
           </span>

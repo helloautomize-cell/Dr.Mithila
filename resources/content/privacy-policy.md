@@ -7,7 +7,7 @@ url: "/privacy-policy/"
 template: "default"
 icon: "LOCK"
 reviewer: "Dr. Mithila Desai, PhD"
-lastReviewed: "October 2026"
+lastReviewed: "December 2026"
 related: []
 ---
 ```yaml
@@ -29,6 +29,7 @@ How we handle personal data you share with us through this website, by phone, Wh
 
 **Through this website**
 - Booking form: your name, mobile number, email (optional), who the session is for, age, preferred way of meeting and times, city or country (optional), and for under-18s the parent or guardian's name and consent
+- Online payment: when you pay through our Razorpay page, Razorpay collects your name, mobile number, email, preferred slot and payment details, and shares with us everything except your full card or bank details
 - Organisation form: organisation name, contact person, email, mobile, and details of the request
 - Technical data needed to run and secure the website. Anonymous usage data through Google Analytics (section 9)
 
@@ -71,7 +72,7 @@ What you share in sessions is confidential. We share information only:
 - **to protect a child**, as required under the Protection of Children from Sexual Offences Act, 2012 and other law;
 - **when the law requires it**, such as a court order.
 
-Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), video calls, secure cloud storage, website hosting, and analytics. Some may store data outside India under their own security terms and in line with Indian law.
+Service providers who help us run the practice and the website may handle limited data on our behalf: messaging and email (WhatsApp, email), online payments (Razorpay), video calls, secure cloud storage, website hosting, and analytics. Some may store data outside India under their own security terms and in line with Indian law.
 
 Organisations that arrange sessions for employees or students receive only anonymous, grouped information, never names or session content.
 
