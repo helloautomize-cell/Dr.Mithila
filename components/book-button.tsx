@@ -6,7 +6,7 @@ import { Icon, type IconName } from "@/lib/icons";
 /* Two-part pill: walnut icon block + espresso label.
    Magnetic cursor-follow on hover-capable devices only. */
 export function BookButton({
-  href = "/contact/#book",
+  href = "/contact/#pay",
   label = "Book a session",
   icon = "CAL",
   className,

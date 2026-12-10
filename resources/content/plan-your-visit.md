@@ -74,7 +74,7 @@ See [Online therapy](/online-therapy/).
 
 ### Payment
 
-Fees are not shown on the website. Please ask when you book.
+An individual session (45 minutes) is ₹3,250, and a couple or joint session (75 minutes) is ₹4,250. Online sessions are paid in full in advance, and in-clinic slots are held with a ₹500 part payment that counts toward your fee. [Book and pay online](/contact/#pay), or see [how cancellation and refunds work](/appointments-cancellation-refund/).
 
 ### When to get urgent help instead
 

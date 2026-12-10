@@ -74,7 +74,7 @@ In-person or emergency care is better if you are at high risk of harming yoursel
 <details><summary>Does online therapy really work?<i></i></summary><p>For many common concerns, including anxiety, depression and stress, studies show video therapy can work about as well as meeting in person. What matters most is the relationship with your therapist and your regular attendance. Some people find it easier to open up from home.</p></details>
 <details><summary>What happens if the internet cuts out?<i></i></summary><p>I will call you back on the link, or on your phone if the video fails. Agree on this at the first session. If you are cut off during a difficult moment, I will try to reach you.</p></details>
 <details><summary>Can couples have online sessions?<i></i></summary><p>Yes, from the same room or, if needed, from two different places. Both partners need privacy and headphones if apart.</p></details>
-<details><summary>Is online therapy cheaper?<i></i></summary><p>We do not list fees on the website; please ask when you book.</p></details>
+<details><summary>Is online therapy cheaper?<i></i></summary><p>Online sessions cost the same as in-clinic sessions: ₹3,250 for an individual session (45 minutes) and ₹4,250 for a couple or joint session (75 minutes). The full fee is paid in advance when you <a href="/contact/#pay">book and pay online</a>.</p></details>
 <details><summary>Can I do online sessions from my office?<i></i></summary><p>Only if you have a private room where you cannot be overheard. Many people prefer an early morning or evening slot at home.</p></details>
 </div>
 

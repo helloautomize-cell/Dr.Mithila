@@ -27,7 +27,8 @@ const nextConfig: NextConfig = {
       { source: '/faq.html', destination: '/faqs/', permanent: true },
       { source: '/make-appointment.html', destination: '/contact/', permanent: true },
       { source: '/contact.html', destination: '/contact/', permanent: true },
-      { source: '/book', destination: '/contact/#book', permanent: false },
+      { source: '/book', destination: '/contact/#pay', permanent: false },
+      { source: '/pay', destination: '/contact/#pay', permanent: false },
       { source: '/privacy-policy.html', destination: '/privacy-policy/', permanent: true },
       { source: '/terms-conditions.html', destination: '/terms-of-use/', permanent: true },
       // patient guides now live in the health library

@@ -65,7 +65,7 @@ function LeadCard() {
           ))}
         </div>
         <div className="acts">
-          <BookButton href="/contact/#book" label="Book with Dr. Desai" />
+          <BookButton href="/contact/#pay" label="Book with Dr. Desai" />
           <Link className="link" href="/dr-mithila-desai/">
             View profile <Icon name="ARR" />
           </Link>

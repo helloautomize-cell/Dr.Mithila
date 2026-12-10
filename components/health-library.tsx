@@ -161,7 +161,7 @@ export function ConcernGuideMap({ rows }: { rows: ConcernRow[] }) {
             here. These guides sit alongside them.
           </p>
           <div className="cta">
-            <BookButton href="/contact/#book" />
+            <BookButton href="/contact/#pay" />
             <GhostButton href="/services/">All concerns</GhostButton>
           </div>
         </div>
@@ -311,7 +311,7 @@ export function EndBand({
               message is enough to begin.
             </p>
             <div className="cta">
-              <BookButton href="/contact/#book" />
+              <BookButton href="/contact/#pay" />
               <GhostButton href="/plan-your-visit/">
                 Plan your first session
               </GhostButton>

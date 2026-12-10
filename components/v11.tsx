@@ -74,7 +74,7 @@ export function InnerHero({
   title,
   lead,
   bookLabel,
-  bookHref = "/contact/#book",
+  bookHref = "/contact/#pay",
   link,
   trust,
   photo,
@@ -1029,7 +1029,7 @@ export function AreasOfCareBento() {
           </p>
         </div>
         <div className="cta">
-          <BookButton href="/contact/#book" label="Book a session" />
+          <BookButton href="/contact/#pay" label="Book a session" />
           <Link className="ghost" href="/plan-your-visit/">
             How the first session works
           </Link>

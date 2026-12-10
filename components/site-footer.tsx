@@ -54,7 +54,7 @@ export function SiteFooter() {
               <a href={`mailto:${site.email}`}>{site.email}</a>
             </li>
             <li>
-              <Link href="/contact/#book">Book a session</Link>
+              <Link href="/contact/#pay">Book a session</Link>
             </li>
           </ul>
         </div>
@@ -89,7 +89,7 @@ export function SiteFooter() {
           <span>
             The practice of Dr. Mithila Desai, Clinical Psychologist · The
             information here is for general education. For advice about your
-            own situation, <Link href="/contact/#book">book a session</Link>.
+            own situation, <Link href="/contact/#pay">book a session</Link>.
           </span>
           <span>
             Powered by{" "}
