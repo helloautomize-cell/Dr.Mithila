@@ -56,15 +56,15 @@ function PlanCard({ plan }: { plan: Plan }) {
         {rupees(plan.fee)}
         <small> per session</small>
       </p>
-      <p className="pay-now">
-        Pay today <b>{rupees(plan.pay)}</b>
-        {plan.pay < plan.fee ? (
+      {plan.pay < plan.fee ? (
+        <p className="pay-now">
+          Pay <b>{rupees(plan.pay)}</b> today
           <small>
             {" "}
             to reserve, balance {rupees(plan.fee - plan.pay)} at the clinic
           </small>
-        ) : null}
-      </p>
+        </p>
+      ) : null}
       <p className="muted pay-note">{plan.note}</p>
       <a
         className="btn pay-btn"
