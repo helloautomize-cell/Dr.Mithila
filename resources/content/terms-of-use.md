@@ -35,7 +35,7 @@ Dr. Mithila Desai is a clinical psychologist. She does not prescribe medicine or
 - A request through the website, phone or WhatsApp is not confirmed until we confirm a time with you.
 - Online sessions are paid in full in advance. In-clinic slots are held with a ₹500 part payment that counts toward the fee. Current fees are listed on [Appointments, cancellation and refund](/appointments-cancellation-refund/).
 - Payments are processed by Razorpay, a payment gateway regulated in India, on its own secure pages. We never see or store your full card or bank details.
-- Payments are received by Young Achievers, the business account of The Mental Health. [CONFIRM: legal business name shown on receipts]
+- Payments are received by Young Achievers, the business account of The Mental Health.
 - Rescheduling, cancellation and refund rules are set out on [Appointments, cancellation and refund](/appointments-cancellation-refund/).
 
 ### 6. Online sessions

@@ -30,16 +30,16 @@ Assessments and programmes for organisations are quoted separately before you co
 - **Online sessions:** the full fee is paid in advance through our secure Razorpay page to confirm your slot.
 - **In-clinic sessions:** a part payment of ₹500 through our secure Razorpay page holds your slot. It counts toward your session fee, and the balance is paid at the clinic.
 - You can pay by UPI, debit or credit card, or net banking. The amount on each payment page is fixed.
-- After you pay, the team confirms your day and time on WhatsApp within a few working hours. If your preferred slot is already taken, we offer the nearest free time, or a full refund if none suits you.
-- Payments are received by Young Achievers, the business account of The Mental Health. [CONFIRM: legal business name shown on receipts]
+- After you pay, the team confirms your day and time on WhatsApp the same day or the next working day. If your preferred slot is already taken, we offer the nearest free time, or a full refund if none suits you.
+- Payments are received by Young Achievers, the business account of The Mental Health.
 - Your receipt is sent by email from Razorpay.
 - You can also book by phone or WhatsApp on 91677 66941 and pay the same way.
 
 ### Rescheduling and cancelling
 - Please tell us as early as you can, by WhatsApp or phone on 91677 66941.
-- If you reschedule at least [CONFIRM: notice period, for example 24 hours] before your session, we move your payment to the new time.
-- If you cancel at least [CONFIRM: notice period] before your session, [CONFIRM: full refund, or refund less a fee, or credit for a later session].
-- With shorter notice, or if you do not attend, [CONFIRM: what happens to the ₹500 or the online fee].
+- If you reschedule at least 24 hours before your session, we move your payment to the new time at no charge.
+- If you cancel at least 24 hours before your session, you receive a full refund.
+- With less than 24 hours' notice, or if you do not attend, the ₹500 for an in-clinic session is kept. For an online session you may reschedule once; otherwise the fee is kept.
 - We understand emergencies happen. Please tell us, and we will be fair.
 
 ### Late arrival

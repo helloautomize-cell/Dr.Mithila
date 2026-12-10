@@ -30,7 +30,7 @@ export interface Plan {
 }
 
 /* Razorpay Payment Page links (public, safe to commit). Swap these for the
- * Live Mode links before going live. [CONFIRM: test or live links] */
+ * Live Mode links before going live. */
 const LINKS: Record<PlanKey, string> = {
   "online-individual": "https://rzp.io/rzp/ztLVh0t8", // ₹3,250, 45 min
   "online-couple": "https://rzp.io/rzp/ZxRrTJv", // ₹4,250, 75 min
@@ -63,7 +63,6 @@ export const SLOTS: Record<Mode, { days: string; time: string; confirm?: string 
   online: {
     days: "Monday to Saturday",
     time: "10:30 AM to 1:30 PM IST",
-    confirm: "online start time, source said 10.30pm",
   },
   "in-clinic": {
     days: "Tuesday, Thursday, Friday and Saturday",

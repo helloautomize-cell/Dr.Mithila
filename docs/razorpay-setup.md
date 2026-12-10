@@ -12,9 +12,7 @@ Until a variable is set, that card's button opens WhatsApp with a prefilled mess
 
 ## Step 1. Before you start
 
-- Get the doctor's rescheduling, cancellation and refund rules. Fill them into `resources/content/appointments-cancellation-refund.md` (the `[CONFIRM]` placeholders).
-- Confirm the online slot timing. The doctor's message said "10.30pm to 1.30pm"; the site shows 10:30 AM to 1:30 PM. Change `SLOTS` in `lib/payments.ts` if needed.
-- Confirm the business name on receipts (Young Achievers) and that it matches the Terms page.
+Dr. Mithila approved the fees, timings and rules on 10 Dec 2026 (24 hours' notice, full refund with notice, ₹500 kept for late in-clinic cancellations, one reschedule for late online cancellations, confirmation the same or next working day). They are on the site. The links live in `LINKS` in `lib/payments.ts`.
 
 ## Step 2. Create the three pages in Test Mode
 

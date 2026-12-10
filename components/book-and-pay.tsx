@@ -157,8 +157,8 @@ export function BookAndPay() {
             amount is fixed, and you add your preferred day and time.
           </li>
           <li>
-            <b>We confirm on WhatsApp.</b> The team confirms your slot within a
-            few working hours
+            <b>We confirm on WhatsApp.</b> The team confirms your slot the same
+            day or the next working day
             {mode === "online" ? " and shares your video link." : "."}
           </li>
           <li>
