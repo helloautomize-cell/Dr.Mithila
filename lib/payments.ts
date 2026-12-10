@@ -29,12 +29,11 @@ export interface Plan {
   url: string;
 }
 
-/* Razorpay Payment Page links (public, safe to commit). Swap these for the
- * Live Mode links before going live. */
+/* Razorpay Payment Page links, Live Mode (public, safe to commit). */
 const LINKS: Record<PlanKey, string> = {
-  "online-individual": "https://rzp.io/rzp/ztLVh0t8", // ₹3,250, 45 min
-  "online-couple": "https://rzp.io/rzp/ZxRrTJv", // ₹4,250, 75 min
-  reserve: "https://rzp.io/rzp/otyCYleQ", // ₹500 in-clinic slot
+  "online-individual": "https://rzp.io/rzp/tmh-online", // ₹3,250, 45 min
+  "online-couple": "https://rzp.io/rzp/tmh-couple", // ₹4,250, 75 min
+  reserve: "https://rzp.io/rzp/tmh-reserve", // ₹500 in-clinic slot
 };
 
 /* Optional override per environment. NEXT_PUBLIC_ values are inlined at
