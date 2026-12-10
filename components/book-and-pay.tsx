@@ -6,6 +6,7 @@ import { Icon } from "@/lib/icons";
 import { track } from "@/lib/analytics";
 import { site } from "@/lib/site-config";
 import {
+  FEES,
   PLANS,
   SLOTS,
   isLive,
@@ -14,9 +15,19 @@ import {
   type Plan,
 } from "@/lib/payments";
 
-const MODES: { key: Mode; label: string; icon: "VIDEO" | "DOOR" }[] = [
-  { key: "online", label: "Online", icon: "VIDEO" },
-  { key: "in-clinic", label: "In clinic, Borivali West", icon: "DOOR" },
+const MODES: {
+  key: Mode;
+  label: string;
+  hint: string;
+  icon: "VIDEO" | "DOOR";
+}[] = [
+  { key: "online", label: "Online", hint: "pay in full", icon: "VIDEO" },
+  {
+    key: "in-clinic",
+    label: "In clinic, Borivali West",
+    hint: `reserve for ${rupees(FEES.reserve)}`,
+    icon: "DOOR",
+  },
 ];
 
 const DEV = process.env.NODE_ENV !== "production";
@@ -45,6 +56,15 @@ function PlanCard({ plan }: { plan: Plan }) {
         {rupees(plan.fee)}
         <small> per session</small>
       </p>
+      <p className="pay-now">
+        Pay today <b>{rupees(plan.pay)}</b>
+        {plan.pay < plan.fee ? (
+          <small>
+            {" "}
+            to reserve, balance {rupees(plan.fee - plan.pay)} at the clinic
+          </small>
+        ) : null}
+      </p>
       <p className="muted pay-note">{plan.note}</p>
       <a
         className="btn pay-btn"
@@ -65,7 +85,13 @@ function PlanCard({ plan }: { plan: Plan }) {
         <span className="i">
           <Icon name={live ? "LOCK" : "WA"} />
         </span>
-        <span className="t">{live ? plan.cta : "Book on WhatsApp"}</span>
+        <span className="t">
+          {live
+            ? plan.cta
+            : plan.pay < plan.fee
+              ? "Reserve on WhatsApp"
+              : "Book on WhatsApp"}
+        </span>
       </a>
       {DEV && !live ? (
         <p style={{ marginTop: 10 }}>
@@ -100,15 +126,12 @@ export function BookAndPay() {
             onClick={() => setMode(m.key)}
           >
             <Icon name={m.icon} /> {m.label}
+            <small className="pay-hint">{m.hint}</small>
           </button>
         ))}
       </div>
 
-      <div
-        id="pay-panel"
-        role="tabpanel"
-        aria-labelledby={`pay-tab-${mode}`}
-      >
+      <div id="pay-panel" role="tabpanel" aria-labelledby={`pay-tab-${mode}`}>
         <p className="pay-slot">
           <Icon name="CAL" />
           <span>
@@ -147,11 +170,7 @@ export function BookAndPay() {
           <Icon name="WA" />
           <span>
             Have a question first?{" "}
-            <a
-              href={waLink(mode)}
-              target="_blank"
-              rel="noopener"
-            >
+            <a href={waLink(mode)} target="_blank" rel="noopener">
               WhatsApp us on {site.phoneDisplay}
             </a>
             , or send a request with the form below and we will call you.
