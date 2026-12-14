@@ -255,6 +255,12 @@ const PG_DATES: Record<string, string> = {
   "healthy-boundaries-in-relationships": "2026-11-22",
   "rebuild-trust-after-conflict-betrayal": "2026-11-23",
   "couples-therapy-vs-individual-therapy": "2026-11-24",
+  "trauma-ptsd-triggers-avoidance-recovery": "2026-12-01",
+  "trauma-triggers-strong-emotions": "2026-12-02",
+  "ptsd-symptoms-in-adults": "2026-12-03",
+  "childhood-bullying-mental-health-effects": "2026-12-04",
+  "emotional-abuse-effects-self-esteem-relationships": "2026-12-05",
+  "trauma-therapy-first-sessions": "2026-12-06",
 };
 
 /* Cross-links between the older library guides and the complete guides
