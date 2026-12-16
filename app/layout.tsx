@@ -10,6 +10,7 @@ import { AnimGate } from "@/components/anim-gate";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { MobileActionBar } from "@/components/mobile-action-bar";
+import { DesktopQuickActions } from "@/components/desktop-quick-actions";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Analytics } from "@/components/analytics";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
           <SiteFooter />
           <MobileActionBar />
+          <DesktopQuickActions />
           <Analytics />
           <SpeedInsights />
         </div>
