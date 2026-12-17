@@ -292,5 +292,83 @@
     ],
     "alt": "Psychological assessment materials on a desk",
     "focus": "50% 50%"
+  },
+  "health-library/low-self-esteem-body-image-loneliness": {
+    "widths": [
+      640,
+      960,
+      1024
+    ],
+    "intrinsic": [
+      1024,
+      576
+    ],
+    "alt": "A woman talking with a psychologist in a calm, sunlit room",
+    "focus": "35% 45%"
+  },
+  "health-library/low-self-esteem-signs-causes-therapy": {
+    "widths": [
+      640,
+      960,
+      1024
+    ],
+    "intrinsic": [
+      1024,
+      576
+    ],
+    "alt": "A young man sitting thoughtfully during a counselling session",
+    "focus": "45% 50%"
+  },
+  "health-library/why-do-i-compare-myself-to-everyone": {
+    "widths": [
+      640,
+      960,
+      1024
+    ],
+    "intrinsic": [
+      1024,
+      576
+    ],
+    "alt": "A young man looking at his phone while people gather in the background",
+    "focus": "28% 50%"
+  },
+  "health-library/body-image-issues-daily-life": {
+    "widths": [
+      640,
+      960,
+      1024
+    ],
+    "intrinsic": [
+      1024,
+      576
+    ],
+    "alt": "A woman looking thoughtfully at her reflection in a mirror",
+    "focus": "32% 42%"
+  },
+  "health-library/loneliness-even-with-friends": {
+    "widths": [
+      640,
+      960,
+      1024
+    ],
+    "intrinsic": [
+      1024,
+      576
+    ],
+    "alt": "A woman sitting quietly in a cafe while friends talk nearby",
+    "focus": "58% 45%"
+  },
+  "health-library/people-pleasing-guilt-saying-no-self-esteem": {
+    "widths": [
+      640,
+      960,
+      1024
+    ],
+    "intrinsic": [
+      1024,
+      576
+    ],
+    "alt": "A man sitting thoughtfully with his hand near his face",
+    "focus": "32% 50%"
   }
 }

@@ -133,8 +133,8 @@ export default function HealthLibraryPage() {
               </h2>
             </div>
             <p className="lead">
-              Seven topics, from your first session to online therapy from
-              abroad. Tap a topic to see its guides.
+              {TOPICS.length} topics, from your first session to online therapy
+              from abroad. Tap a topic to see its guides.
             </p>
           </div>
           <TopicBento topics={topics} firstGuides={firstTopicGuides} />

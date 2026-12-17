@@ -113,5 +113,35 @@
     "src": "resources/images/scenes/svc-assessment.jpg",
     "alt": "Psychological assessment materials on a desk",
     "focus": "50% 50%"
+  },
+  "health-library/low-self-esteem-body-image-loneliness": {
+    "src": "resources/images/health-library/low-self-esteem-body-image-loneliness.jpg",
+    "alt": "A woman talking with a psychologist in a calm, sunlit room",
+    "focus": "35% 45%"
+  },
+  "health-library/low-self-esteem-signs-causes-therapy": {
+    "src": "resources/images/health-library/low-self-esteem-signs-causes-therapy.jpg",
+    "alt": "A young man sitting thoughtfully during a counselling session",
+    "focus": "45% 50%"
+  },
+  "health-library/why-do-i-compare-myself-to-everyone": {
+    "src": "resources/images/health-library/why-do-i-compare-myself-to-everyone.jpg",
+    "alt": "A young man looking at his phone while people gather in the background",
+    "focus": "28% 50%"
+  },
+  "health-library/body-image-issues-daily-life": {
+    "src": "resources/images/health-library/body-image-issues-daily-life.jpg",
+    "alt": "A woman looking thoughtfully at her reflection in a mirror",
+    "focus": "32% 42%"
+  },
+  "health-library/loneliness-even-with-friends": {
+    "src": "resources/images/health-library/loneliness-even-with-friends.jpg",
+    "alt": "A woman sitting quietly in a cafe while friends talk nearby",
+    "focus": "58% 45%"
+  },
+  "health-library/people-pleasing-guilt-saying-no-self-esteem": {
+    "src": "resources/images/health-library/people-pleasing-guilt-saying-no-self-esteem.jpg",
+    "alt": "A man sitting thoughtfully with his hand near his face",
+    "focus": "32% 50%"
   }
 }
