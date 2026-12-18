@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Icon, IconTile, type IconName } from "@/lib/icons";
 import { BookButton } from "@/components/book-button";
 import { HelpCallout } from "@/components/help-callout";
+import { EndBand } from "@/components/health-library";
 import { TMHImage } from "@/components/tmh-image";
 import { Reveal } from "@/components/reveal";
 import { TreatmentPage } from "@/components/treatment-page";
@@ -404,6 +405,18 @@ export function PageTemplate({ page }: { page: PageContent }) {
       <section className="sec g" style={{ paddingTop: 0 }}>
         <div className="wrap">{inner}</div>
       </section>
+      {page.url === "/about/" ? (
+        <EndBand
+          quote={
+            <>
+              When you are ready, we are <em>here</em>.
+            </>
+          }
+          line="Call 112 or Tele-MANAS 14416 (free, 24 hours)."
+          image="clinic/clinic-nook"
+          alt="A calm corner of the therapy room"
+        />
+      ) : null}
     </main>
   );
 }

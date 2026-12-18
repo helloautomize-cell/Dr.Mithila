@@ -7238,3 +7238,27 @@ form .btn[disabled] {
 .dqa{--dqa-book:var(--grad)}
 
 @media print{.dqa{display:none!important}}
+
+/* ── Premium CTA kit (Dec 2026): split pill + arrow launch (mask arrow, no markup change), glow lift, sheen ── */
+@keyframes cta-launch-mask {
+  0% { -webkit-mask-position: 0 0; mask-position: 0 0; }
+  42% { -webkit-mask-position: 18px -18px; mask-position: 18px -18px; }
+  43% { -webkit-mask-position: -18px 18px; mask-position: -18px 18px; }
+  100% { -webkit-mask-position: 0 0; mask-position: 0 0; }
+}
+body .btn .t::after {
+  content: ""; flex: none; width: 16px; height: 16px; margin-left: 10px; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") 0 0 / 16px 16px no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") 0 0 / 16px 16px no-repeat;
+}
+body .btn:hover .t::after { animation: cta-launch-mask .6s cubic-bezier(.65,0,.35,1); }
+body .btn { position: relative; isolation: isolate; }
+body .btn:hover { box-shadow: 0 22px 44px -18px rgba(58,36,24,.55), 0 0 0 5px rgba(140,98,64,.12); }
+body .btn:active { transform: scale(.97); }
+body .btn::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.22) 50%, transparent 65%); transform: translateX(-120%); transition: transform .8s ease; }
+body .btn:hover::after { transform: translateX(120%); }
+body .ghost:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) {
+  body .btn:hover .t::after { animation: none; }
+  body .btn::after { display: none; }
+}

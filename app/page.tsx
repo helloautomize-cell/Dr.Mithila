@@ -19,6 +19,7 @@ import { Confirm } from "@/components/confirm";
 import { Icon, IconTile, type IconName } from "@/lib/icons";
 import { getImage } from "@/lib/images";
 import { site } from "@/lib/site-config";
+import { waHref } from "@/lib/whatsapp";
 
 const OrbitExplorer = dynamic(() =>
   import("@/components/orbit-explorer").then((m) => m.OrbitExplorer),
@@ -651,7 +652,7 @@ export default function Home() {
           </div>
           <div className="cta" style={{ marginTop: 44 }}>
             <BookButton href="/contact/#pay" />
-            <GhostButton href="#whatsapp" icon="WA">
+            <GhostButton href={waHref()} icon="WA" external>
               WhatsApp
             </GhostButton>
           </div>

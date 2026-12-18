@@ -9,9 +9,12 @@ export function Breadcrumbs() {
   const pathname = usePathname();
   if (pathname === "/") return null;
   const segs = pathname.split("/").filter(Boolean);
+  // Intermediate segments with no page of their own (e.g. /health-library/topic/)
+  // link to their parent instead of a 404.
+  const NO_PAGE: Record<string, string> = { "/health-library/topic/": "/health-library/" };
   const trail = segs.map((_, i) => {
-    const path = "/" + segs.slice(0, i + 1).join("/") + "/";
-    return { path, label: labelForPath(path) };
+    const raw = "/" + segs.slice(0, i + 1).join("/") + "/";
+    return { path: NO_PAGE[raw] ?? raw, key: raw, label: labelForPath(raw) };
   });
   const jsonLd = {
     "@context": "https://schema.org",
@@ -37,7 +40,7 @@ export function Breadcrumbs() {
         <p className="crumb">
           <Link href="/">Home</Link>
           {trail.map((t, i) => (
-            <span key={t.path}>
+            <span key={t.key}>
               {" "}
               /{" "}
               {i === trail.length - 1 ? (

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Icon, type IconName } from "@/lib/icons";
 import { GuideToolbar } from "@/components/library-browser";
+import { EndBand } from "@/components/health-library";
 import { schemaScript } from "@/components/page-templates";
 import {
   TOPICS,
@@ -133,6 +134,16 @@ export default async function TopicPage({
           </Suspense>
         </div>
       </section>
+      <EndBand
+        quote={
+          <>
+            Reading helps. A <em>conversation</em> helps more.
+          </>
+        }
+        line="Call 112 or Tele-MANAS 14416 (free, 24 hours)."
+        image="clinic/clinic-nook"
+        alt="A calm corner of the therapy room"
+      />
       {schemaScript(graph)}
     </>
   );
