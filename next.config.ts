@@ -34,13 +34,18 @@ const nextConfig: NextConfig = {
       // patient guides now live in the health library
       { source: '/patient-guides', destination: '/health-library/#complete-guides', permanent: true },
       { source: '/patient-guides/panic-attack-vs-anxiety-attack', destination: '/health-library/panic-vs-anxiety-attack-symptoms/', permanent: true },
+      { source: '/patient-guides/first-therapy-session', destination: '/health-library/what-happens-first-therapy-session/', permanent: true },
+      { source: '/patient-guides/online-vs-offline-therapy', destination: '/health-library/online-therapy-vs-in-person-therapy/', permanent: true },
       { source: '/patient-guides/:slug((?!images$)[a-z0-9-]+)', destination: '/health-library/:slug/', permanent: true },
+      // older guides replaced by fuller versions
+      { source: '/health-library/first-therapy-session', destination: '/health-library/what-happens-first-therapy-session/', permanent: true },
+      { source: '/health-library/online-vs-offline-therapy', destination: '/health-library/online-therapy-vs-in-person-therapy/', permanent: true },
       // old blog ?p=N posts -> health library guides (must precede catch-alls)
       ...([
         ['1', 'when-someone-you-love-is-depressed'],
         ['16', 'when-someone-you-love-is-depressed'],
-        ['56', 'first-therapy-session'],
-        ['60', 'online-vs-offline-therapy'],
+        ['56', 'what-happens-first-therapy-session'],
+        ['60', 'online-therapy-vs-in-person-therapy'],
         ['71', 'panic-attacks'],
         ['89', 'planning-for-therapy-costs'],
         ['90', 'cbt-and-rebt-explained'],

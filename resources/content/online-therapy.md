@@ -20,7 +20,7 @@ reviewer: dr-mithila-desai
 lastReviewed: "October 2026"
 about: { type: MedicalTherapy, name: "Online psychotherapy" }
 related: [/online-therapy/indians-abroad/, /individual-therapy/, /anxiety/, /couples-counselling/]
-posts: [how-online-therapy-works, online-vs-offline-therapy]
+posts: [how-online-therapy-works, online-therapy-vs-in-person-therapy]
 ```
 
 ### Intro (answer-first)

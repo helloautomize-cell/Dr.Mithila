@@ -18,7 +18,8 @@ faqs: [{"q": "How long is the first therapy session?", "a": "Session length vari
 sources: [{"title": "The Mental Healthcare Act, 2017, section 23 (right to confidentiality)", "publisher": "Government of India", "year": "2017", "url": "https://main.mohfw.gov.in/sites/default/files/Mental%20Healthcare%20Act%2C%202017_0.pdf"}, {"title": "Dazzi T, Gribble R, Wessely S, Fear NT. Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence?", "publisher": "Psychological Medicine", "year": "2014"}, {"title": "Plan your visit", "publisher": "The Mental Health", "year": "", "url": "https://www.thementalhealth.in/plan-your-visit/"}]
 relatedGuides: ["find-right-mental-health-professional", "how-to-choose-clinical-psychologist-mumbai", "online-therapy-vs-in-person-therapy"]
 relatedServices: ["/individual-therapy/", "/plan-your-visit/", "/online-therapy/"]
-featured: false
+featured: true
+startHere: 2
 crisis: true
 status: "published"
 kind: "support"

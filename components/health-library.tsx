@@ -46,8 +46,17 @@ export function LibraryHero({
             <Link className="lfeat" href={`${LIB_BASE}${featured.slug}/`}>
               {featured.cover.kind === "photo" ? (
                 <TMHImage
-                  name={featured.cover.src as ImageName}
-                  alt={featured.cover.alt}
+                  /* guide banners carry their own title, so the hero keeps a plain photo */
+                  name={
+                    featured.cover.src.startsWith("/")
+                      ? "dr-mithila-desai/dr-door"
+                      : (featured.cover.src as ImageName)
+                  }
+                  alt={
+                    featured.cover.src.startsWith("/")
+                      ? "Dr. Mithila Desai at the door of her therapy room"
+                      : featured.cover.alt
+                  }
                   sizes="(min-width: 960px) 560px, 100vw"
                   objectPosition="50% 25%"
                   priority

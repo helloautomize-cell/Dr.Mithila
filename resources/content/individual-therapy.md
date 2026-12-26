@@ -20,7 +20,7 @@ reviewer: dr-mithila-desai
 lastReviewed: "October 2026"
 about: { type: MedicalTherapy, name: "Psychotherapy" }
 related: [/anxiety/, /depression/, /stress-and-burnout/, /online-therapy/]
-posts: [first-therapy-session, signs-you-need-a-psychologist]
+posts: [what-happens-first-therapy-session, signs-you-need-a-psychologist]
 ```
 
 ### Intro (answer-first)

@@ -286,7 +286,7 @@ Waiting until things reach a crisis point is unnecessary. Earlier support genera
 
 It is entirely appropriate to ask a prospective therapist about their qualifications and whether they are registered with the Rehabilitation Council of India (RCI). Other useful questions include how much experience they have with trauma, which therapeutic approaches they use and why, how they manage pacing, what support is available if you feel overwhelmed after a session, and how they coordinate with a psychiatrist if medication becomes relevant. Clear, comfortable answers to these questions are a good sign.
 
-Practical questions about fees, session length and online or in-person formats are just as reasonable. Our guides on [planning for the cost of therapy](/health-library/planning-for-therapy-costs/) and [online or in-person therapy](/health-library/online-vs-offline-therapy/) can help you prepare, alongside what to expect in your [first therapy session](/health-library/first-therapy-session/).
+Practical questions about fees, session length and online or in-person formats are just as reasonable. Our guides on [planning for the cost of therapy](/health-library/planning-for-therapy-costs/) and [online or in-person therapy](/health-library/online-therapy-vs-in-person-therapy/) can help you prepare, alongside what to expect in your [first therapy session](/health-library/what-happens-first-therapy-session/).
 
 ## Key Takeaways
 

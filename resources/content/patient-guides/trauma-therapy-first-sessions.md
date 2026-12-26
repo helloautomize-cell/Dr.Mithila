@@ -46,7 +46,7 @@ The first session is mostly a conversation. Your therapist will usually explore:
 - Your goals for therapy
 - How therapy works, including confidentiality and its limits, fees, session length and cancellations
 
-You may be asked to complete a short questionnaire. You do not have to share the full story of the trauma in this session. You can say, "I am not ready to talk about that yet", and a good therapist will respect it. Our guides on [what to expect from your first therapy session](/health-library/first-therapy-session/) and [planning for the cost of therapy](/health-library/planning-for-therapy-costs/) help you prepare practical questions.
+You may be asked to complete a short questionnaire. You do not have to share the full story of the trauma in this session. You can say, "I am not ready to talk about that yet", and a good therapist will respect it. Our guides on [what to expect from your first therapy session](/health-library/what-happens-first-therapy-session/) and [planning for the cost of therapy](/health-library/planning-for-therapy-costs/) help you prepare practical questions.
 
 ## What Happens in Sessions Two and Three?
 
@@ -97,7 +97,7 @@ It varies. Some people notice improvement within a few months, while others need
 
 ## Is Online Trauma Therapy an Option?
 
-For many people, yes. NICE guidance notes evidence that some remote formats, including video consultations, can work as well as face-to-face care. What matters most is having a private, safe space during sessions, and being comfortable with the format. If your home is not private or safe, in-person sessions may suit you better. Our guide on [online or in-person therapy](/health-library/online-vs-offline-therapy/) can help you decide.
+For many people, yes. NICE guidance notes evidence that some remote formats, including video consultations, can work as well as face-to-face care. What matters most is having a private, safe space during sessions, and being comfortable with the format. If your home is not private or safe, in-person sessions may suit you better. Our guide on [online or in-person therapy](/health-library/online-therapy-vs-in-person-therapy/) can help you decide.
 
 ## What If It Feels Like Too Much?
 
