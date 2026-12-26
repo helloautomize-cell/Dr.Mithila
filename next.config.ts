@@ -27,6 +27,7 @@ const nextConfig: NextConfig = {
       { source: '/faq.html', destination: '/faqs/', permanent: true },
       { source: '/make-appointment.html', destination: '/contact/', permanent: true },
       { source: '/contact.html', destination: '/contact/', permanent: true },
+      { source: '/contact-us.php', destination: '/contact/', permanent: true },
       { source: '/book', destination: '/contact/#pay', permanent: false },
       { source: '/pay', destination: '/contact/#pay', permanent: false },
       { source: '/privacy-policy.html', destination: '/privacy-policy/', permanent: true },
