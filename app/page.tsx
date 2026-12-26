@@ -20,6 +20,13 @@ import { Icon, IconTile, type IconName } from "@/lib/icons";
 import { getImage } from "@/lib/images";
 import { site } from "@/lib/site-config";
 import { waHref } from "@/lib/whatsapp";
+import type { Metadata } from "next";
+import { homeGraph } from "@/lib/schema";
+import { schemaScript } from "@/components/page-templates";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://www.thementalhealth.in/" },
+};
 
 const OrbitExplorer = dynamic(() =>
   import("@/components/orbit-explorer").then((m) => m.OrbitExplorer),
@@ -159,6 +166,7 @@ export const instant = false;
 export default function Home() {
   return (
     <main>
+      {schemaScript(homeGraph())}
       {/* hero */}
       <link
         rel="preload"

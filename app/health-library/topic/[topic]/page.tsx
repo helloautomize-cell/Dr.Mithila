@@ -34,6 +34,9 @@ export async function generateMetadata({
     return {
       title: `${t.label} guides | The Mental Health`,
       description: `${t.line} Plain-language guides written or reviewed by clinical psychologist Dr. Mithila Desai.`,
+      alternates: {
+        canonical: `https://www.thementalhealth.in/health-library/topic/${slug}/`,
+      },
     };
   } catch {
     return {};

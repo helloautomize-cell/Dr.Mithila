@@ -28,6 +28,7 @@ export async function generateMetadata({
   return {
     title: `${g.title} | The Mental Health`,
     description: g.description,
+    alternates: { canonical: `https://www.thementalhealth.in/health-library/${slug}/` },
     robots:
       g.status === "published"
         ? undefined

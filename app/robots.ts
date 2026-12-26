@@ -44,8 +44,8 @@ export default function robots(): MetadataRoute.Robots {
   if (!indexable) return { rules: { userAgent: "*", disallow: "/" } };
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: ["/api/"] },
-      { userAgent: BOTS, allow: "/", disallow: ["/api/"] },
+      { userAgent: "*", allow: "/", disallow: ["/api/", "/*?_rsc="] },
+      { userAgent: BOTS, allow: "/", disallow: ["/api/", "/*?_rsc="] },
     ],
     sitemap: `${BASE}/sitemap.xml`,
   };

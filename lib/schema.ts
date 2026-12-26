@@ -114,3 +114,32 @@ export function pageGraph(page: PageContent, breadcrumbs?: unknown) {
     graph.push({ "@type": "FAQPage", "@id": `${url}#faq`, isPartOf: { "@id": `${url}#page` } });
   return { "@context": "https://schema.org", "@graph": graph };
 }
+
+/* Homepage graph: the site, the practice and the doctor. */
+export function homeGraph() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${BASE}/#website`,
+        url: BASE,
+        name: site.name,
+        inLanguage: "en-IN",
+        publisher: { "@id": `${BASE}/#practice` },
+      },
+      practice(),
+      doctor(),
+      {
+        "@type": "MedicalWebPage",
+        "@id": `${BASE}/#page`,
+        url: `${BASE}/`,
+        name: "The Mental Health · Dr. Mithila Desai, Clinical Psychologist",
+        inLanguage: "en-IN",
+        isPartOf: { "@id": `${BASE}/#website` },
+        about: { "@id": `${BASE}/#practice` },
+        reviewedBy: { "@id": `${BASE}/#dr-mithila-desai` },
+      },
+    ],
+  };
+}

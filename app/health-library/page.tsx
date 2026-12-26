@@ -39,6 +39,7 @@ export function generateMetadata({
     title: "Health library | The Mental Health",
     description:
       "Plain-language guides on mental health, therapy and wellbeing, written or reviewed by clinical psychologist Dr. Mithila Desai.",
+    alternates: { canonical: `${BASE}/health-library/` },
     robots: sp.q ? { index: false, follow: false } : undefined,
   }));
 }
