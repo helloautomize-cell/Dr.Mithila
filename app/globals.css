@@ -6844,6 +6844,15 @@ footer .fh{display:block;margin-bottom:14px;font-weight:600}
 .abody p{margin:0 0 18px;color:var(--ink)}
 .abody p.mu{color:var(--ink-2)}
 .abody a.in{color:var(--walnut);border-bottom:1px solid rgba(114,62,34,.35);font-weight:500}
+.abody>div:not([class])>ul,.abody>div:not([class])>ol{margin:0 0 22px;padding-left:24px}
+.abody>div:not([class])>ul{list-style:disc}
+.abody>div:not([class])>ol{list-style:decimal}
+.abody>div:not([class])>ul>li,.abody>div:not([class])>ol>li{margin:0 0 8px;padding-left:4px}
+.abody>div:not([class])>ul>li::marker,.abody>div:not([class])>ol>li::marker{color:var(--walnut)}
+.abody>div:not([class])>table{width:100%;margin:6px 0 26px;border-collapse:collapse;font-size:16px;line-height:1.5}
+.abody>div:not([class])>table th,.abody>div:not([class])>table td{padding:12px 14px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.abody>div:not([class])>table th{font-weight:600}
+@media(max-width:620px){.abody{min-width:0}.abody>div:not([class])>table{display:block;overflow-x:auto;font-size:15px}.abody>div:not([class])>table th,.abody>div:not([class])>table td{min-width:120px;padding:10px 12px}}
 .afeel{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 10px}
 .afeel>div{padding:22px;border-radius:22px;background:#fff;border:1px solid var(--line)}
 .afeel h3{display:flex;gap:12px;align-items:center;font-size:19px;font-weight:500;margin-bottom:12px}
