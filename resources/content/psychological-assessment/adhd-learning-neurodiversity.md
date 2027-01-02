@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "ADHD and Learning Assessment in Mumbai | The Mental Health"
-description: "ADHD, specific learning disorder and neurodiversity assessment for children and adults with clinical psychologist Dr. Mithila Desai, Andheri West."
+description: "ADHD, specific learning disorder and neurodiversity assessment for children and adults with clinical psychologist Dr. Mithila Desai, Borivali."
 url: /psychological-assessment/adhd-learning-neurodiversity/
 h1: "ADHD, learning and neurodiversity *assessment*"
 badge: neurodiversity
@@ -26,7 +26,7 @@ posts: [child-therapy-borivali]
 
 ### Intro (answer-first)
 
-Neurodiversity means that brains work in different ways. Conditions such as ADHD (attention deficit hyperactivity disorder) and specific learning disorders (often called dyslexia, dysgraphia and dyscalculia) affect attention, learning and organisation, but not a person's worth or intelligence. At The Mental Health in Andheri West, I offer assessments and support for children, teenagers and adults, with a focus on strengths as well as challenges.
+Neurodiversity means that brains work in different ways. Conditions such as ADHD (attention deficit hyperactivity disorder) and specific learning disorders (often called dyslexia, dysgraphia and dyscalculia) affect attention, learning and organisation, but not a person's worth or intelligence. At The Mental Health in Borivali West, I offer assessments and support for children, teenagers and adults, with a focus on strengths as well as challenges.
 
 ### At a glance
 

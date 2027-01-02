@@ -97,7 +97,7 @@ If you are in crisis or having thoughts of harming yourself, please do not wait 
 
 Finding the right psychologist is an investment in your wellbeing. Taking time to ask questions helps you start therapy with confidence. For an overview of starting therapy, see our guide [How to Find the Right Mental Health Professional in Mumbai](/health-library/find-right-mental-health-professional/).
 
-For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers assessment and therapy in English and Hindi, in person at Lokhandwala Complex, Andheri West, and online.
+For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers assessment and therapy in English and Hindi, in person at Gulmohar Road, Borivali West, and online.
 
 <Crisis />
 

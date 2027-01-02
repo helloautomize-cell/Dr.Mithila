@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "Online Therapy with a Clinical Psychologist | The Mental Health"
-description: "Video therapy sessions with clinical psychologist Dr. Mithila Desai, Andheri West, for clients anywhere in India. How it works and what you need."
+description: "Video therapy sessions with clinical psychologist Dr. Mithila Desai, Borivali West, for clients anywhere in India. How it works and what you need."
 url: /online-therapy/
 h1: "Online therapy by *video*"
 badge: online
@@ -25,7 +25,7 @@ posts: [how-online-therapy-works, online-therapy-vs-in-person-therapy]
 
 ### Intro (answer-first)
 
-Online therapy is a scheduled talking session with a psychologist by video, from a private place of your choice. At The Mental Health, I offer online sessions to adults, teenagers, couples and families across India and abroad, using the same approach as sessions in her Andheri West room.
+Online therapy is a scheduled talking session with a psychologist by video, from a private place of your choice. At The Mental Health, I offer online sessions to adults, teenagers, couples and families across India and abroad, using the same approach as sessions in her Borivali West room.
 
 ### At a glance
 
@@ -37,7 +37,7 @@ Online therapy is a scheduled talking session with a psychologist by video, from
 
 ### Who online therapy suits
 
-- People who live outside Andheri West or Mumbai
+- People who live outside Borivali or Mumbai
 - Busy working people who cannot travel during the day
 - Parents with small children at home
 - People with health conditions or disabilities that make travel hard

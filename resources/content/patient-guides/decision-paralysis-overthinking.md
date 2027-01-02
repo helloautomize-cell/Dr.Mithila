@@ -98,7 +98,7 @@ Therapy, including cognitive behavioural therapy, can help.
 
 ## Final Thoughts
 
-Few decisions are as final as the mind makes them seem. For support, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai.
+Few decisions are as final as the mind makes them seem. For support, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai.
 
 ## Read the full guide
 

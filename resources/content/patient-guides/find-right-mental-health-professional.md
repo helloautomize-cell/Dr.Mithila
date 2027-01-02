@@ -29,7 +29,7 @@ order: 90
 
 Most people who finally decide to get help hit the same wall within minutes. Psychologist, psychiatrist, counsellor, therapist, psychotherapist. Which one is meant for you? The titles sound interchangeable, but the training behind them is not, and neither is the kind of help each person can give.
 
-To help you find the right mental health professional, here is who does what, how to pick a starting point, what to check before you book, and what usually happens in the first session. The same advice applies whether you are in Andheri West, elsewhere in Mumbai, or logging in from another country. If you are reading on behalf of a parent, partner, friend or child, it holds for them too.
+To help you find the right mental health professional, here is who does what, how to pick a starting point, what to check before you book, and what usually happens in the first session. The same advice applies whether you are in Borivali, elsewhere in Mumbai, or logging in from another country. If you are reading on behalf of a parent, partner, friend or child, it holds for them too.
 
 You do not have to get this choice exactly right. A good professional will tell you if someone else would suit you better, and you can switch later.
 
@@ -236,11 +236,11 @@ If you fear for their safety, ask directly and calmly whether they are thinking 
 
 For children and teenagers, a parent or caregiver usually books the appointment. Child psychologists often meet the parents and the child, sometimes separately, and may liaise with the school. A child's emotional difficulties do not point to poor parenting, and early support often makes home life easier for everyone.
 
-## Where Does The Mental Health in Andheri West Fit In?
+## Where Does The Mental Health in Borivali Fit In?
 
-The Mental Health is a psychology and counselling practice in Lokhandwala, Andheri West, founded by Dr. Mithila Desai, a clinical psychologist who has practised since 1989. Dr. Desai is trained in CBT and REBT, and mindfulness is central to her work. Its team includes a consultant psychiatrist, Dr. Sujay Prabhugaonkar (MBBS, DPM), so a psychiatric opinion can be arranged when it is clinically appropriate.
+The Mental Health is a psychology and counselling practice on Gulmohar Road, Borivali West, founded by Dr. Mithila Desai, a clinical psychologist who has practised since 1989. Dr. Desai is trained in CBT and REBT, and mindfulness is central to her work. Its team includes a consultant psychiatrist, Dr. Sujay Prabhugaonkar (MBBS, DPM), so a psychiatric opinion can be arranged when it is clinically appropriate.
 
-Sessions are held in person in Andheri West, in English and Hindi, and online, including for people outside India. Residents of nearby areas such as Versova, Jogeshwari and Juhu can also visit. The questions on this page apply to any professional you consider, including this one.
+Sessions are held in person in Borivali West, in English and Hindi, and online, including for people outside India. Residents of nearby areas such as Kandivali, Dahisar and Malad can also visit. The questions on this page apply to any professional you consider, including this one.
 
 ## When to Seek Help
 
@@ -285,7 +285,7 @@ A private practice is not an emergency service. If you are in crisis, do not wai
 
 Choosing a professional can feel like one more task when you are already tired or worried. The first step does not have to be perfect. Talking to a qualified person, asking your questions and seeing how it feels is enough, and you can adjust as you go.
 
-If you are in Andheri West or elsewhere in Mumbai and would like to speak with a clinical psychologist, you can book an in-person session with Dr. Mithila Desai at The Mental Health in Lokhandwala, Andheri West, or an online session from elsewhere in India or abroad. If you would rather understand your options first, a short conversation with any qualified professional can help you work out what kind of support suits you.
+If you are in Borivali or elsewhere in Mumbai and would like to speak with a clinical psychologist, you can book an in-person session with Dr. Mithila Desai at The Mental Health on Gulmohar Road, Borivali West, or an online session from elsewhere in India or abroad. If you would rather understand your options first, a short conversation with any qualified professional can help you work out what kind of support suits you.
 
 <Crisis />
 

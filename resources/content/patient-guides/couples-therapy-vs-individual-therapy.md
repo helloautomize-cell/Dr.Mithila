@@ -102,7 +102,7 @@ In cases of abuse or control, individual support and safety planning should come
 
 ## Final Thoughts
 
-There is no single right path. For guidance on the best format, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai.
+There is no single right path. For guidance on the best format, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai.
 
 ## Read the full guide
 

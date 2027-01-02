@@ -120,7 +120,7 @@ New, persistent or worsening physical symptoms should be assessed by a doctor. I
 
 ## Final Thoughts
 
-Health anxiety is real and exhausting, but it is treatable. Learning to tolerate uncertainty can free you from constant checking. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, helps people manage health anxiety.
+Health anxiety is real and exhausting, but it is treatable. Learning to tolerate uncertainty can free you from constant checking. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, helps people manage health anxiety.
 
 ## Read the full guide
 

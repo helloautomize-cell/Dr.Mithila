@@ -105,7 +105,7 @@ Cognitive behavioural therapy is highly effective for panic and anxiety. It help
 
 ## Final Thoughts
 
-Whether you experience panic attacks or anxiety attacks, you do not have to manage them alone. Effective treatment can reduce their frequency and impact. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, treats panic and anxiety.
+Whether you experience panic attacks or anxiety attacks, you do not have to manage them alone. Effective treatment can reduce their frequency and impact. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, treats panic and anxiety.
 
 ## Read the full guide
 

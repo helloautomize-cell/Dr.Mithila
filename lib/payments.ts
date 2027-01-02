@@ -64,8 +64,8 @@ export const SLOTS: Record<Mode, { days: string; time: string; confirm?: string 
     time: "10:30 AM to 1:30 PM IST",
   },
   "in-clinic": {
-    days: "Monday, Wednesday and Friday",
-    time: "10:00 AM to 2:00 PM",
+    days: "Tuesday, Thursday, Friday and Saturday",
+    time: "3:30 PM to 7:30 PM",
   },
 };
 

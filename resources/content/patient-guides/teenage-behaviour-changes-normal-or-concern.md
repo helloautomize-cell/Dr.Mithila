@@ -134,7 +134,7 @@ Consult a psychologist if changes last more than two weeks, affect daily functio
 
 The teenage years can be confusing for both teenagers and parents. Staying curious, connected and calm makes it easier to notice when your teenager needs extra support, and easier for them to accept it. For an overview of other concerns in children and teenagers, see our guide [Child and Adolescent Mental Health: ADHD, Anxiety, OCD and Behavioural Concerns (A Parent's Guide)](/health-library/child-adolescent-mental-health-parents-guide/).
 
-For families in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers [therapy for teenagers](/child-and-teen-therapy/) in person at Lokhandwala Complex, Andheri West, and online.
+For families in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers [therapy for teenagers](/child-and-teen-therapy/) in person at Gulmohar Road, Borivali West, and online.
 
 <Crisis />
 

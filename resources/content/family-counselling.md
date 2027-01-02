@@ -2,7 +2,7 @@
 title: "Family counselling and parenting support"
 description: "yaml
 title: 'Family Counselling and Parenting Support | The Mental Health'
-description: 'Family counselling and parenting support in Andheri West with clinic"
+description: 'Family counselling and parenting support in Borivali West with clinic"
 url: "/family-counselling/"
 template: "sidebar"
 icon: "FAMILY"
@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "Family Counselling and Parenting Support | The Mental Health"
-description: "Family counselling and parenting support in Andheri West with clinical psychologist Dr. Mithila Desai, for conflict, change and child behaviour."
+description: "Family counselling and parenting support in Borivali West with clinical psychologist Dr. Mithila Desai, for conflict, change and child behaviour."
 url: /family-counselling/
 h1: "Family counselling and parenting *support*"
 badge: family
@@ -24,14 +24,14 @@ related: [/child-and-teen-therapy/, /couples-counselling/, /grief-and-loss/]
 
 ### Intro (answer-first)
 
-Family counselling brings family members together to understand a shared difficulty and find better ways to live with each other. At The Mental Health in Andheri West, I offer family sessions and parenting support for families with children, teenagers or adult members, including joint families.
+Family counselling brings family members together to understand a shared difficulty and find better ways to live with each other. At The Mental Health in Borivali West, I offer family sessions and parenting support for families with children, teenagers or adult members, including joint families.
 
 ### At a glance
 
 - **Who comes:** parents, children, grandparents or adult siblings, in different combinations
 - **Common reasons:** conflict, change, a child's behaviour, illness or loss
 - **Parenting support:** sessions for parents alone are welcome
-- **Where:** Andheri West, or online for some sessions
+- **Where:** Borivali West, or online for some sessions
 
 ### When family counselling can help
 

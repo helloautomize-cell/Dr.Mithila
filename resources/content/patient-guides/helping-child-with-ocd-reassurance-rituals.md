@@ -107,7 +107,7 @@ Seek an assessment if rituals or fears take up a lot of time, are increasing, ca
 
 You are not to blame for your child's OCD, and your child can get better. Parents are one of the most powerful parts of recovery, because the changes you make at home help your child practise what they learn in therapy. For an overview of other childhood concerns, see our guide [Child and Adolescent Mental Health: ADHD, Anxiety, OCD and Behavioural Concerns (A Parent's Guide)](/health-library/child-adolescent-mental-health-parents-guide/).
 
-For families in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for children and teenagers with parents closely involved. Sessions are available in person at Lokhandwala Complex, Andheri West, and online.
+For families in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for children and teenagers with parents closely involved. Sessions are available in person at Gulmohar Road, Borivali West, and online.
 
 <Crisis />
 

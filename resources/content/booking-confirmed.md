@@ -13,7 +13,7 @@ related: []
 1. **We confirm your slot on WhatsApp.** The team messages you on the number you gave, the same day or the next working day, to confirm your day and time.
 2. **Your receipt arrives by email** from Razorpay. Please keep it for your records.
 3. **For online sessions,** we share your video link before the session. Find a quiet, private place and keep headphones handy.
-4. **For in-clinic sessions,** come to Vitatsu Dental & Multispeciality Clinic, B-107, Twin Towers, Lokhandwala Complex, Andheri West. The balance of your fee is paid at the clinic.
+4. **For in-clinic sessions,** come to room C-2, inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, Gulmohar Road, Shimpoli, Borivali West. The balance of your fee is paid at the clinic.
 
 If you do not hear from us within a working day, please call or WhatsApp **91677 66941**.
 

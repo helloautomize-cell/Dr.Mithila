@@ -130,7 +130,7 @@ Seek help if social fear causes significant distress, leads to avoidance, affect
 
 ## Final Thoughts
 
-Social anxiety can feel isolating, but it is very treatable. With the right support, people often find confidence they did not know they had. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, helps people overcome social anxiety.
+Social anxiety can feel isolating, but it is very treatable. With the right support, people often find confidence they did not know they had. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, helps people overcome social anxiety.
 
 ## Read the full guide
 

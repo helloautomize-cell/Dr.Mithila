@@ -294,7 +294,7 @@ Suicidal thoughts can feel fixed and permanent while they are happening. They of
 
 Depression distorts how a person sees themselves and their future, which is exactly why it can be so hard to ask for help. With an accurate assessment and the right treatment, most people find their energy, interest and confidence returning over time.
 
-If something in this article reflects what you or a family member are going through, speaking with a mental health professional is a sensible next step. If you are in Andheri West or elsewhere in Mumbai, you can book an in-person or online session with clinical psychologist Dr. Mithila Desai at The Mental Health. Online sessions are also available for people living outside India.
+If something in this article reflects what you or a family member are going through, speaking with a mental health professional is a sensible next step. If you are in Borivali or elsewhere in Mumbai, you can book an in-person or online session with clinical psychologist Dr. Mithila Desai at The Mental Health. Online sessions are also available for people living outside India.
 
 ## Guides in this series
 

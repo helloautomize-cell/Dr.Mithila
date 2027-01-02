@@ -24,7 +24,7 @@ posts: [online-counselling-for-nris]
 
 ### Intro (answer-first)
 
-Many Indians living abroad prefer a therapist who understands their language, family life and culture. Clinical psychologist Dr. Mithila Desai of The Mental Health, Andheri West, Mumbai, offers online video sessions to Indians and people of Indian origin living outside India, at times planned around their time zone.
+Many Indians living abroad prefer a therapist who understands their language, family life and culture. Clinical psychologist Dr. Mithila Desai of The Mental Health, Borivali West, Mumbai, offers online video sessions to Indians and people of Indian origin living outside India, at times planned around their time zone.
 
 ### At a glance
 

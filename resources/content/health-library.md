@@ -1,7 +1,7 @@
 ---
 title: "Health Library (index)"
 description: "yaml
-title: 'Health Library | The Mental Health, Andheri West'
+title: 'Health Library | The Mental Health, Borivali'
 description: 'Articles on anxiety, depression, OCD, relationships, children, work stress and online"
 url: "/health-library/"
 template: "default"
@@ -11,7 +11,7 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Health Library | The Mental Health, Andheri West"
+title: "Health Library | The Mental Health, Borivali"
 description: "Articles on anxiety, depression, OCD, relationships, children, work stress and online therapy, written and reviewed by Dr. Mithila Desai."
 url: /health-library/
 ```

@@ -47,10 +47,10 @@ const DEFAULT_CREDENTIALS: Credential[] = [
     icon: "GLOBE",
     value: (
       <>
-        Andheri West <em>&amp; abroad</em>
+        Borivali <em>&amp; abroad</em>
       </>
     ),
-    caption: "In person in Andheri West, and online for Indians living abroad",
+    caption: "In person in Borivali West, and online for Indians living abroad",
   },
 ];
 

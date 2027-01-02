@@ -90,7 +90,7 @@ Someone with anxiety may overthink, and someone with OCD may ruminate. A psychol
 
 ## Final Thoughts
 
-You do not have to guess what is going on. For an assessment, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai.
+You do not have to guess what is going on. For an assessment, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai.
 
 ## Read the full guide
 

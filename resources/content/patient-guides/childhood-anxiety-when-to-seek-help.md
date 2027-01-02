@@ -127,7 +127,7 @@ If your child talks about wanting to hurt themselves or not wanting to live, see
 
 Anxious children are not being difficult. They are struggling with feelings that are hard to manage. With patience and the right support, they can learn skills that help for life. For an overview of other childhood concerns, see our guide [Child and Adolescent Mental Health: ADHD, Anxiety, OCD and Behavioural Concerns (A Parent's Guide)](/health-library/child-adolescent-mental-health-parents-guide/).
 
-For families in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers [therapy for children and teenagers](/child-and-teen-therapy/) with parents closely involved. Sessions are available in person at Lokhandwala Complex, Andheri West, and online.
+For families in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers [therapy for children and teenagers](/child-and-teen-therapy/) with parents closely involved. Sessions are available in person at Gulmohar Road, Borivali West, and online.
 
 <Crisis />
 

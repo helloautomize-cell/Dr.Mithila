@@ -94,7 +94,7 @@ Thoughts of ending your life or hurting yourself need immediate help. Reach a cr
 
 ## Final Thoughts
 
-Reaching out is a strength. For a confidential consultation, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai.
+Reaching out is a strength. For a confidential consultation, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai.
 
 ## Read the full guide
 

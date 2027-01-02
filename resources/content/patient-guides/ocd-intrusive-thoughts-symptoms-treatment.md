@@ -360,7 +360,7 @@ OCD can make a person doubt their own mind, which is one of the hardest things a
 
 Treatment asks for courage, patience and practice, and it rarely feels comfortable at the start. Many people who once spent hours a day caught in rituals go on to live full lives, with OCD as a much quieter presence.
 
-If this sounds familiar, talking to a qualified mental health professional can help you make sense of what you are experiencing. If you are in Andheri West or elsewhere in Mumbai and would like to speak with a clinical psychologist, you can book an in-person or online session with Dr. Mithila Desai at The Mental Health.
+If this sounds familiar, talking to a qualified mental health professional can help you make sense of what you are experiencing. If you are in Borivali or elsewhere in Mumbai and would like to speak with a clinical psychologist, you can book an in-person or online session with Dr. Mithila Desai at The Mental Health.
 
 ## Guides in this series
 

@@ -132,7 +132,7 @@ Consider an assessment if symptoms have lasted more than a month, are getting wo
 
 ## Final Thoughts
 
-PTSD is a natural response to overwhelming events, not a personal failure. With the right support, recovery is possible. For a trauma-informed assessment, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, who also sees clients online.
+PTSD is a natural response to overwhelming events, not a personal failure. With the right support, recovery is possible. For a trauma-informed assessment, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali West, Mumbai, who also sees clients online.
 
 ## Read the full guide
 

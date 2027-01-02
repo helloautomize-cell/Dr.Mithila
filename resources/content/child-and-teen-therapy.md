@@ -1,7 +1,7 @@
 ---
 title: "Child and teen therapy"
 description: "yaml
-title: 'Child and Teen Psychologist in Andheri West | The Mental Health'
+title: 'Child and Teen Psychologist in Borivali | The Mental Health'
 description: 'Therapy for children and teenagers with clinical psychologist Dr. Mith"
 url: "/child-and-teen-therapy/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Child and Teen Psychologist in Andheri West | The Mental Health"
-description: "Therapy for children and teenagers with clinical psychologist Dr. Mithila Desai in Andheri West, with parents involved where it helps."
+title: "Child and Teen Psychologist in Borivali | The Mental Health"
+description: "Therapy for children and teenagers with clinical psychologist Dr. Mithila Desai in Borivali West, with parents involved where it helps."
 url: /child-and-teen-therapy/
 h1: "Therapy for children and *teenagers*"
 badge: child-teen
@@ -25,7 +25,7 @@ posts: [child-therapy-borivali]
 
 ### Intro (answer-first)
 
-Child and teen therapy helps young people understand and handle feelings, behaviour and pressures that are hard to manage alone. At The Mental Health in Andheri West, I work with children and teenagers, and with their parents, using play, talk and practical skills suited to their age.
+Child and teen therapy helps young people understand and handle feelings, behaviour and pressures that are hard to manage alone. At The Mental Health in Borivali West, I work with children and teenagers, and with their parents, using play, talk and practical skills suited to their age.
 
 ### At a glance
 
@@ -34,7 +34,7 @@ Child and teen therapy helps young people understand and handle feelings, behavi
 - **Methods:** talk, play, drawing and activities for younger children; conversation and skills for teenagers
 - **School:** with consent, I can work with teachers or school counsellors
 - **Consent:** a parent or guardian gives consent for under-18s
-- **Where:** Andheri West, or online for many teenagers
+- **Where:** Borivali West, or online for many teenagers
 
 ### Signs a child or teenager may need support
 

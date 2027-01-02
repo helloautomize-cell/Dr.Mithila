@@ -103,7 +103,7 @@ Seek help if low mood lasts more than two weeks, affects work, studies or relati
 
 ## Final Thoughts
 
-Recognising when sadness has become depression is an important step toward feeling better. You do not have to wait until things are unbearable to ask for help. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, supports people with low mood and depression.
+Recognising when sadness has become depression is an important step toward feeling better. You do not have to wait until things are unbearable to ask for help. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, supports people with low mood and depression.
 
 ## Read the full guide
 

@@ -1160,7 +1160,7 @@ export const MORE_TREATMENT: Record<string, TreatmentData> = {
       {
         icon: "GLOBE",
         label: "Where",
-        text: "Andheri West or online by video",
+        text: "Borivali West or online by video",
       },
     ],
     signsTitle: (
@@ -1329,7 +1329,7 @@ export const MORE_TREATMENT: Record<string, TreatmentData> = {
       {
         icon: "GLOBE",
         label: "Where",
-        text: "Andheri West, or online for many teenagers",
+        text: "Borivali West, or online for many teenagers",
       },
     ],
     signsTitle: (
@@ -1508,7 +1508,7 @@ export const MORE_TREATMENT: Record<string, TreatmentData> = {
       {
         icon: "GLOBE",
         label: "Where",
-        text: "Andheri West or online",
+        text: "Borivali West or online",
       },
     ],
     signsTitle: (
@@ -1678,7 +1678,7 @@ export const MORE_TREATMENT: Record<string, TreatmentData> = {
       {
         icon: "GLOBE",
         label: "Where",
-        text: "Andheri West, or online for some sessions",
+        text: "Borivali West, or online for some sessions",
       },
       {
         icon: "LEAF",
@@ -1811,7 +1811,7 @@ export const MORE_TREATMENT: Record<string, TreatmentData> = {
         Online therapy by <em>video</em>
       </>
     ),
-    lead: "Online therapy is a scheduled talking session with a psychologist by video, from a private place of your choice. Dr. Mithila Desai offers online sessions to adults, teenagers, couples and families across India and abroad, using the same approach as sessions in her Andheri West room.",
+    lead: "Online therapy is a scheduled talking session with a psychologist by video, from a private place of your choice. Dr. Mithila Desai offers online sessions to adults, teenagers, couples and families across India and abroad, using the same approach as sessions in her Borivali West room.",
     glance: [
       {
         icon: "VIDEO",
@@ -1858,7 +1858,7 @@ export const MORE_TREATMENT: Record<string, TreatmentData> = {
       "People with health conditions or disabilities that make travel hard",
     ],
     behaviour: [
-      "People who live outside Andheri West or Mumbai",
+      "People who live outside Borivali or Mumbai",
       "Busy working people who cannot travel during the day",
       "Parents with small children at home",
       "Clients who started in person and have moved",

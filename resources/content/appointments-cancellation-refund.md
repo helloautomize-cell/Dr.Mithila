@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "Appointments, Cancellation and Refund | The Mental Health"
-description: "Fees, online payment, rescheduling, cancellation and refunds for sessions at The Mental Health, Andheri West and online."
+description: "Fees, online payment, rescheduling, cancellation and refunds for sessions at The Mental Health, Borivali West and online."
 url: /appointments-cancellation-refund/
 ```
 
@@ -56,7 +56,7 @@ If a technical problem on our side stops a session, we will offer another time a
 - To ask for a refund, message us on WhatsApp or email thementalhealth.in@gmail.com with your name and the date you paid.
 
 ### How sessions are delivered
-Sessions are a professional service, so nothing is shipped. Online sessions take place by video link, shared on WhatsApp or email after your slot is confirmed. In-clinic sessions take place in Vitatsu Dental & Multispeciality Clinic, B-107, Twin Towers, Lokhandwala Complex, Andheri West, Mumbai 400092.
+Sessions are a professional service, so nothing is shipped. Online sessions take place by video link, shared on WhatsApp or email after your slot is confirmed. In-clinic sessions take place in room C-2, inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092.
 
 ### Organisations
 Terms for organisations are set out in each agreement.

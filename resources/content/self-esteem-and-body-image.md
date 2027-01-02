@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "Self-Esteem and Body Image Counselling | The Mental Health"
-description: "Therapy for low self-esteem, self-criticism, loneliness and body image concerns with clinical psychologist Dr. Mithila Desai, Andheri West."
+description: "Therapy for low self-esteem, self-criticism, loneliness and body image concerns with clinical psychologist Dr. Mithila Desai, Borivali West."
 url: /self-esteem-and-body-image/
 h1: "Help with self-esteem and body *image*"
 badge: self-esteem
@@ -23,7 +23,7 @@ related: [/depression/, /anxiety/, /individual-therapy/, /child-and-teen-therapy
 
 ### Intro (answer-first)
 
-Self-esteem is how you value yourself. Body image is how you see and feel about your body. When either is low, it can feed loneliness, jealousy, anxiety and low mood. At The Mental Health in Andheri West, I help teenagers and adults build a kinder, steadier view of themselves, in person or online.
+Self-esteem is how you value yourself. Body image is how you see and feel about your body. When either is low, it can feed loneliness, jealousy, anxiety and low mood. At The Mental Health in Borivali West, I help teenagers and adults build a kinder, steadier view of themselves, in person or online.
 
 ### At a glance
 

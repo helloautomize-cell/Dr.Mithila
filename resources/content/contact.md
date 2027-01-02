@@ -1,7 +1,7 @@
 ---
 title: "Contact and book"
 description: "yaml
-title: 'Book a Session | The Mental Health, Andheri West'
+title: 'Book a Session | The Mental Health, Borivali West'
 description: 'Book therapy or an assessment with Dr. Mithila Desai, clinical psychologist, Bor"
 url: "/contact/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Book a Session | The Mental Health, Andheri West"
-description: "Book and pay online for a session with Dr. Mithila Desai, clinical psychologist, Andheri West. Online and in-clinic sessions. Call or WhatsApp 91677 66941."
+title: "Book a Session | The Mental Health, Borivali West"
+description: "Book and pay online for a session with Dr. Mithila Desai, clinical psychologist, Borivali West. Online and in-clinic sessions. Call or WhatsApp 91677 66941."
 url: /contact/
 schema: [ContactPage]
 ```
@@ -27,11 +27,12 @@ Intro: Book and pay securely online for a session with Dr. Mithila Desai, or sen
 
 ### Contact cards
 
-- **Call:** 91677 66941
+- **Call:** 91677 66941 · Daily 9:30am to 2:30pm; Tue, Thu, Fri & Sat also 3:30pm to 7:30pm
 - **WhatsApp:** +91 91677 66941
 - **Email:** thementalhealth.in@gmail.com
-- **Address:** B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053, inside Vitatsu Dental & Multispeciality Clinic · [Get directions]
-- **Hours:** In person Monday, Wednesday and Friday, 10am to 2pm, by appointment · Online sessions Monday to Saturday, 10:30am to 1:30pm IST
+- **Address:** 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant · [Get directions]
+- **Andheri West:** B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053, inside Vitatsu Dental & Multispeciality Clinic · Mon, Wed & Fri 10am to 2pm (in person, by appointment)
+- **Hours:** Daily 9:30am to 2:30pm, including Sundays · Tue, Thu, Fri & Sat also 3:30pm to 7:30pm (in person)
 - **For schools and organisations:** use the same form and choose "Something else", or email thementalhealth.in@gmail.com.
 
 > **If you are in danger right now.** If you have hurt yourself, are thinking of ending your life, or feel you may act on thoughts of harming yourself or someone else, please do not wait for an appointment. Call **112**, go to the nearest hospital emergency department, or call **Tele-MANAS on 14416** or 1-800-891-4416. Tele-MANAS is the Government of India's free mental health helpline, open 24 hours, in many Indian languages. Messages to The Mental Health are answered during clinic hours.

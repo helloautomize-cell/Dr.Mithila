@@ -9,7 +9,7 @@ import { track } from "@/lib/analytics";
 const EMBED_SRC =
   "https://www.google.com/maps?q=" +
   encodeURIComponent(
-    "Vitatsu Dental & Multispeciality Clinic, Twin Towers, Lokhandwala Complex, Andheri West, Mumbai 400053"
+    "Dr. Navalkar's Orthocare & Multi-speciality Clinic, Gulmohar Road, Borivali West, Mumbai"
   ) +
   "&output=embed";
 
@@ -55,7 +55,7 @@ export function MapIllustration() {
         {live ? (
           <iframe
             src={EMBED_SRC}
-            title="Google Maps: The Mental Health, Andheri West"
+            title="Google Maps: The Mental Health, Borivali West"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen
@@ -91,7 +91,7 @@ export function MapIllustration() {
               />
               <circle cx="470" cy="330" r="60" fill="#E1E6D9" />
             </svg>
-            <small style={{ left: 24, top: 216 }}>Lokhandwala Complex</small>
+            <small style={{ left: 24, top: 216 }}>Gulmohar Road</small>
             <button
               type="button"
               className="mapload"

@@ -29,6 +29,7 @@ const WHO = [
 ];
 
 const MEET = [
+  "In person in Borivali",
   "In person in Andheri West",
   "Online",
   "No preference",

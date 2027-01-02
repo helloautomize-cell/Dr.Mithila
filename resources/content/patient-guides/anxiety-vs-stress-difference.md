@@ -110,7 +110,7 @@ Consider seeing a clinical psychologist if worry or tension lasts more than a fe
 
 ## Final Thoughts
 
-Understanding whether you are dealing with stress or anxiety is the first step toward the right support. Help is available, and anxiety is very treatable. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, helps people manage stress and anxiety.
+Understanding whether you are dealing with stress or anxiety is the first step toward the right support. Help is available, and anxiety is very treatable. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, helps people manage stress and anxiety.
 
 ## Read the full guide
 

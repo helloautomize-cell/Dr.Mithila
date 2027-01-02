@@ -35,7 +35,7 @@ export const SERVICE_GROUPS: NavGroup[] = [
       {
         heading: "How",
         links: [
-          { label: "In Person in Andheri West", href: "/services/" },
+          { label: "In Person in Borivali", href: "/services/" },
           { label: "Online Therapy", href: "/online-therapy/" },
           {
             label: "Online Therapy for Indians Abroad",

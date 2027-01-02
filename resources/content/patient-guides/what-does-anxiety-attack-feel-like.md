@@ -118,7 +118,7 @@ Cognitive behavioural therapy helps you understand and manage anxious thoughts a
 
 ## Final Thoughts
 
-Anxiety attacks can feel frightening, but they are manageable and treatable. Learning what is happening is the first step toward feeling more in control. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, supports people experiencing anxiety.
+Anxiety attacks can feel frightening, but they are manageable and treatable. Learning what is happening is the first step toward feeling more in control. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, supports people experiencing anxiety.
 
 ## Read the full guide
 

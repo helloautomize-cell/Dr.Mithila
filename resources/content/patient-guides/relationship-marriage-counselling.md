@@ -252,11 +252,11 @@ Sessions happen over a secure video call. Partners can join together from home o
 
 Find a room where you won't be overheard, use headphones if others are at home, and keep phones away during the session. If there are safety concerns at home, or one partner can't speak freely in a shared space, in-person or individual sessions may be better.
 
-## Couples and Marriage Counselling in Andheri West and Mumbai
+## Couples and Marriage Counselling in Borivali and Mumbai
 
-The Mental Health is a psychology practice in Lokhandwala Complex, Andheri West, founded by clinical psychologist Dr. Mithila Desai, who has practised since 1989. The practice offers couples, marital, relationship and family therapy, using approaches such as EFT, CBT, REBT, DBT and mindfulness-based work, adapted to each couple.
+The Mental Health is a psychology practice in Padma Nagar, Borivali West, founded by clinical psychologist Dr. Mithila Desai, who has practised since 1989. The practice offers couples, marital, relationship and family therapy, using approaches such as EFT, CBT, REBT, DBT and mindfulness-based work, adapted to each couple.
 
-Couples from Andheri West and nearby areas like Versova, Jogeshwari and Juhu can come in person. Online sessions are available across India and for clients living abroad.
+Couples from Borivali and nearby areas like Kandivali, Dahisar and Malad can come in person. Online sessions are available across India and for clients living abroad.
 
 ## When to Seek Help
 
@@ -278,7 +278,7 @@ Having a hard time in your relationship doesn't mean you picked the wrong person
 
 Counselling won't erase every difference, and nobody can promise how it will turn out. Many couples leave with a clearer picture of what's been going on and better ways of handling it. Some find their way back to each other, and some part with more understanding than they had before.
 
-If you're in Andheri West, elsewhere in Mumbai or living abroad and would like to talk to a clinical psychologist about your relationship, you can book an in-person or online session with Dr. Mithila Desai at The Mental Health.
+If you're in Borivali, elsewhere in Mumbai or living abroad and would like to talk to a clinical psychologist about your relationship, you can book an in-person or online session with Dr. Mithila Desai at The Mental Health.
 
 ## Guides in this series
 

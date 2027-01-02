@@ -119,7 +119,7 @@ If you feel hopeless or have thoughts of harming yourself, please reach out now.
 
 Fatigue is a signal, not a character flaw. Finding the cause, whether physical, emotional or both, is the first step to getting your energy back. For an overview of how stress, burnout and sleep connect, see our guide [Stress, Burnout and Sleep Problems: When Exhaustion Stops Feeling Temporary](/health-library/stress-burnout-sleep-problems/).
 
-For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for stress, low mood and sleep problems in person at Lokhandwala Complex, Andheri West, and online.
+For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for stress, low mood and sleep problems in person at Gulmohar Road, Borivali West, and online.
 
 <Crisis />
 

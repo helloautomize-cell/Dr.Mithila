@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     template: "%s · The Mental Health",
   },
   description:
-    "Talking therapy and psychological assessment with Dr. Mithila Desai in Andheri West, Mumbai, and online.",
+    "Talking therapy and psychological assessment with Dr. Mithila Desai in Borivali West, Mumbai, and online.",
   robots:
     process.env.SITE_INDEXABLE === "true"
       ? { index: true, follow: true }

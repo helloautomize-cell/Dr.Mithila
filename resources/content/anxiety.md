@@ -1,7 +1,7 @@
 ---
 title: "Anxiety and panic"
 description: "yaml
-title: 'Anxiety and Panic Attack Therapy in Andheri West | The Mental Health'
+title: 'Anxiety and Panic Attack Therapy in Borivali | The Mental Health'
 description: 'Therapy for anxiety, worry and panic attacks with clinical psycho"
 url: "/anxiety/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Anxiety and Panic Attack Therapy in Andheri West | The Mental Health"
-description: "Therapy for anxiety, worry and panic attacks with clinical psychologist Dr. Mithila Desai in Andheri West, Mumbai, and online."
+title: "Anxiety and Panic Attack Therapy in Borivali | The Mental Health"
+description: "Therapy for anxiety, worry and panic attacks with clinical psychologist Dr. Mithila Desai in Borivali West, Mumbai, and online."
 url: /anxiety/
 h1: "Help for anxiety and *panic*"
 badge: anxiety
@@ -25,7 +25,7 @@ posts: [panic-attack-vs-anxiety-attack, panic-attacks]
 
 ### Intro (answer-first)
 
-Anxiety is the body's alarm system staying switched on, with worry, tension and fear that are out of proportion to what is happening or that will not go away. At The Mental Health in Andheri West, I help adults, teenagers and children understand their anxiety and learn practical ways to calm it, in person or online.
+Anxiety is the body's alarm system staying switched on, with worry, tension and fear that are out of proportion to what is happening or that will not go away. At The Mental Health in Borivali West, I help adults, teenagers and children understand their anxiety and learn practical ways to calm it, in person or online.
 
 ### At a glance
 

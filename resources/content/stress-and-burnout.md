@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "Stress, Anger and Burnout Counselling | The Mental Health"
-description: "Counselling for stress, burnout, exam pressure and anger with clinical psychologist Dr. Mithila Desai in Andheri West and online."
+description: "Counselling for stress, burnout, exam pressure and anger with clinical psychologist Dr. Mithila Desai in Borivali West and online."
 url: /stress-and-burnout/
 h1: "Help for stress, anger and *burnout*"
 badge: stress
@@ -25,7 +25,7 @@ posts: [workplace-burnout-signs]
 
 ### Intro (answer-first)
 
-Stress is the body and mind's response to pressure. When pressure is heavy and lasts too long, it can lead to burnout, short temper and health problems. At The Mental Health in Andheri West, I help working adults, students and parents understand their stress, manage anger and recover from burnout, in person or online.
+Stress is the body and mind's response to pressure. When pressure is heavy and lasts too long, it can lead to burnout, short temper and health problems. At The Mental Health in Borivali West, I help working adults, students and parents understand their stress, manage anger and recover from burnout, in person or online.
 
 ### At a glance
 

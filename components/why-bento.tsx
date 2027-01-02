@@ -188,7 +188,7 @@ export function WhyBento() {
             </svg>
             <span className="pin" />
             <small>In person</small>
-            <b>Andheri West</b>
+            <b>Borivali West</b>
           </div>
           <div className="vid">
             <span className="live">

@@ -1,7 +1,7 @@
 ---
 title: "Our team"
 description: "yaml
-title: 'Our Team | The Mental Health, Andheri West'
+title: 'Our Team | The Mental Health, Borivali West'
 description: 'The psychologists and team who work with clinical psychologist Dr. Mithila Desai at Th"
 url: "/our-team/"
 template: "default"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Our Team | The Mental Health, Andheri West"
-description: "The psychologists and team who work with clinical psychologist Dr. Mithila Desai at The Mental Health, Andheri West, Mumbai."
+title: "Our Team | The Mental Health, Borivali West"
+description: "The psychologists and team who work with clinical psychologist Dr. Mithila Desai at The Mental Health, Borivali West, Mumbai."
 url: /our-team/
 reviewer: dr-mithila-desai
 schema: [AboutPage]

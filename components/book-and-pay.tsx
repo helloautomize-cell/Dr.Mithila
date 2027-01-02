@@ -24,7 +24,7 @@ const MODES: {
   { key: "online", label: "Online", hint: "pay in full", icon: "VIDEO" },
   {
     key: "in-clinic",
-    label: "In clinic, Andheri West",
+    label: "In clinic, Borivali West",
     hint: `reserve for ${rupees(FEES.reserve)}`,
     icon: "DOOR",
   },

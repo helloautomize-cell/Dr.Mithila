@@ -116,7 +116,7 @@ If you feel hopeless or have thoughts of harming yourself, please reach out now.
 
 Better sleep usually starts in the day, not just at bedtime. Calming both body and mind, and getting help when the cycle does not shift, can make restful nights possible again. For an overview of how stress, burnout and sleep connect, see our guide [Stress, Burnout and Sleep Problems: When Exhaustion Stops Feeling Temporary](/health-library/stress-burnout-sleep-problems/).
 
-For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for stress and sleep problems in person at Lokhandwala Complex, Andheri West, and online.
+For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for stress and sleep problems in person at Gulmohar Road, Borivali West, and online.
 
 <Crisis />
 

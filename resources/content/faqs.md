@@ -1,7 +1,7 @@
 ---
 title: "FAQs"
 description: "yaml
-title: 'Therapy FAQs | The Mental Health, Andheri West'
+title: 'Therapy FAQs | The Mental Health, Borivali West'
 description: 'Answers about psychologists and psychiatrists, confidentiality, sessions, online t"
 url: "/faqs/"
 template: "default"
@@ -11,7 +11,7 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Therapy FAQs | The Mental Health, Andheri West"
+title: "Therapy FAQs | The Mental Health, Borivali West"
 description: "Answers about psychologists and psychiatrists, confidentiality, sessions, online therapy, children, assessments and fees at The Mental Health."
 url: /faqs/
 reviewer: dr-mithila-desai

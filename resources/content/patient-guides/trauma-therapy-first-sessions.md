@@ -113,7 +113,7 @@ You can always ask to slow down, pause, skip an exercise or change the focus. A 
 
 ## Final Thoughts
 
-Starting trauma therapy takes courage. Knowing what to expect can make the first step a little easier. You set the pace, and support is there throughout. For trauma-informed therapy, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, who sees clients in person and online.
+Starting trauma therapy takes courage. Knowing what to expect can make the first step a little easier. You set the pace, and support is there throughout. For trauma-informed therapy, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali West, Mumbai, who sees clients in person and online.
 
 ## Read the full guide
 

@@ -123,7 +123,7 @@ A psychologist's report can describe a child's needs and recommend support. In I
 
 Seeking an assessment shows you want to understand your child. Clear information helps you support them with confidence and work with the school as a team. For an overview of common concerns in children and teenagers, see our guide [Child and Adolescent Mental Health: ADHD, Anxiety, OCD and Behavioural Concerns (A Parent's Guide)](/health-library/child-adolescent-mental-health-parents-guide/), and for what a first therapy session involves, see [When a child may need a psychologist, and what to expect](/health-library/child-therapy-borivali/).
 
-For families in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers psychological assessments for children and teenagers, including attention and learning assessments with a written report. Sessions are held at Lokhandwala Complex, Andheri West.
+For families in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers psychological assessments for children and teenagers, including attention and learning assessments with a written report. Sessions are held at Gulmohar Road, Borivali West.
 
 <Crisis />
 

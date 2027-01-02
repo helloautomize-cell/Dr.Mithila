@@ -1,7 +1,7 @@
 ---
 title: "About The Mental Health"
 description: "yaml
-title: 'About The Mental Health | Psychologist in Andheri West'
+title: 'About The Mental Health | Psychologist in Borivali West'
 description: 'The Mental Health is the psychology practice of clinical psychologist Dr. "
 url: "/about/"
 template: "default"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "About The Mental Health | Psychologist in Andheri West"
-description: "The Mental Health is the psychology practice of clinical psychologist Dr. Mithila Desai in Andheri West, Mumbai. How we work and what we offer."
+title: "About The Mental Health | Psychologist in Borivali West"
+description: "The Mental Health is the psychology practice of clinical psychologist Dr. Mithila Desai in Borivali West, Mumbai. How we work and what we offer."
 url: /about/
 reviewer: dr-mithila-desai
 schema: [AboutPage]
@@ -20,7 +20,7 @@ schema: [AboutPage]
 
 H1: About The Mental *Health*
 
-Intro (answer-first): The Mental Health is the psychology practice of Dr. Mithila Desai, PhD, a clinical psychologist in Andheri West, Mumbai. It offers talking therapy and psychological assessment for adults, teenagers, children, couples and families, in person and online, and wellbeing programmes for schools and workplaces.
+Intro (answer-first): The Mental Health is the psychology practice of Dr. Mithila Desai, PhD, a clinical psychologist in Borivali West, Mumbai. It offers talking therapy and psychological assessment for adults, teenagers, children, couples and families, in person and online, and wellbeing programmes for schools and workplaces.
 
 ### Why the practice exists
 
@@ -45,18 +45,18 @@ Dr. Desai chose psychology in the 1980s, at a time when few people in Mumbai spo
 
 ### Our name
 
-Some directory listings still show our earlier name, Dr Mithila Desai's Power Of Mind Clinic. It is the same practice. Sessions in person are held at our Andheri West address.
+Some directory listings still show our earlier name, Dr Mithila Desai's Power Of Mind Clinic. It is the same practice. Sessions in person are held at our Borivali West and Andheri West addresses.
 
 ### The practice
 
-- B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053
-- Inside Vitatsu Dental & Multispeciality Clinic, behind Rajput Dairy
+- 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092
+- Opposite Banana Leaf Restaurant
 - A private therapy room
-- Monday, Wednesday and Friday, 10am to 2pm, by appointment
+- Also in Andheri West: B-107, Twin Towers, 2nd Cross Road, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053 (inside Vitatsu Dental & Multispeciality Clinic), Mon, Wed & Fri 10am to 2pm
 
 ### Facts at a glance
 
-- **Practice:** The Mental Health, Andheri West, Mumbai
+- **Practice:** The Mental Health, Borivali West and Andheri West, Mumbai
 - **Led by:** Dr. Mithila Desai, PhD, clinical psychologist
 - **Practising since:** 1989
 - **Sessions:** in person and online by video
