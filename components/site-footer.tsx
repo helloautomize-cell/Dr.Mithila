@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Confirm } from "@/components/confirm";
-import { site, crisis } from "@/lib/site-config";
+import { site, andheri, crisis } from "@/lib/site-config";
 import { LEGAL_LINKS } from "@/lib/nav";
 
 export function SiteFooter() {
@@ -10,8 +10,9 @@ export function SiteFooter() {
         <div>
           <span className="logo rev" aria-hidden="true" />
           <p style={{ marginTop: 20, maxWidth: "34ch" }}>
-            Talk therapy and psychological assessment in Borivali West and
-            online, led by clinical psychologist Dr. Mithila Desai.
+            Talk therapy and psychological assessment in Borivali West,
+            Andheri West and online, led by clinical psychologist Dr. Mithila
+            Desai.
           </p>
           <p style={{ marginTop: 14 }}>
             <a className="link" href={site.instagram}>
@@ -33,6 +34,21 @@ export function SiteFooter() {
             </li>
             <li>{site.hours}</li>
             <li>{site.hoursEvening}</li>
+          </ul>
+          <b className="fh" style={{ marginTop: 22 }}>
+            Also in {andheri.label}
+          </b>
+          <ul>
+            <li>B-107, Twin Towers, 2nd Cross Road</li>
+            <li>Swami Samarth Nagar, Lokhandwala Complex</li>
+            <li>Andheri West, Mumbai {andheri.postalCode}</li>
+            <li>{andheri.landmark}</li>
+            <li>
+              <a href={andheri.mapsUrl} target="_blank" rel="noopener">
+                Find it on Google Maps
+              </a>
+            </li>
+            <li>{andheri.hours}</li>
           </ul>
         </div>
         <div>

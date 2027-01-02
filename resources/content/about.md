@@ -45,17 +45,18 @@ Dr. Desai chose psychology in the 1980s, at a time when few people in Mumbai spo
 
 ### Our name
 
-Some directory listings still show our earlier name, Dr Mithila Desai's Power Of Mind Clinic. It is the same practice. Sessions in person are held only at our Borivali West address.
+Some directory listings still show our earlier name, Dr Mithila Desai's Power Of Mind Clinic. It is the same practice. Sessions in person are held at our Borivali West and Andheri West addresses.
 
 ### The practice
 
 - 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092
 - Opposite Banana Leaf Restaurant
 - A private therapy room
+- Also in Andheri West: B-107, Twin Towers, 2nd Cross Road, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053 (inside Vitatsu Dental & Multispeciality Clinic), Mon, Wed & Fri 10am to 2pm
 
 ### Facts at a glance
 
-- **Practice:** The Mental Health, Borivali West, Mumbai
+- **Practice:** The Mental Health, Borivali West and Andheri West, Mumbai
 - **Led by:** Dr. Mithila Desai, PhD, clinical psychologist
 - **Practising since:** 1989
 - **Sessions:** in person and online by video

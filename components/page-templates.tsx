@@ -16,7 +16,7 @@ import { TherapyPath } from "@/components/v11-live";
 import type { ImageName } from "@/lib/images";
 import { allPosts, type PageContent } from "@/lib/content";
 import { labelForPath } from "@/lib/nav";
-import { crisis, site } from "@/lib/site-config";
+import { andheri, crisis, site } from "@/lib/site-config";
 
 function Body({ html }: { html: string }) {
   return <div className="cbody" dangerouslySetInnerHTML={{ __html: html }} />;
@@ -59,7 +59,7 @@ function Aside() {
       <div className="box d">
         <span className="eyebrow">Talk to Dr. Desai</span>
         <p style={{ margin: "12px 0 18px" }}>
-          In person in Borivali West, or online.
+          In person in Borivali West or Andheri West, or online.
         </p>
         <BookButton href="/contact/#pay" />
       </div>
@@ -210,6 +210,13 @@ function VisitPage({ page }: { page: PageContent }) {
               </Reveal>
             ))}
           </div>
+          <p className="muted" style={{ marginTop: 28, maxWidth: "70ch" }}>
+            <b>Seeing Dr. Desai in {andheri.label}?</b> Come to{" "}
+            {andheri.address}. {andheri.landmark} {andheri.hours}.{" "}
+            <a className="link" href={andheri.mapsUrl} target="_blank" rel="noopener">
+              Open in Google Maps <Icon name="ARR" />
+            </a>
+          </p>
         </div>
       </section>
       <section

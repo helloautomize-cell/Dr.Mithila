@@ -28,7 +28,12 @@ const WHO = [
   "An older family member",
 ];
 
-const MEET = ["In person in Borivali", "Online", "No preference"];
+const MEET = [
+  "In person in Borivali",
+  "In person in Andheri West",
+  "Online",
+  "No preference",
+];
 
 const HELP = [
   "Individual therapy",
