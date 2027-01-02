@@ -20,6 +20,7 @@ import { Icon, IconTile, type IconName } from "@/lib/icons";
 import { getImage } from "@/lib/images";
 import { site } from "@/lib/site-config";
 import { waHref } from "@/lib/whatsapp";
+import { InlineCta } from "@/components/inline-cta";
 import type { Metadata } from "next";
 import { homeGraph } from "@/lib/schema";
 import { schemaScript } from "@/components/page-templates";
@@ -467,6 +468,15 @@ export default function Home() {
 
       {/* 06 your first session */}
       <JourneyScroller />
+      <section className="g">
+        <div className="wrap">
+          <InlineCta
+            title="That's all a first session is."
+            text="Fifty minutes, at your pace, in Borivali West or online. Pick a time that suits you, or send a message if you'd like to ask something first."
+            waTopic="a first session"
+          />
+        </div>
+      </section>
 
       {/* inside the practice */}
       <section className="sec g insp">

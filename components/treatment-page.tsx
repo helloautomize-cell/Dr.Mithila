@@ -13,6 +13,7 @@ import {
 } from "@/components/v11";
 import { OnThisPage, PathPhoto, TherapyPath } from "@/components/v11-live";
 import { BookButton } from "@/components/book-button";
+import { InlineCta } from "@/components/inline-cta";
 import type { TreatmentData } from "@/lib/treatment";
 
 /* Treatment template (anxiety as model):
@@ -67,6 +68,13 @@ export function TreatmentPage({ d }: { d: TreatmentData }) {
             cards={d.signs.cards}
             wide={d.signs.wide}
           />
+          {d.crisis ? null : (
+            <InlineCta
+              title="Does a lot of this sound familiar?"
+              text="You don't need to be sure before you reach out. A first session is simply a conversation about what's been happening."
+              bookLabel={d.bookLabel}
+            />
+          )}
         </div>
       </section>
 

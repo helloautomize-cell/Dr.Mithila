@@ -7271,3 +7271,12 @@ body .ghost:active { transform: scale(.97); }
   body .btn:hover .t::after { animation: none; }
   body .btn::after { display: none; }
 }
+
+/* In-content CTA */
+.icta{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;padding:26px 30px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,#fff 0%,var(--paper) 100%)}
+.icta-copy{flex:1 1 320px;min-width:0}
+.icta-t{font-family:var(--serif);font-size:clamp(20px,2vw,26px);line-height:1.2;color:var(--espresso);margin:0}
+.icta-x{margin:6px 0 0;color:color-mix(in oklab,var(--ink) 75%,transparent);font-size:15.5px;line-height:1.55}
+.icta-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.icta-wa{display:inline-flex;align-items:center;gap:8px}
+@media (max-width:640px){.icta{padding:22px 20px}.icta-act{width:100%}.icta-act>*{flex:1 1 100%;justify-content:center}.icta-act .btn .t{flex:1;text-align:center}}

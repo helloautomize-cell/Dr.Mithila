@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BookButton } from "@/components/book-button";
+import { InlineCta } from "@/components/inline-cta";
 import { Confirm } from "@/components/confirm";
 import { Reveal } from "@/components/reveal";
 import { TMHImage } from "@/components/tmh-image";
@@ -313,6 +314,16 @@ export function DoctorPage() {
         </div>
       </section>
 
+      <section className="g">
+        <div className="wrap">
+          <InlineCta
+            title="Does this feel like the right fit?"
+            text="Most people know within the first session whether they can talk to someone. Book one with Dr. Desai, in Borivali West or online."
+            bookLabel="Book with Dr. Desai"
+            waTopic="a session with Dr. Desai"
+          />
+        </div>
+      </section>
       <section className="sec g">
         <div className="wrap">
           <SectionHead
@@ -1193,6 +1204,15 @@ export function TeamPage() {
         </div>
       </section>
 
+      <section className="g">
+        <div className="wrap">
+          <InlineCta
+            title="Not sure who you should see?"
+            text="Tell us a little about what's going on and we'll suggest the right person on the team, or book straight in with Dr. Desai."
+            waTopic="which therapist to see"
+          />
+        </div>
+      </section>
       <section className="g">
         <div className="wrap">
           <PrivacyBand
