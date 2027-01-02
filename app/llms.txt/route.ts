@@ -75,12 +75,12 @@ export function GET() {
   const md = `# The Mental Health
 
 > Talking therapy and psychological assessment with Dr. Mithila Desai, PhD,
-> clinical psychologist in Borivali West, Mumbai. In person and online,
+> clinical psychologist in Borivali West and Andheri West, Mumbai. In person and online,
 > including online sessions for Indians living abroad.
 
 The Mental Health is a psychology practice led by Dr. Mithila Desai, a
 clinical psychologist practising since 1989. Sessions are by appointment,
-in person in Borivali West or by video. In an emergency call 112, or
+in person in Borivali West or Andheri West, or by video. In an emergency call 112, or
 Tele-MANAS 14416 (free, 24 hours); this site is not a crisis service.
 
 ## Key facts
@@ -88,11 +88,12 @@ Tele-MANAS 14416 (free, 24 hours); this site is not a crisis service.
 - Practice: The Mental Health (earlier known as Power of Mind), ${"Borivali West, Mumbai"}
 - Psychologist: Dr. Mithila Desai, PhD, clinical psychologist, in practice since 1989; ELLE India Mental Health Expert of the Year, 2026
 - Address: 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092 (inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, room C-2, opposite Banana Leaf Restaurant)
+- Second clinic, Andheri West: B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053 (inside Vitatsu Dental & Multispeciality Clinic). Hours: Mon, Wed and Fri, 10am to 2pm, in person by appointment
 - Phone and WhatsApp: +91 91677 66941. Email: thementalhealth.in@gmail.com
 - Hours: daily 9:30am to 2:30pm, including Sundays; also 3:30pm to 7:30pm on Tue, Thu, Fri and Sat (in person)
-- Sessions: in person in Borivali West, or online by video (including for Indians living abroad)
+- Sessions: in person in Borivali West or Andheri West, or online by video (including for Indians living abroad)
 - Languages: English and Hindi
-- Patients come from: Borivali, Kandivali, Dahisar, Malad, Goregaon, Mira Road and the rest of Mumbai, and online from across India and abroad
+- Patients come from: Borivali, Kandivali, Dahisar, Malad, Goregaon, Mira Road, Andheri, Lokhandwala and the rest of Mumbai, and online from across India and abroad
 - Fees: shared at the time of booking
 
 ## Psychologist or psychiatrist?

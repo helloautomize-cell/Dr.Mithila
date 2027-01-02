@@ -18,7 +18,7 @@ import { Reveal } from "@/components/reveal";
 import { Confirm } from "@/components/confirm";
 import { Icon, IconTile, type IconName } from "@/lib/icons";
 import { getImage } from "@/lib/images";
-import { site } from "@/lib/site-config";
+import { site, andheri } from "@/lib/site-config";
 import { waHref } from "@/lib/whatsapp";
 import { InlineCta } from "@/components/inline-cta";
 import type { Metadata } from "next";
@@ -545,6 +545,18 @@ export default function Home() {
                 <p>
                   <b>Call</b>
                   {site.phoneDisplay}
+                </p>
+              </div>
+              <div>
+                <span className="ico">
+                  <Icon name="PIN" />
+                </span>
+                <p>
+                  <b>Also in {andheri.label}</b>
+                  {andheri.address}. {andheri.landmark} {andheri.hours}.{" "}
+                  <a className="link" href={andheri.mapsUrl} target="_blank" rel="noopener">
+                    Directions
+                  </a>
                 </p>
               </div>
               <div

@@ -133,6 +133,7 @@ H2: Your first session, step by *step*
 
 Card title: Visit us in *Borivali West*
 Address: 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092 · Opposite Banana Leaf Restaurant
+Also in Andheri West: B-107, Twin Towers, 2nd Cross Road, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053 · Inside Vitatsu Dental & Multispeciality Clinic · Mon, Wed & Fri 10am to 2pm
 Buttons: [Get directions] [Plan your first session]
 
 ### 05 / Meet Dr. Mithila Desai

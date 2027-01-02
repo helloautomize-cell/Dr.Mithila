@@ -20,7 +20,7 @@ schema: [MedicalWebPage, FAQPage]
 
 H1: Plan your first *session*
 
-Intro: Your first session with Dr. Mithila Desai at The Mental Health is a conversation, not a test. You talk about what brings you in, she asks a few questions to understand your situation, and together you decide on next steps. You can come to Borivali West or meet online.
+Intro: Your first session with Dr. Mithila Desai at The Mental Health is a conversation, not a test. You talk about what brings you in, she asks a few questions to understand your situation, and together you decide on next steps. You can come to Borivali West or Andheri West, or meet online.
 
 ### Timings
 
@@ -31,6 +31,8 @@ Daily 9:30am to 2:30pm, all days including Sunday. On Tuesday, Thursday, Friday 
 
 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant.
 [Get directions]
+
+Andheri West: B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053, inside Vitatsu Dental & Multispeciality Clinic. Monday, Wednesday and Friday, 10am to 2pm, in person by appointment.
 
 ### Booking
 
