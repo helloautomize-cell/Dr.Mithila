@@ -46,7 +46,7 @@ const FACTS: [string, React.ReactNode][] = [
       English, Hindi <Confirm>others</Confirm>
     </>,
   ],
-  ["Sessions", "Borivali West and online"],
+  ["Sessions", "Borivali West, Andheri West and online"],
   ["Recognition", "ELLE India Mental Health Expert of the Year, 2026"],
 ];
 
@@ -164,8 +164,8 @@ export function DoctorPage() {
               Thirty five years of <em>listening</em>.
             </h2>
             <p className="lead" style={{ maxWidth: "none" }}>
-              I am a clinical psychologist in Borivali West,
-              Mumbai. I hold a PhD and have worked in psychology for 35 years.
+              I am a clinical psychologist in Borivali West, Mumbai, and
+              also see patients in Andheri West. I hold a PhD and have worked in psychology for 35 years.
               I see adults, teenagers, children, couples and families for
               talking therapy and psychological assessment, in person and
               online.
@@ -318,7 +318,7 @@ export function DoctorPage() {
         <div className="wrap">
           <InlineCta
             title="Does this feel like the right fit?"
-            text="Most people know within the first session whether they can talk to someone. Book one with Dr. Desai, in Borivali West or online."
+            text="Most people know within the first session whether they can talk to someone. Book one with Dr. Desai, in Borivali West, Andheri West or online."
             bookLabel="Book with Dr. Desai"
             waTopic="a session with Dr. Desai"
           />
@@ -889,7 +889,7 @@ export function ServicesPageV11() {
             How we can <em>help</em>.
           </>
         }
-        lead="Talking therapy and psychological assessment with Dr. Mithila Desai in Borivali West and online. Start with the way of working that fits your situation, or with the concern you'd like help with."
+        lead="Talking therapy and psychological assessment with Dr. Mithila Desai in Borivali West, Andheri West and online. Start with the way of working that fits your situation, or with the concern you'd like help with."
         bookLabel="Book a session"
         link={{ href: "#x-con", label: "Find Your Concern" }}
         trust={[
@@ -907,7 +907,7 @@ export function ServicesPageV11() {
             pos: "a",
             icon: "GLOBE",
             title: "In Person or Online",
-            sub: "Borivali West and abroad",
+            sub: "Borivali, Andheri and abroad",
           },
         ]}
       />
@@ -1012,7 +1012,7 @@ export function ServicesPageV11() {
                   pos: "50% 30%",
                 },
                 items: [
-                  "In person in Borivali West, or online by video",
+                  "In person in Borivali West or Andheri West, or online by video",
                   "For Indians living abroad, online",
                   "Works alongside your psychiatrist when medicine may help",
                 ],

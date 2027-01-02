@@ -50,7 +50,7 @@ const DEFAULT_CREDENTIALS: Credential[] = [
         Borivali <em>&amp; abroad</em>
       </>
     ),
-    caption: "In person in Borivali West, and online for Indians living abroad",
+    caption: "In person in Borivali West and Andheri West, and online for Indians living abroad",
   },
 ];
 

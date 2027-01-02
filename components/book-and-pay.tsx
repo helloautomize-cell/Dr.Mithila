@@ -6,6 +6,7 @@ import { Icon } from "@/lib/icons";
 import { track } from "@/lib/analytics";
 import { site } from "@/lib/site-config";
 import {
+  CLINICS,
   FEES,
   PLANS,
   SLOTS,
@@ -24,7 +25,7 @@ const MODES: {
   { key: "online", label: "Online", hint: "pay in full", icon: "VIDEO" },
   {
     key: "in-clinic",
-    label: "In clinic, Borivali West",
+    label: "In clinic, Borivali or Andheri",
     hint: `reserve for ${rupees(FEES.reserve)}`,
     icon: "DOOR",
   },
@@ -132,18 +133,29 @@ export function BookAndPay() {
       </div>
 
       <div id="pay-panel" role="tabpanel" aria-labelledby={`pay-tab-${mode}`}>
-        <p className="pay-slot">
-          <Icon name="CAL" />
-          <span>
-            <b>{slot.days}</b>, {slot.time}
-            {DEV && slot.confirm ? (
-              <>
-                {" "}
-                <span className="cf">CONFIRM {slot.confirm}</span>
-              </>
-            ) : null}
-          </span>
-        </p>
+        {mode === "in-clinic" ? (
+          CLINICS.map((c) => (
+            <p className="pay-slot" key={c.name}>
+              <Icon name="CAL" />
+              <span>
+                <b>{c.name}:</b> {c.days}, {c.time}
+              </span>
+            </p>
+          ))
+        ) : (
+          <p className="pay-slot">
+            <Icon name="CAL" />
+            <span>
+              <b>{slot.days}</b>, {slot.time}
+              {DEV && slot.confirm ? (
+                <>
+                  {" "}
+                  <span className="cf">CONFIRM {slot.confirm}</span>
+                </>
+              ) : null}
+            </span>
+          </p>
+        )}
 
         <div className="pay-grid">
           {plans.map((p) => (
@@ -154,7 +166,8 @@ export function BookAndPay() {
         <ol className="pay-steps">
           <li>
             <b>Pay securely on Razorpay.</b> UPI, cards and net banking. The
-            amount is fixed, and you add your preferred day and time.
+            amount is fixed, and you add your preferred day and time
+            {mode === "in-clinic" ? ", and which clinic suits you." : "."}
           </li>
           <li>
             <b>We confirm on WhatsApp.</b> The team confirms your slot the same

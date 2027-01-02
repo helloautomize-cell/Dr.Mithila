@@ -472,7 +472,7 @@ export default function Home() {
         <div className="wrap">
           <InlineCta
             title="That's all a first session is."
-            text="Fifty minutes, at your pace, in Borivali West or online. Pick a time that suits you, or send a message if you'd like to ask something first."
+            text="Fifty minutes, at your pace, in Borivali West, Andheri West or online. Pick a time that suits you, or send a message if you'd like to ask something first."
             waTopic="a first session"
           />
         </div>
