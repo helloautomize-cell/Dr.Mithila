@@ -106,7 +106,7 @@ If you are in crisis or thinking about harming yourself, do not wait for an appo
 
 Taking the first step towards therapy takes courage. Knowing what to expect can make it feel less daunting. For an overview of starting therapy, see our guide [How to Find the Right Mental Health Professional in Mumbai](/health-library/find-right-mental-health-professional/).
 
-For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers first sessions in person at Gulmohar Road, Borivali West, and online.
+For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers first sessions in person at Lokhandwala Complex, Andheri West, and online.
 
 <Crisis />
 

@@ -120,7 +120,7 @@ If you feel hopeless or have thoughts of harming yourself, please reach out now.
 
 Recovering from burnout is possible, and many people come out of it with clearer boundaries and a better sense of what they need from work. You do not have to work it out alone. For an overview of how stress, burnout and sleep connect, see our guide [Stress, Burnout and Sleep Problems: When Exhaustion Stops Feeling Temporary](/health-library/stress-burnout-sleep-problems/).
 
-For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for stress and burnout in person at Gulmohar Road, Borivali West, and online for clients elsewhere in India and abroad.
+For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers therapy for stress and burnout in person at Lokhandwala Complex, Andheri West, and online for clients elsewhere in India and abroad.
 
 <Crisis />
 

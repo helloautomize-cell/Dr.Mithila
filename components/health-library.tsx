@@ -316,7 +316,7 @@ export function EndBand({
             <span className="eyebrow">Talk to Dr. Desai</span>
             <h2>{quote}</h2>
             <p>
-              In person on Gulmohar Road, Borivali West, or online. A short
+              In person in Lokhandwala, Andheri West, or online. A short
               message is enough to begin.
             </p>
             <div className="cta">

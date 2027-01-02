@@ -126,7 +126,7 @@ Seek help if intrusive thoughts cause significant distress, if rituals take up a
 
 ## Final Thoughts
 
-Understanding the difference between intrusive thoughts and OCD can bring relief and a path forward. OCD is treatable, and many people regain freedom from rituals. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, provides OCD assessment and therapy.
+Understanding the difference between intrusive thoughts and OCD can bring relief and a path forward. OCD is treatable, and many people regain freedom from rituals. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, provides OCD assessment and therapy.
 
 ## Read the full guide
 

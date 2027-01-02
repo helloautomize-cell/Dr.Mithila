@@ -1,8 +1,8 @@
 ---
 title: "Dr. Mithila Desai"
 description: "yaml
-title: 'Dr. Mithila Desai, PhD | Clinical Psychologist, Borivali'
-description: 'Dr. Mithila Desai is a clinical psychologist  in Borivali West, Mumbai, o"
+title: 'Dr. Mithila Desai, PhD | Clinical Psychologist, Andheri West'
+description: 'Dr. Mithila Desai is a clinical psychologist  in Andheri West, Mumbai, o"
 url: "/dr-mithila-desai/"
 template: "sidebar"
 icon: "USER"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Dr. Mithila Desai, PhD | Clinical Psychologist, Borivali"
-description: "Dr. Mithila Desai is a clinical psychologist (PhD) in Borivali West, Mumbai, offering therapy and psychological assessment in person and online."
+title: "Dr. Mithila Desai, PhD | Clinical Psychologist, Andheri West"
+description: "Dr. Mithila Desai is a clinical psychologist (PhD) in Andheri West, Mumbai, offering therapy and psychological assessment in person and online."
 url: /dr-mithila-desai/
 reviewer: dr-mithila-desai
 schema: [ProfilePage]
@@ -20,7 +20,7 @@ schema: [ProfilePage]
 
 ### Hero (split)
 
-Eyebrow: CLINICAL PSYCHOLOGIST · BORIVALI WEST
+Eyebrow: CLINICAL PSYCHOLOGIST · ANDHERI WEST
 
 H1: Dr. Mithila Desai, clinical *psychologist*
 
@@ -29,13 +29,13 @@ Key facts glass card:
 - Registered with the Rehabilitation Council of India
 - In practice since 1989
 - Languages: English, Hindi
-- Sessions: in person in Borivali West, and online
+- Sessions: in person in Andheri West, and online
 
 Buttons: [Book with Dr. Desai] [Call 91677 66941]
 
 ### About
 
-I am a clinical psychologist in Borivali West, Mumbai. I hold a PhD and has worked in psychology since 1989. I see adults, teenagers, children, couples and families for talking therapy and psychological assessment, in person and online.
+I am a clinical psychologist in Andheri West, Mumbai. I hold a PhD and has worked in psychology since 1989. I see adults, teenagers, children, couples and families for talking therapy and psychological assessment, in person and online.
 
 Alongside her clinical work, she has worked with schools for many years, supporting students, parents and teachers, and has provided counselling to employees through workplace employee assistance programmes. She has also trained psychology students.
 
@@ -59,7 +59,7 @@ Registered with the Rehabilitation Council of India as a clinical psychologist s
 
 ### Roles and work
 
-- Founder, The Mental Health, Borivali West
+- Founder, The Mental Health, Andheri West
 - Career guidance for students
 - Employee assistance programme counsellor for organisations
 - School psychology work with students, parents and teachers

@@ -1,7 +1,7 @@
 ---
 title: "Plan your first session"
 description: "yaml
-title: 'Your First Therapy Session | The Mental Health, Borivali'
+title: 'Your First Therapy Session | The Mental Health, Andheri West'
 description: 'What happens at your first session with Dr. Mithila Desai, how to book, w"
 url: "/plan-your-visit/"
 template: "sidebar"
@@ -11,7 +11,7 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Your First Therapy Session | The Mental Health, Borivali"
+title: "Your First Therapy Session | The Mental Health, Andheri West"
 description: "What happens at your first session with Dr. Mithila Desai, how to book, what to bring, timings, online sessions and privacy."
 url: /plan-your-visit/
 reviewer: dr-mithila-desai
@@ -20,19 +20,17 @@ schema: [MedicalWebPage, FAQPage]
 
 H1: Plan your first *session*
 
-Intro: Your first session with Dr. Mithila Desai at The Mental Health is a conversation, not a test. You talk about what brings you in, she asks a few questions to understand your situation, and together you decide on next steps. You can come to Borivali West or Andheri West, or meet online.
+Intro: Your first session with Dr. Mithila Desai at The Mental Health is a conversation, not a test. You talk about what brings you in, she asks a few questions to understand your situation, and together you decide on next steps. You can come to Andheri West or meet online.
 
 ### Timings
 
-Daily 9:30am to 2:30pm, all days including Sunday. On Tuesday, Thursday, Friday and Saturday there is also an evening slot, 3:30pm to 7:30pm — in person at the clinic.
+In person at the clinic on Monday, Wednesday and Friday, 10am to 2pm, by appointment. Online sessions Monday to Saturday, 10:30am to 1:30pm IST.
 
 
 ### Address and directions
 
-17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant.
+B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053, inside Vitatsu Dental & Multispeciality Clinic.
 [Get directions]
-
-Andheri West: B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053, inside Vitatsu Dental & Multispeciality Clinic. Monday, Wednesday and Friday, 10am to 2pm, in person by appointment.
 
 ### Booking
 

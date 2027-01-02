@@ -119,7 +119,7 @@ Cost should never stop you getting help in a crisis. In India, call Tele-MANAS o
 
 Cost should not be the reason you delay getting support. Being informed helps you choose care that fits both your needs and your budget. For an overview of starting therapy, see our guide [How to Find the Right Mental Health Professional in Mumbai](/health-library/find-right-mental-health-professional/).
 
-For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers sessions in person at Gulmohar Road, Borivali West, and online. Current fees are listed on the practice's [Plan your visit](/plan-your-visit/) page.
+For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers sessions in person at Lokhandwala Complex, Andheri West, and online. Current fees are listed on the practice's [Plan your visit](/plan-your-visit/) page.
 
 <Crisis />
 

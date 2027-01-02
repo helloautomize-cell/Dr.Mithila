@@ -22,7 +22,7 @@ const STEPS: JourneyStep[] = [
   {
     icon: "CAL",
     title: "Choose a Time",
-    text: "We offer you a slot and send the address on Gulmohar Road, or the video link.",
+    text: "We offer you a slot and send the address in Lokhandwala, Andheri West, or the video link.",
   },
   {
     icon: "PIN",

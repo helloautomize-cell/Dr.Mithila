@@ -301,7 +301,7 @@ Practical questions about fees, session length and online or in-person formats a
 
 Many people living with trauma carry an unspoken belief that they should have moved past it by now. Clinically, persistent fear, numbness and hypervigilance tell a different story. They point to a nervous system that adapted to danger and has not yet had the chance to learn that the danger is over. With appropriate, well-paced support, that learning is possible.
 
-If this sounds familiar, speaking with a qualified mental health professional is a sensible next step towards understanding what you are experiencing and what kind of care would suit you. For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers in-person sessions at Gulmohar Road, Borivali West, as well as online sessions for clients elsewhere in India and abroad.
+If this sounds familiar, speaking with a qualified mental health professional is a sensible next step towards understanding what you are experiencing and what kind of care would suit you. For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers in-person sessions at Lokhandwala Complex, Andheri West, as well as online sessions for clients elsewhere in India and abroad.
 
 ## Guides in this series
 

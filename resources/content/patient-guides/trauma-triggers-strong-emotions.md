@@ -134,7 +134,7 @@ Consider seeing a psychologist if triggers are frequent, are limiting where you 
 
 ## Final Thoughts
 
-Being triggered is not a sign of weakness. It is your brain trying to protect you, using an old map. With support, the alarm can learn to settle. For trauma-informed care, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali West, Mumbai, who also sees clients online.
+Being triggered is not a sign of weakness. It is your brain trying to protect you, using an old map. With support, the alarm can learn to settle. For trauma-informed care, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, who also sees clients online.
 
 ## Read the full guide
 

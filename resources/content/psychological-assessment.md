@@ -1,7 +1,7 @@
 ---
 title: "Psychological assessment"
 description: "yaml
-title: 'Psychological Assessment and Testing in Borivali | The Mental Health'
+title: 'Psychological Assessment and Testing in Andheri West | The Mental Health'
 description: 'Psychological and psychometric assessment for children, teena"
 url: "/psychological-assessment/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Psychological Assessment and Testing in Borivali | The Mental Health"
-description: "Psychological and psychometric assessment for children, teenagers and adults with clinical psychologist Dr. Mithila Desai in Borivali West."
+title: "Psychological Assessment and Testing in Andheri West | The Mental Health"
+description: "Psychological and psychometric assessment for children, teenagers and adults with clinical psychologist Dr. Mithila Desai in Andheri West."
 url: /psychological-assessment/
 h1: "Psychological *assessment*"
 badge: assessment
@@ -24,7 +24,7 @@ related: [/psychological-assessment/adhd-learning-neurodiversity/, /career-guida
 
 ### Intro (answer-first)
 
-A psychological assessment uses conversation, history and standardised tests to answer a specific question about how a person thinks, learns, feels or behaves. At The Mental Health in Borivali West, I carry out assessments for children, teenagers and adults, and explain the results and next steps in plain words.
+A psychological assessment uses conversation, history and standardised tests to answer a specific question about how a person thinks, learns, feels or behaves. At The Mental Health in Andheri West, I carry out assessments for children, teenagers and adults, and explain the results and next steps in plain words.
 
 ### At a glance
 

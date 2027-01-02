@@ -1,7 +1,7 @@
 ---
 title: "Depression and low mood"
 description: "yaml
-title: 'Depression Counselling in Borivali West | The Mental Health'
+title: 'Depression Counselling in Andheri West | The Mental Health'
 description: 'Talking therapy for depression and low mood with clinical psychologist"
 url: "/depression/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Depression Counselling in Borivali West | The Mental Health"
-description: "Talking therapy for depression and low mood with clinical psychologist Dr. Mithila Desai in Borivali West, Mumbai, and online."
+title: "Depression Counselling in Andheri West | The Mental Health"
+description: "Talking therapy for depression and low mood with clinical psychologist Dr. Mithila Desai in Andheri West, Mumbai, and online."
 url: /depression/
 h1: "Help for depression and low *mood*"
 badge: depression
@@ -25,7 +25,7 @@ posts: [when-someone-you-love-is-depressed, signs-you-need-a-psychologist]
 
 ### Intro (answer-first)
 
-Depression is more than feeling sad. It is a low or empty mood, or a loss of interest and pleasure, that lasts most of the day for at least two weeks and makes everyday life harder. At The Mental Health in Borivali West, I offer talking therapy for adults and teenagers with depression and low mood, in person or online, and work alongside psychiatrists when medicine is also needed.
+Depression is more than feeling sad. It is a low or empty mood, or a loss of interest and pleasure, that lasts most of the day for at least two weeks and makes everyday life harder. At The Mental Health in Andheri West, I offer talking therapy for adults and teenagers with depression and low mood, in person or online, and work alongside psychiatrists when medicine is also needed.
 
 ### At a glance
 

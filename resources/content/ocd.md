@@ -1,7 +1,7 @@
 ---
 title: "OCD"
 description: "yaml
-title: 'OCD Therapy in Borivali West | The Mental Health'
+title: 'OCD Therapy in Andheri West | The Mental Health'
 description: 'Therapy for obsessive compulsive disorder  with clinical psychologist Dr. Mithila"
 url: "/ocd/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "OCD Therapy in Borivali West | The Mental Health"
-description: "Therapy for obsessive compulsive disorder (OCD) with clinical psychologist Dr. Mithila Desai, Borivali West, Mumbai, and online."
+title: "OCD Therapy in Andheri West | The Mental Health"
+description: "Therapy for obsessive compulsive disorder (OCD) with clinical psychologist Dr. Mithila Desai, Andheri West, Mumbai, and online."
 url: /ocd/
 h1: "Help for *OCD*"
 badge: ocd
@@ -25,7 +25,7 @@ posts: [ocd-therapy-what-it-involves]
 
 ### Intro (answer-first)
 
-Obsessive compulsive disorder, or OCD, is a condition in which unwanted, distressing thoughts (obsessions) lead to repeated actions or mental rituals (compulsions) done to feel safe or reduce anxiety. At The Mental Health in Borivali West, I offer therapy for OCD in adults, teenagers and children, in person or online.
+Obsessive compulsive disorder, or OCD, is a condition in which unwanted, distressing thoughts (obsessions) lead to repeated actions or mental rituals (compulsions) done to feel safe or reduce anxiety. At The Mental Health in Andheri West, I offer therapy for OCD in adults, teenagers and children, in person or online.
 
 ### At a glance
 

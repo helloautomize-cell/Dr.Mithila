@@ -46,7 +46,7 @@ const FACTS: [string, React.ReactNode][] = [
       English, Hindi <Confirm>others</Confirm>
     </>,
   ],
-  ["Sessions", "Borivali West and online"],
+  ["Sessions", "Andheri West and online"],
   ["Recognition", "ELLE India Mental Health Expert of the Year, 2026"],
 ];
 
@@ -112,7 +112,7 @@ export function DoctorPage() {
               <span>
                 <Icon name="USER" />
               </span>
-              Clinical Psychologist · Borivali West
+              Clinical Psychologist · Andheri West
             </span>
             <h1>
               Dr. Mithila Desai, Clinical <em>Psychologist</em>
@@ -164,7 +164,7 @@ export function DoctorPage() {
               Thirty five years of <em>listening</em>.
             </h2>
             <p className="lead" style={{ maxWidth: "none" }}>
-              I am a clinical psychologist in Borivali West,
+              I am a clinical psychologist in Andheri West,
               Mumbai. I hold a PhD and have worked in psychology for 35 years.
               I see adults, teenagers, children, couples and families for
               talking therapy and psychological assessment, in person and
@@ -271,7 +271,7 @@ export function DoctorPage() {
               {
                 icon: "SPROUT",
                 n: "Today",
-                title: "The Mental Health, Borivali West",
+                title: "The Mental Health, Andheri West",
                 text: "I continue to see adults, children, couples and families, in person and online, with the same belief I started with: people grow when they feel truly heard.",
               },
             ]}
@@ -318,7 +318,7 @@ export function DoctorPage() {
         <div className="wrap">
           <InlineCta
             title="Does this feel like the right fit?"
-            text="Most people know within the first session whether they can talk to someone. Book one with Dr. Desai, in Borivali West or online."
+            text="Most people know within the first session whether they can talk to someone. Book one with Dr. Desai, in Andheri West or online."
             bookLabel="Book with Dr. Desai"
             waTopic="a session with Dr. Desai"
           />
@@ -514,7 +514,7 @@ export function DoctorPage() {
               {
                 icon: "SPROUT",
                 n: "Founder",
-                title: "The Mental Health, Borivali West",
+                title: "The Mental Health, Andheri West",
                 text: "Earlier known as Power of Mind",
               },
               {
@@ -759,7 +759,7 @@ export function DoctorPage() {
                 Start with one <em>conversation</em>.
               </>
             }
-            text="In person on Gulmohar Road, Borivali West, or online for Indians living abroad."
+            text="In person in Lokhandwala, Andheri West, or online for Indians living abroad."
             img="clinic/clinic-room"
             imgAlt="Dr. Desai's consultation room"
             primary={{ href: "/contact/#pay", label: "Book a Session" }}
@@ -889,7 +889,7 @@ export function ServicesPageV11() {
             How we can <em>help</em>.
           </>
         }
-        lead="Talking therapy and psychological assessment with Dr. Mithila Desai in Borivali West and online. Start with the way of working that fits your situation, or with the concern you'd like help with."
+        lead="Talking therapy and psychological assessment with Dr. Mithila Desai in Andheri West and online. Start with the way of working that fits your situation, or with the concern you'd like help with."
         bookLabel="Book a session"
         link={{ href: "#x-con", label: "Find Your Concern" }}
         trust={[
@@ -907,7 +907,7 @@ export function ServicesPageV11() {
             pos: "a",
             icon: "GLOBE",
             title: "In Person or Online",
-            sub: "Borivali West and abroad",
+            sub: "Andheri West and abroad",
           },
         ]}
       />
@@ -1012,7 +1012,7 @@ export function ServicesPageV11() {
                   pos: "50% 30%",
                 },
                 items: [
-                  "In person in Borivali West, or online by video",
+                  "In person in Andheri West, or online by video",
                   "For Indians living abroad, online",
                   "Works alongside your psychiatrist when medicine may help",
                 ],
@@ -1250,10 +1250,10 @@ export function TeamPage() {
             eyebrow="05 · Where you'll meet us"
             title={
               <>
-                A calm room on Gulmohar <em>Road</em>.
+                A calm room in <em>Lokhandwala</em>.
               </>
             }
-            lead="Inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, room C-2, Shimpoli, Borivali West."
+            lead="Inside Vitatsu Dental & Multispeciality Clinic, Twin Towers, Lokhandwala Complex, Andheri West."
           />
           <PhotoDuo
             items={[
@@ -1317,7 +1317,7 @@ export function TeamPage() {
                 One first conversation, then the right <em>support</em>.
               </>
             }
-            text="In person on Gulmohar Road, Borivali West, or online."
+            text="In person in Lokhandwala, Andheri West, or online."
             img="dr-mithila-desai/dr-door"
             imgAlt="Dr. Desai welcoming you at her door"
             imgPos="50% 20%"
