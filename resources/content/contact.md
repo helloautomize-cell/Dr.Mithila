@@ -30,8 +30,8 @@ Intro: Book and pay securely online for a session with Dr. Mithila Desai, or sen
 - **Call:** 91677 66941 · Daily 9:30am to 2:30pm; Tue, Thu, Fri & Sat also 3:30pm to 7:30pm
 - **WhatsApp:** +91 91677 66941
 - **Email:** thementalhealth.in@gmail.com
-- **Address:** 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant · [Get directions]
-- **Andheri West:** B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053, inside Vitatsu Dental & Multispeciality Clinic · Mon, Wed & Fri 10am to 2pm (in person, by appointment)
+- **Borivali West (main clinic):** 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092, opposite Banana Leaf Restaurant · [Get directions](https://maps.app.goo.gl/Eem6wa6ysR3Swfs27)
+- **Andheri West:** B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053, inside Vitatsu Dental & Multispeciality Clinic · Mon, Wed & Fri 10am to 2pm (in person, by appointment) · [Get directions](https://www.google.com/maps/search/?api=1&query=Vitatsu+Dental+%26+Multispeciality+Clinic%2C+Twin+Towers%2C+Lokhandwala+Complex%2C+Andheri+West%2C+Mumbai+400053)
 - **Hours:** Daily 9:30am to 2:30pm, including Sundays · Tue, Thu, Fri & Sat also 3:30pm to 7:30pm (in person)
 - **For schools and organisations:** use the same form and choose "Something else", or email thementalhealth.in@gmail.com.
 

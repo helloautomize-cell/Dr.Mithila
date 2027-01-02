@@ -135,7 +135,7 @@ export function BookAndPay() {
       <div id="pay-panel" role="tabpanel" aria-labelledby={`pay-tab-${mode}`}>
         {mode === "in-clinic" ? (
           CLINICS.map((c) => (
-            <p className="pay-slot" key={c.name}>
+            <p className="pay-slot pay-slot-clinic" key={c.name}>
               <Icon name="CAL" />
               <span>
                 <b>{c.name}:</b> {c.days}, {c.time}
@@ -167,7 +167,7 @@ export function BookAndPay() {
           <li>
             <b>Pay securely on Razorpay.</b> UPI, cards and net banking. The
             amount is fixed, and you add your preferred day and time
-            {mode === "in-clinic" ? ", and which clinic suits you." : "."}
+            {mode === "in-clinic" ? ", plus the clinic you'd like to visit." : "."}
           </li>
           <li>
             <b>We confirm on WhatsApp.</b> The team confirms your slot the same
