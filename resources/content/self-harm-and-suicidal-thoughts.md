@@ -25,7 +25,7 @@ related: [/get-help-now/, /depression/, /trauma/, /child-and-teen-therapy/]
 
 ### Intro
 
-Thoughts of suicide and urges to self-harm are signs of deep distress, not attention-seeking or weakness. They can be talked about safely, and they can ease with support. At The Mental Health in Borivali West, I offer ongoing therapy for teenagers and adults who self-harm or have suicidal thoughts, alongside emergency and psychiatric care when needed.
+Thoughts of suicide and urges to self-harm are signs of deep distress, not attention-seeking or weakness. They can be talked about safely, and they can ease with support. At The Mental Health in Andheri West, I offer ongoing therapy for teenagers and adults who self-harm or have suicidal thoughts, alongside emergency and psychiatric care when needed.
 
 ### At a glance
 

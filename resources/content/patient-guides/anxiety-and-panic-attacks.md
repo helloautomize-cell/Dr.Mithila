@@ -256,11 +256,11 @@ Seek urgent help as well if you are having thoughts of ending your life, are mak
 
 A few questions can make the first appointment less intimidating. Ask what kind of anxiety the psychologist thinks you are dealing with, which approach they would recommend and why, how often you would meet, and what you would need to practise at home. It is also perfectly reasonable to ask whether a psychiatric opinion or medical check would be useful, and how confidentiality is handled.
 
-## Anxiety Support in Borivali, Mumbai and Online
+## Anxiety Support in Andheri West, Mumbai and Online
 
-Dr. Mithila Desai is a clinical psychologist who has been in practice since 1989 and is the founder of The Mental Health in Padma Nagar, Borivali West. Her work draws on CBT, REBT, mindfulness, acceptance-based therapy and progressive relaxation, shaped around each client.
+Dr. Mithila Desai is a clinical psychologist who has been in practice since 1989 and is the founder of The Mental Health in Lokhandwala Complex, Andheri West. Her work draws on CBT, REBT, mindfulness, acceptance-based therapy and progressive relaxation, shaped around each client.
 
-The practice team includes a consultant psychiatrist, which helps when a person's care may involve medication. Sessions are offered in person in Borivali, an easy trip from Kandivali, Dahisar and Malad, and online for clients in other cities and outside India.
+The practice team includes a consultant psychiatrist, which helps when a person's care may involve medication. Sessions are offered in person in Andheri West, an easy trip from Versova, Jogeshwari and Juhu, and online for clients in other cities and outside India.
 
 ## Key Takeaways
 - Anxiety needs attention when it is strong, lasts for weeks or months and starts dictating what you do.
@@ -275,7 +275,7 @@ Anxiety has a way of quietly shrinking a person's life. A route gets changed her
 
 Anxiety and panic are well understood, and treatment helps a great many people. With the right support, people learn to respond differently to anxious thoughts and body sensations, return to places and plans they had given up on, and feel steady again.
 
-If parts of this article sound familiar, a conversation with a clinical psychologist can help you understand what is happening and what kind of support would suit you. You can book an in-person session in Borivali or an online session with Dr. Mithila Desai at The Mental Health.
+If parts of this article sound familiar, a conversation with a clinical psychologist can help you understand what is happening and what kind of support would suit you. You can book an in-person session in Andheri West or an online session with Dr. Mithila Desai at The Mental Health.
 
 ## Guides in this series
 

@@ -1,7 +1,7 @@
 ---
 title: "Sleep problems"
 description: "yaml
-title: 'Insomnia and Sleep Problem Therapy | The Mental Health, Borivali'
+title: 'Insomnia and Sleep Problem Therapy | The Mental Health, Andheri West'
 description: 'Talking therapy for insomnia and poor sleep, including CBT for in"
 url: "/sleep-problems/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Insomnia and Sleep Problem Therapy | The Mental Health, Borivali"
-description: "Talking therapy for insomnia and poor sleep, including CBT for insomnia, with clinical psychologist Dr. Mithila Desai, Borivali West, and online."
+title: "Insomnia and Sleep Problem Therapy | The Mental Health, Andheri West"
+description: "Talking therapy for insomnia and poor sleep, including CBT for insomnia, with clinical psychologist Dr. Mithila Desai, Andheri West, and online."
 url: /sleep-problems/
 h1: "Help with sleep *problems*"
 badge: sleep
@@ -24,7 +24,7 @@ related: [/anxiety/, /depression/, /stress-and-burnout/]
 
 ### Intro (answer-first)
 
-Insomnia means trouble falling asleep, staying asleep or waking too early, at least three nights a week for months, leaving you tired in the day. At The Mental Health in Borivali West, I help adults improve sleep with talking therapy, including cognitive behavioural therapy for insomnia (CBT-I), in person or online.
+Insomnia means trouble falling asleep, staying asleep or waking too early, at least three nights a week for months, leaving you tired in the day. At The Mental Health in Andheri West, I help adults improve sleep with talking therapy, including cognitive behavioural therapy for insomnia (CBT-I), in person or online.
 
 ### At a glance
 

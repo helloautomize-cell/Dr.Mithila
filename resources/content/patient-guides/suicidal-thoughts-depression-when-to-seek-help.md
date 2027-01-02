@@ -114,7 +114,7 @@ A safety plan is a written list, made with a professional, of warning signs, cop
 
 ## Final Thoughts
 
-If you or someone you love is struggling, please reach out today. Help is available, and things can get better. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, provides support for depression and works with families on safety planning. For immediate risk, contact emergency services first.
+If you or someone you love is struggling, please reach out today. Help is available, and things can get better. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, provides support for depression and works with families on safety planning. For immediate risk, contact emergency services first.
 
 This article is for education and does not replace emergency care or professional assessment.
 

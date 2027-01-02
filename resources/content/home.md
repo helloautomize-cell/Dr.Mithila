@@ -1,7 +1,7 @@
 ---
 title: "Home"
 description: "yaml
-title: 'Psychologist in Borivali West | The Mental Health'
+title: 'Psychologist in Andheri West | The Mental Health'
 description: 'Talk therapy and psychological assessment with clinical psychologist Dr. Mithila"
 url: "/"
 template: "home"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Psychologist in Borivali West | The Mental Health"
-description: "Talk therapy and psychological assessment with clinical psychologist Dr. Mithila Desai, PhD, in Borivali West, Mumbai, and online."
+title: "Psychologist in Andheri West | The Mental Health"
+description: "Talk therapy and psychological assessment with clinical psychologist Dr. Mithila Desai, PhD, in Andheri West, Mumbai, and online."
 url: /
 reviewer: dr-mithila-desai
 lastReviewed: "October 2026"
@@ -21,9 +21,9 @@ schema: [MedicalWebPage, FAQPage]
 
 ### Hero
 
-Eyebrow: THE MENTAL HEALTH · BORIVALI WEST, MUMBAI
+Eyebrow: THE MENTAL HEALTH · ANDHERI WEST, MUMBAI
 
-H1: Talk therapy and psychological care in *Borivali*
+H1: Talk therapy and psychological care in *Andheri West*
 
 Sub: A calm, private space to talk with an experienced clinical psychologist, in person or online.
 
@@ -35,7 +35,7 @@ Doctor chip: (avatar) Led by Dr. Mithila Desai · Clinical psychologist, PhD
 
 Portrait card name pill: Dr. Mithila Desai · Clinical psychologist
 
-Mobile short line (under the portrait): In person in Borivali West, or online.
+Mobile short line (under the portrait): In person in Andheri West, or online.
 
 Small line under the buttons (all widths): Need urgent help? Call 112 or Tele-MANAS 14416.
 
@@ -64,16 +64,16 @@ Cards (6):
 2. **Many years of practice.** I have worked as a clinical psychologist since 1989, with adults, children, couples, families, schools and workplaces.
 3. **Therapy and assessment together.** If a question needs testing, such as attention, learning or career aptitude, it can be done here and explained in plain words.
 4. **Private and unhurried.** Sessions are confidential and planned around your concerns. You decide what to share and when.
-5. **In person or online.** Meet in Borivali West or join from home by video, in India or abroad.
+5. **In person or online.** Meet in Andheri West or join from home by video, in India or abroad.
 6. **Works with your psychiatrist.** I focuse on therapy and assessment. If medicine may also help, I will say so and work alongside your psychiatrist, so your care stays joined up.
 
 ### 02 / About the practice
 
-H2: Psychology care in *Borivali West*
+H2: Psychology care in *Andheri West*
 
-Photo labels (off faces): "In Borivali West since 1989" · "In person and online"
+Photo labels (off faces): "In practice since 1989" · "In person and online"
 
-Paragraph: The Mental Health is the psychology practice of Dr. Mithila Desai, a clinical psychologist with a PhD. She started her practice in Mumbai in 1989 and has since worked with individuals, couples and families, with children and teenagers and their schools, and with employees through workplace wellbeing programmes. The practice is on Gulmohar Road, Shimpoli, opposite Banana Leaf Restaurant.
+Paragraph: The Mental Health is the psychology practice of Dr. Mithila Desai, a clinical psychologist with a PhD. She started her practice in Mumbai in 1989 and has since worked with individuals, couples and families, with children and teenagers and their schools, and with employees through workplace wellbeing programmes. The practice is on Gulmohar Road, Shimpoli, inside Vitatsu Dental & Multispeciality Clinic.
 
 Rows:
 - (individual badge) **Therapy** · For adults, teenagers, children, couples and families
@@ -131,9 +131,9 @@ H2: Your first session, step by *step*
 
 ### Visit band
 
-Card title: Visit us in *Borivali West*
-Address: 17, Shraddha SBI Staff Gulmohar CHS, Gulmohar Road, Shimpoli, Borivali West, Mumbai 400092 · Opposite Banana Leaf Restaurant
-Also in Andheri West: B-107, Twin Towers, 2nd Cross Road, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053 · Inside Vitatsu Dental & Multispeciality Clinic · Mon, Wed & Fri 10am to 2pm
+Card title: Visit us in *Andheri West*
+Address: B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, Mumbai 400053 · Inside Vitatsu Dental & Multispeciality Clinic
+Hours: Monday, Wednesday and Friday, 10am to 2pm, by appointment
 Buttons: [Get directions] [Plan your first session]
 
 ### 05 / Meet Dr. Mithila Desai

@@ -94,7 +94,7 @@ If there is violence, control or abuse, safety comes first. Individual support a
 
 ## Final Thoughts
 
-Asking for help is a sign of commitment. For couple and relationship counselling, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai.
+Asking for help is a sign of commitment. For couple and relationship counselling, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai.
 
 ## Read the full guide
 

@@ -250,7 +250,7 @@ What do you think is keeping my overthinking going? Could it be part of anxiety,
 
 A mind that won't quieten down is tiring to live with, and it says nothing about your strength or character. Overthinking usually begins as an attempt to stay prepared and in control. Somewhere along the way it starts costing more than it protects. The encouraging part is that it's a learned pattern, and learned patterns can change. Many people find that once they stop fighting their thoughts and start relating to them differently, their sleep, mood and relationships improve noticeably.
 
-If you're in Borivali, elsewhere in Mumbai or living abroad and would like to work on this with a clinical psychologist, you can book an in-person or online session with Dr. Mithila Desai at The Mental Health.
+If you're in Andheri West, elsewhere in Mumbai or living abroad and would like to work on this with a clinical psychologist, you can book an in-person or online session with Dr. Mithila Desai at The Mental Health.
 
 ## Guides in this series
 

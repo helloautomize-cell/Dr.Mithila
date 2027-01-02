@@ -16,7 +16,7 @@ import { TherapyPath } from "@/components/v11-live";
 import type { ImageName } from "@/lib/images";
 import { allPosts, type PageContent } from "@/lib/content";
 import { labelForPath } from "@/lib/nav";
-import { andheri, crisis, site } from "@/lib/site-config";
+import { crisis, site } from "@/lib/site-config";
 
 function Body({ html }: { html: string }) {
   return <div className="cbody" dangerouslySetInnerHTML={{ __html: html }} />;
@@ -59,7 +59,7 @@ function Aside() {
       <div className="box d">
         <span className="eyebrow">Talk to Dr. Desai</span>
         <p style={{ margin: "12px 0 18px" }}>
-          In person in Borivali West or Andheri West, or online.
+          In person in Andheri West, or online.
         </p>
         <BookButton href="/contact/#pay" />
       </div>
@@ -83,9 +83,9 @@ function Aside() {
 const FINDING_STEPS: { img: ImageName; alt: string; title: string; text: string }[] = [
   {
     img: "clinic/clinic-entrance",
-    alt: "Clinic building entrance",
-    title: "Come to Gulmohar Road",
-    text: "We're inside Dr. Navalkar's Orthocare & Multi-speciality Clinic building, opposite Banana Leaf Restaurant, Shimpoli, Borivali West.",
+    alt: "Clinic entrance",
+    title: "Come to Twin Towers, Lokhandwala",
+    text: "We're at B-107, Twin Towers, 2nd Cross Road, behind Rajput Dairy, Swami Samarth Nagar, Lokhandwala Complex, Andheri West, inside Vitatsu Dental & Multispeciality Clinic.",
   },
   {
     img: "clinic/clinic-waiting",
@@ -95,9 +95,9 @@ const FINDING_STEPS: { img: ImageName; alt: string; title: string; text: string 
   },
   {
     img: "clinic/clinic-room",
-    alt: "Consultation room C-2",
-    title: "Room C-2",
-    text: "Dr. Desai's room is C-2. The front desk will show you the way.",
+    alt: "Consultation room",
+    title: "The Consultation Room",
+    text: "The front desk will show you the way to Dr. Desai's room.",
   },
   {
     img: "clinic/clinic-nook",
@@ -210,13 +210,6 @@ function VisitPage({ page }: { page: PageContent }) {
               </Reveal>
             ))}
           </div>
-          <p className="muted" style={{ marginTop: 28, maxWidth: "70ch" }}>
-            <b>Seeing Dr. Desai in {andheri.label}?</b> Come to{" "}
-            {andheri.address}. {andheri.landmark} {andheri.hours}.{" "}
-            <a className="link" href={andheri.mapsUrl} target="_blank" rel="noopener">
-              Open in Google Maps <Icon name="ARR" />
-            </a>
-          </p>
         </div>
       </section>
       <section

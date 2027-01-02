@@ -1,7 +1,7 @@
 ---
 title: "Couples and marriage counselling"
 description: "yaml
-title: 'Couples and Marriage Counselling in Borivali | The Mental Health'
+title: 'Couples and Marriage Counselling in Andheri West | The Mental Health'
 description: 'Couples, marriage and pre-marital counselling with clinical psych"
 url: "/couples-counselling/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Couples and Marriage Counselling in Borivali | The Mental Health"
-description: "Couples, marriage and pre-marital counselling with clinical psychologist Dr. Mithila Desai in Borivali West, Mumbai, and online."
+title: "Couples and Marriage Counselling in Andheri West | The Mental Health"
+description: "Couples, marriage and pre-marital counselling with clinical psychologist Dr. Mithila Desai in Andheri West, Mumbai, and online."
 url: /couples-counselling/
 h1: "Couples and marriage *counselling*"
 badge: couples
@@ -25,14 +25,14 @@ posts: [individual-therapy-vs-couples-counselling, marriage-counselling-first-se
 
 ### Intro (answer-first)
 
-Couples counselling gives two partners a safe, neutral space to talk about what is going wrong between them and learn new ways to communicate. At The Mental Health in Borivali West, I see married and unmarried couples, couples before marriage, and couples deciding about their future, in person or online.
+Couples counselling gives two partners a safe, neutral space to talk about what is going wrong between them and learn new ways to communicate. At The Mental Health in Andheri West, I see married and unmarried couples, couples before marriage, and couples deciding about their future, in person or online.
 
 ### At a glance
 
 - **Who it is for:** couples, married or not, and couples planning to marry
 - **Who comes:** usually both partners together, sometimes one at a time
 - **Length:** shared when you book
-- **Where:** Borivali West or online
+- **Where:** Andheri West or online
 - **Dr. Desai's role:** neutral; she does not take sides
 - **Not suitable:** where there is ongoing violence or fear (see below)
 

@@ -1,7 +1,7 @@
 ---
 title: "Grief and loss"
 description: "yaml
-title: 'Grief Counselling in Mumbai | The Mental Health, Borivali'
+title: 'Grief Counselling in Mumbai | The Mental Health, Andheri West'
 description: 'Grief counselling after a death, miscarriage, divorce or other loss with"
 url: "/grief-and-loss/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Grief Counselling in Mumbai | The Mental Health, Borivali"
-description: "Grief counselling after a death, miscarriage, divorce or other loss with clinical psychologist Dr. Mithila Desai, Borivali West, and online."
+title: "Grief Counselling in Mumbai | The Mental Health, Andheri West"
+description: "Grief counselling after a death, miscarriage, divorce or other loss with clinical psychologist Dr. Mithila Desai, Andheri West, and online."
 url: /grief-and-loss/
 h1: "Support through grief and *loss*"
 badge: grief
@@ -23,7 +23,7 @@ related: [/depression/, /family-counselling/, /individual-therapy/]
 
 ### Intro (answer-first)
 
-Grief is the natural response to losing someone or something important. It can bring sadness, anger, guilt, numbness and physical tiredness, often in waves. At The Mental Health in Borivali West, I offer a space to talk about loss and find a way to carry it, in person or online.
+Grief is the natural response to losing someone or something important. It can bring sadness, anger, guilt, numbness and physical tiredness, often in waves. At The Mental Health in Andheri West, I offer a space to talk about loss and find a way to carry it, in person or online.
 
 ### At a glance
 

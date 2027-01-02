@@ -130,7 +130,7 @@ Consider speaking to a psychologist if memories or beliefs from your school year
 
 ## Final Thoughts
 
-What happened in the past was not your fault, and its effects do not have to define your future. Support can help at any age. For trauma-informed therapy, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali West, Mumbai, who also sees clients online.
+What happened in the past was not your fault, and its effects do not have to define your future. Support can help at any age. For trauma-informed therapy, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, who also sees clients online.
 
 ## Read the full guide
 
