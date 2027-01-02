@@ -131,7 +131,6 @@ ${LEGAL.map(link).join("\n")}
 
 ## Profiles
 
-- Google Business Profile: https://maps.app.goo.gl/Eem6wa6ysR3Swfs27
 - Instagram: https://www.instagram.com/dr.mithiladesai/
 
 Website powered by Automize Media Labs (https://www.automizemedialabs.com/)
