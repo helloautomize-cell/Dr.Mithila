@@ -125,7 +125,7 @@ If you are in crisis or having thoughts of harming yourself, please reach out no
 
 Choosing the right professional can feel confusing, but you do not have to get it perfect. A good first step will guide you to the right care. For an overview of starting therapy, see our guide [How to Find the Right Mental Health Professional in Mumbai](/health-library/find-right-mental-health-professional/).
 
-For readers in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers assessment and therapy in person at Gulmohar Road, Borivali West, and online.
+For readers in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers assessment and therapy in person at Lokhandwala Complex, Andheri West, and online.
 
 <Crisis />
 

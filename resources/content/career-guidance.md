@@ -1,7 +1,7 @@
 ---
 title: "Career guidance and aptitude testing"
 description: "yaml
-title: 'Career Counselling and Aptitude Test in Borivali | The Mental Health'
+title: 'Career Counselling and Aptitude Test in Andheri West | The Mental Health'
 description: 'Career guidance and aptitude testing for students after Class"
 url: "/career-guidance/"
 template: "sidebar"
@@ -11,7 +11,7 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Career Counselling and Aptitude Test in Borivali | The Mental Health"
+title: "Career Counselling and Aptitude Test in Andheri West | The Mental Health"
 description: "Career guidance and aptitude testing for students after Class 10 and 12, and for adults, with clinical psychologist Dr. Mithila Desai."
 url: /career-guidance/
 h1: "Career guidance and aptitude *testing*"
@@ -24,7 +24,7 @@ related: [/psychological-assessment/, /stress-and-burnout/, /schools-and-college
 
 ### Intro (answer-first)
 
-Career guidance helps students and adults choose a study or work path that suits their abilities, interests and personality. At The Mental Health in Borivali West, I offer aptitude and interest testing with a guidance session for students after Class 8, 10 and 12, college students and adults thinking of a change.
+Career guidance helps students and adults choose a study or work path that suits their abilities, interests and personality. At The Mental Health in Andheri West, I offer aptitude and interest testing with a guidance session for students after Class 8, 10 and 12, college students and adults thinking of a change.
 
 ### At a glance
 

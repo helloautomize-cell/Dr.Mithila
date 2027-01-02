@@ -96,7 +96,7 @@ Depression affects brain systems involved in mood, sleep and attention. Poor sle
 
 ## Final Thoughts
 
-You do not have to push through alone. For an assessment and support, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai.
+You do not have to push through alone. For an assessment and support, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai.
 
 ## Read the full guide
 

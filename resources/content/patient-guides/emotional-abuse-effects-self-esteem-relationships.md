@@ -144,7 +144,7 @@ A clinical psychologist can support your recovery once you are safe. If you are 
 
 ## Final Thoughts
 
-Emotional abuse is never your fault. You deserve respect, safety and kindness. With support, it is possible to rebuild confidence and form healthier connections. For trauma-informed therapy, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali West, Mumbai, who also sees clients online.
+Emotional abuse is never your fault. You deserve respect, safety and kindness. With support, it is possible to rebuild confidence and form healthier connections. For trauma-informed therapy, you can consult Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, who also sees clients online.
 
 ## Read the full guide
 

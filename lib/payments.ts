@@ -64,26 +64,10 @@ export const SLOTS: Record<Mode, { days: string; time: string; confirm?: string 
     time: "10:30 AM to 1:30 PM IST",
   },
   "in-clinic": {
-    days: "Tuesday, Thursday, Friday and Saturday",
-    time: "3:30 PM to 7:30 PM",
-  },
-};
-
-/* In-clinic days and times at each clinic. Borivali West is the main
- * practice; Andheri West is the second clinic. The ₹500 reserve page is the
- * same for both, so the patient names the clinic with their preferred time. */
-export const CLINICS: { name: string; days: string; time: string }[] = [
-  {
-    name: "Borivali West (main clinic)",
-    days: "Tuesday, Thursday, Friday and Saturday",
-    time: "3:30 PM to 7:30 PM",
-  },
-  {
-    name: "Andheri West",
     days: "Monday, Wednesday and Friday",
     time: "10:00 AM to 2:00 PM",
   },
-];
+};
 
 export const PLANS: Plan[] = [
   {

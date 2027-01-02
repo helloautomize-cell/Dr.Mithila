@@ -18,7 +18,7 @@ import { Reveal } from "@/components/reveal";
 import { Confirm } from "@/components/confirm";
 import { Icon, IconTile, type IconName } from "@/lib/icons";
 import { getImage } from "@/lib/images";
-import { site, andheri } from "@/lib/site-config";
+import { site } from "@/lib/site-config";
 import { waHref } from "@/lib/whatsapp";
 import { InlineCta } from "@/components/inline-cta";
 import type { Metadata } from "next";
@@ -72,9 +72,9 @@ const MILESTONES = [
   },
   {
     era: "Today",
-    title: "The Mental Health, Borivali West",
+    title: "The Mental Health, Andheri West",
     children:
-      "The same room, the same care, under a new name. In person on Gulmohar Road, and online for families across India and Indians living abroad.",
+      "The same care, under a new name. In person in Lokhandwala, Andheri West, and online for families across India and Indians living abroad.",
     now: true,
   },
 ];
@@ -180,7 +180,7 @@ export default function Home() {
       <section className="hero g">
         <div className="wrap">
           <div>
-            <Eyebrow>The Mental Health · Borivali West, Mumbai</Eyebrow>
+            <Eyebrow>The Mental Health · Andheri West, Mumbai</Eyebrow>
             <h1>
               <WordReveal>
                 Healing begins when you feel <em>heard</em>.
@@ -189,7 +189,7 @@ export default function Home() {
             <p className="lead">
               A calm, private space to talk with Dr. Mithila Desai, a clinical
               psychologist who has been listening to Mumbai for 35 years. In
-              person on Gulmohar Road, or online from anywhere.
+              person in Andheri West, or online from anywhere.
             </p>
             <div className="cta">
               <BookButton href="/contact/#pay" />
@@ -472,7 +472,7 @@ export default function Home() {
         <div className="wrap">
           <InlineCta
             title="That's all a first session is."
-            text="Fifty minutes, at your pace, in Borivali West, Andheri West or online. Pick a time that suits you, or send a message if you'd like to ask something first."
+            text="Fifty minutes, at your pace, in Andheri West or online. Pick a time that suits you, or send a message if you'd like to ask something first."
             waTopic="a first session"
           />
         </div>
@@ -491,8 +491,8 @@ export default function Home() {
               </h2>
             </div>
             <p className="lead">
-              Soft light, quiet colours and a door that closes. This is where
-              your sessions happen, on Gulmohar Road in Borivali West.
+              Soft light, quiet colours and a door that closes, so you can
+              talk without being overheard.
             </p>
           </div>
           <PracticeGallery />
@@ -504,7 +504,7 @@ export default function Home() {
         <div className="wrap">
           <Eyebrow>07 · Visit us</Eyebrow>
           <h2 className="h2" style={{ marginTop: 22, maxWidth: "18ch" }}>
-            A quiet room off <em>Gulmohar</em> Road.
+            A quiet room in <em>Lokhandwala</em>.
           </h2>
           <div className="vb">
             <div className="maplink">
@@ -534,8 +534,7 @@ export default function Home() {
                   <Icon name="CLOCK" />
                 </span>
                 <p>
-                  <b>Hours</b>By appointment · {site.hours} ·{" "}
-                  {site.hoursEvening}
+                  <b>Hours</b>By appointment · {site.hours}
                 </p>
               </div>
               <div>
@@ -545,18 +544,6 @@ export default function Home() {
                 <p>
                   <b>Call</b>
                   {site.phoneDisplay}
-                </p>
-              </div>
-              <div>
-                <span className="ico">
-                  <Icon name="PIN" />
-                </span>
-                <p>
-                  <b>Also in {andheri.label}</b>
-                  {andheri.address}. {andheri.landmark} {andheri.hours}.{" "}
-                  <a className="link" href={andheri.mapsUrl} target="_blank" rel="noopener">
-                    Directions
-                  </a>
                 </p>
               </div>
               <div

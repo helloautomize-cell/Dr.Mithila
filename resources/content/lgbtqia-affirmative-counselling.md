@@ -12,7 +12,7 @@ related: []
 ---
 ```yaml
 title: "LGBTQIA+ Affirmative Counselling in Mumbai | The Mental Health"
-description: "Affirmative, confidential counselling for LGBTQIA+ people, couples and families with clinical psychologist Dr. Mithila Desai, Borivali, and online."
+description: "Affirmative, confidential counselling for LGBTQIA+ people, couples and families with clinical psychologist Dr. Mithila Desai, Andheri West, and online."
 url: /lgbtqia-affirmative-counselling/
 h1: "LGBTQIA+ affirmative *counselling*"
 badge: affirm
@@ -23,7 +23,7 @@ related: [/individual-therapy/, /couples-counselling/, /family-counselling/, /on
 
 ### Intro (answer-first)
 
-Affirmative counselling means therapy in which your sexual orientation and gender identity are respected as natural parts of who you are, not as problems to be fixed. At The Mental Health in Borivali West, I offer confidential, affirmative counselling for lesbian, gay, bisexual, transgender, queer, intersex, asexual and questioning people, their partners and their families, in person or online.
+Affirmative counselling means therapy in which your sexual orientation and gender identity are respected as natural parts of who you are, not as problems to be fixed. At The Mental Health in Andheri West, I offer confidential, affirmative counselling for lesbian, gay, bisexual, transgender, queer, intersex, asexual and questioning people, their partners and their families, in person or online.
 
 ### At a glance
 

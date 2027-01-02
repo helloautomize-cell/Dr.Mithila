@@ -1,7 +1,7 @@
 ---
 title: "Individual therapy for adults"
 description: "yaml
-title: 'Individual Therapy in Borivali West | The Mental Health'
+title: 'Individual Therapy in Andheri West | The Mental Health'
 description: 'One-to-one talking therapy for adults with clinical psychologist Dr. Mithi"
 url: "/individual-therapy/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Individual Therapy in Borivali West | The Mental Health"
-description: "One-to-one talking therapy for adults with clinical psychologist Dr. Mithila Desai in Borivali West, Mumbai, and online."
+title: "Individual Therapy in Andheri West | The Mental Health"
+description: "One-to-one talking therapy for adults with clinical psychologist Dr. Mithila Desai in Andheri West, Mumbai, and online."
 url: /individual-therapy/
 h1: "Individual therapy for *adults*"
 badge: individual
@@ -25,7 +25,7 @@ posts: [what-happens-first-therapy-session, signs-you-need-a-psychologist]
 
 ### Intro (answer-first)
 
-Individual therapy is a series of private, one-to-one conversations with a trained psychologist about what is troubling you and what you would like to change. At The Mental Health in Borivali West, Dr. Mithila Desai, clinical psychologist, offers individual therapy to adults of all ages, in person or online.
+Individual therapy is a series of private, one-to-one conversations with a trained psychologist about what is troubling you and what you would like to change. At The Mental Health in Andheri West, Dr. Mithila Desai, clinical psychologist, offers individual therapy to adults of all ages, in person or online.
 
 ### At a glance
 
@@ -33,7 +33,7 @@ Individual therapy is a series of private, one-to-one conversations with a train
 - **What it is:** regular talking sessions with one psychologist
 - **Length:** shared when you book
 - **How often:** often weekly at first, then spaced out
-- **Where:** Borivali West or online by video
+- **Where:** Andheri West or online by video
 - **Medicine:** not prescribed here; we can work alongside your psychiatrist
 
 ### Who it can help

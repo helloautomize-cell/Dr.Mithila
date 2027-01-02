@@ -115,7 +115,7 @@ export const TREATMENT_DATA: Record<string, TreatmentData> = {
     bookLabel: "Talk to Dr. Desai",
     linkLabel: "Is this anxiety?",
     trust: [
-      { icon: "PIN", label: "Borivali West" },
+      { icon: "PIN", label: "Andheri West" },
       { icon: "GLOBE", label: "Online, in India or Abroad" },
       { icon: "FAMILY", label: "Adults, Teens and Children" },
     ],
@@ -317,7 +317,7 @@ export const TREATMENT_DATA: Record<string, TreatmentData> = {
         img: "dr-mithila-desai/dr-online",
         alt: "Dr. Desai in an online session",
         title: "In Person or Online",
-        text: "Meet in Borivali West, or join by video from home, in India or abroad.",
+        text: "Meet in Andheri West, or join by video from home, in India or abroad.",
         bookLabel: "Book a session",
       },
       items: [
@@ -385,7 +385,7 @@ export const TREATMENT_DATA: Record<string, TreatmentData> = {
           You don&apos;t have to work it out <em>alone</em>.
         </>
       ),
-      text: "In person on Gulmohar Road, Borivali West, or online. A short message is enough to begin.",
+      text: "In person in Lokhandwala, Andheri West, or online. A short message is enough to begin.",
       img: "clinic/clinic-waiting",
       imgAlt: "The calm waiting area of the practice",
     },
@@ -470,7 +470,7 @@ export function makeTreatment(s: TreatmentSpec): TreatmentData {
     bookLabel: "Talk to Dr. Desai",
     linkLabel: `Is this ${s.tagLabel.split(" · ").pop()?.toLowerCase()}?`,
     trust: [
-      { icon: "PIN", label: "Borivali West" },
+      { icon: "PIN", label: "Andheri West" },
       { icon: "GLOBE", label: "Online, in India or Abroad" },
       { icon: "FAMILY", label: "Adults, Teens and Children" },
     ],
@@ -568,7 +568,7 @@ export function makeTreatment(s: TreatmentSpec): TreatmentData {
         img: "dr-mithila-desai/dr-online",
         alt: "Dr. Desai in an online session",
         title: "In Person or Online",
-        text: "Meet in Borivali West, or join by video from home, in India or abroad.",
+        text: "Meet in Andheri West, or join by video from home, in India or abroad.",
         bookLabel: "Book a session",
       },
       items: s.faqs,
@@ -589,7 +589,7 @@ export function makeTreatment(s: TreatmentSpec): TreatmentData {
           You don&apos;t have to work it out <em>alone</em>.
         </>
       ),
-      text: "In person on Gulmohar Road, Borivali West, or online. A short message is enough to begin.",
+      text: "In person in Lokhandwala, Andheri West, or online. A short message is enough to begin.",
       img: "clinic/clinic-waiting",
       imgAlt: "The calm waiting area of the practice",
     },

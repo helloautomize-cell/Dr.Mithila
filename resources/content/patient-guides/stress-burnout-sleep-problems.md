@@ -1,7 +1,7 @@
 ---
 slug: "stress-burnout-sleep-problems"
 title: "Stress, Burnout and Sleep Problems: When Exhaustion Stops Feeling Temporary"
-description: "Learn how stress, burnout and sleep problems connect, which signs suggest it is more than tiredness, and how therapy can help. Support in Borivali and online."
+description: "Learn how stress, burnout and sleep problems connect, which signs suggest it is more than tiredness, and how therapy can help. Support in Andheri West and online."
 h1: "Stress, Burnout and Sleep Problems: When Exhaustion Stops Feeling *Temporary*."
 dek: "Tired in a way that rest does not fix? How stress, burnout and poor sleep feed each other, and when talking to a psychologist can help."
 topic: "work-and-burnout"
@@ -285,7 +285,7 @@ The Mental Health is not an emergency service and does not offer 24-hour crisis 
 
 Being exhausted for a long time is not a character flaw, and you don't have to push through it alone. Burnout and sleep problems often improve once people understand what is happening, make a few practical changes and get the right professional support. Recovery moves at a different pace for everyone, and that is fine.
 
-If this sounds familiar, talking to a qualified mental health professional can help you understand what you are experiencing and what support fits you. If you are in Borivali or elsewhere in Mumbai and would like to speak with a clinical psychologist, you can book an in-person session with Dr. Mithila Desai at The Mental Health on Gulmohar Road, Borivali West, or an online session from elsewhere in India or abroad.
+If this sounds familiar, talking to a qualified mental health professional can help you understand what you are experiencing and what support fits you. If you are in Andheri West or elsewhere in Mumbai and would like to speak with a clinical psychologist, you can book an in-person session with Dr. Mithila Desai at The Mental Health in Lokhandwala, Andheri West, or an online session from elsewhere in India or abroad.
 
 <Crisis />
 

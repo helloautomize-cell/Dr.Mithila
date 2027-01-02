@@ -1,7 +1,7 @@
 ---
 title: "Habits, addiction and dependence"
 description: "yaml
-title: 'Addiction and Habit Counselling in Borivali | The Mental Health'
+title: 'Addiction and Habit Counselling in Andheri West | The Mental Health'
 description: 'Counselling for alcohol, tobacco, gaming, phone and other habits w"
 url: "/addiction-and-habits/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Addiction and Habit Counselling in Borivali | The Mental Health"
-description: "Counselling for alcohol, tobacco, gaming, phone and other habits with clinical psychologist Dr. Mithila Desai, Borivali West, and online."
+title: "Addiction and Habit Counselling in Andheri West | The Mental Health"
+description: "Counselling for alcohol, tobacco, gaming, phone and other habits with clinical psychologist Dr. Mithila Desai, Andheri West, and online."
 url: /addiction-and-habits/
 h1: "Help with habits, addiction and *dependence*"
 badge: habits
@@ -24,7 +24,7 @@ related: [/stress-and-burnout/, /depression/, /family-counselling/]
 
 ### Intro (answer-first)
 
-A habit becomes a problem when it is hard to control and starts to harm your health, relationships, work or money. At The Mental Health in Borivali West, I offer counselling for people who want to cut down or stop alcohol, tobacco, cannabis, gaming, gambling, phone use and other habits, and support for their families.
+A habit becomes a problem when it is hard to control and starts to harm your health, relationships, work or money. At The Mental Health in Andheri West, I offer counselling for people who want to cut down or stop alcohol, tobacco, cannabis, gaming, gambling, phone use and other habits, and support for their families.
 
 ### At a glance
 

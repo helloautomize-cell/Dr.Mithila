@@ -1,7 +1,7 @@
 ---
 title: "Trauma and difficult experiences"
 description: "yaml
-title: 'Trauma Counselling in Mumbai | The Mental Health, Borivali'
+title: 'Trauma Counselling in Mumbai | The Mental Health, Andheri West'
 description: 'Therapy after trauma, abuse, accidents, bullying or loss with clinical "
 url: "/trauma/"
 template: "sidebar"
@@ -11,8 +11,8 @@ lastReviewed: "October 2026"
 related: []
 ---
 ```yaml
-title: "Trauma Counselling in Mumbai | The Mental Health, Borivali"
-description: "Therapy after trauma, abuse, accidents, bullying or loss with clinical psychologist Dr. Mithila Desai, Borivali West, Mumbai, and online."
+title: "Trauma Counselling in Mumbai | The Mental Health, Andheri West"
+description: "Therapy after trauma, abuse, accidents, bullying or loss with clinical psychologist Dr. Mithila Desai, Andheri West, Mumbai, and online."
 url: /trauma/
 h1: "Help after trauma and difficult *experiences*"
 badge: trauma
@@ -24,7 +24,7 @@ related: [/anxiety/, /depression/, /individual-therapy/, /child-and-teen-therapy
 
 ### Intro (answer-first)
 
-Trauma is the lasting effect of an event or series of events that felt threatening, overwhelming or deeply hurtful, such as an accident, violence, abuse, bullying, a sudden loss or a disaster. At The Mental Health in Borivali West, I offer careful, paced therapy for adults, teenagers and children after trauma, in person or online.
+Trauma is the lasting effect of an event or series of events that felt threatening, overwhelming or deeply hurtful, such as an accident, violence, abuse, bullying, a sudden loss or a disaster. At The Mental Health in Andheri West, I offer careful, paced therapy for adults, teenagers and children after trauma, in person or online.
 
 ### At a glance
 

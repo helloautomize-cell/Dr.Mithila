@@ -133,7 +133,7 @@ Consider an assessment if attention or activity problems have lasted six months 
 
 A child with ADHD is not being lazy or naughty. With understanding and the right support, children with ADHD can do well at school and at home. For an overview of other childhood concerns, see our guide [Child and Adolescent Mental Health: ADHD, Anxiety, OCD and Behavioural Concerns (A Parent's Guide)](/health-library/child-adolescent-mental-health-parents-guide/).
 
-For families in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers assessments for attention and learning concerns and works with parents and schools on support plans. Sessions are available in person at Gulmohar Road, Borivali West, and online.
+For families in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers assessments for attention and learning concerns and works with parents and schools on support plans. Sessions are available in person at Lokhandwala Complex, Andheri West, and online.
 
 <Crisis />
 

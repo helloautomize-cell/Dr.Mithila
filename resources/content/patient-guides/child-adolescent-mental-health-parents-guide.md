@@ -204,7 +204,7 @@ Look for a clinical psychologist registered with the Rehabilitation Council of I
 
 Asking for support for your child is a sign of care, not failure. Early, thoughtful help can make a lasting difference to a child's confidence, learning and relationships. If something feels off, you do not have to work it out alone.
 
-For families in Borivali and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers [therapy for children and teenagers](/child-and-teen-therapy/) using play, talk and practical skills suited to their age, with parents closely involved, as well as assessments for attention and learning concerns. Sessions are available in person at Gulmohar Road, Borivali West, and online.
+For families in Andheri West and the wider Mumbai area, Dr. Mithila Desai, clinical psychologist at The Mental Health, offers [therapy for children and teenagers](/child-and-teen-therapy/) using play, talk and practical skills suited to their age, with parents closely involved, as well as assessments for attention and learning concerns. Sessions are available in person at Lokhandwala Complex, Andheri West, and online.
 
 <Crisis />
 

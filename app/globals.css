@@ -7131,12 +7131,6 @@ form .btn[disabled] {
   align-items: flex-start;
   margin: 0 0 22px;
 }
-.pay-slot-clinic {
-  margin-bottom: 10px;
-}
-.pay-slot-clinic + .pay-grid {
-  margin-top: 22px;
-}
 .pay-slot svg,
 .pay-alt svg {
   margin-top: 4px;

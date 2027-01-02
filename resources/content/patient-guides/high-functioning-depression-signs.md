@@ -102,7 +102,7 @@ Seek help immediately if you have thoughts of self-harm or ending your life. In 
 
 ## Final Thoughts
 
-Success on the outside does not always reflect how someone feels inside. If you recognise yourself here, reaching out is a strong and worthwhile step. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Borivali, Mumbai, supports people experiencing hidden depression.
+Success on the outside does not always reflect how someone feels inside. If you recognise yourself here, reaching out is a strong and worthwhile step. Dr. Mithila Desai, a clinical psychologist at The Mental Health in Andheri West, Mumbai, supports people experiencing hidden depression.
 
 ## Read the full guide
 

@@ -24,7 +24,7 @@ posts: [corporate-wellness-eap, workplace-burnout-signs]
 
 ### Intro (answer-first)
 
-Workplace wellbeing programmes give employees confidential access to a psychologist and help managers respond well to stress, conflict and mental health concerns at work. The Mental Health, led by clinical psychologist Dr. Mithila Desai in Borivali West, Mumbai, offers employee counselling, manager guidance and workshops for organisations, in person and online. I have provided employee assistance programme (EAP) counselling for many years.
+Workplace wellbeing programmes give employees confidential access to a psychologist and help managers respond well to stress, conflict and mental health concerns at work. The Mental Health, led by clinical psychologist Dr. Mithila Desai in Andheri West, Mumbai, offers employee counselling, manager guidance and workshops for organisations, in person and online. I have provided employee assistance programme (EAP) counselling for many years.
 
 ### At a glance
 
